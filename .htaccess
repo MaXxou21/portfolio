@@ -1,0 +1,37 @@
+# enable RewriteEngine module
+RewriteEngine On
+
+
+# Index
+RewriteRule ^accueil$ index.php [L]
+RewriteRule ^accueil$ index.php?action=home [L]
+
+# discover page
+RewriteRule ^decouvrir$ index.php?action=discover [L]
+
+# Project page
+RewriteRule ^decouvrir/projet/([a-zA-Z0-9-]+)$ index.php?action=project&project=$1 [L]
+
+
+# contact page
+RewriteRule ^contacter$ index.php?action=contact [L]
+
+# A propos
+RewriteRule ^a-propos$ index.php?action=about [L]
+
+# Pricing
+RewriteRule ^pricing$ index.php?action=pricing [L]
+
+# ===================== ERROR PAGES ===================== #
+# ERROR 404
+RewriteRule ^404$ index.php?action=error404 [L]
+# ERROR 500
+RewriteRule ^500$ index.php?action=error500 [L]
+# ERROR 503
+RewriteRule ^503$ index.php?action=error503 [L]
+# ERROR 403
+RewriteRule ^403$ index.php?action=error403 [L]
+# ERROR 401
+RewriteRule ^401$ index.php?action=error401 [L]
+# ERROR 400
+RewriteRule ^400$ index.php?action=error400 [L]
