@@ -1,0 +1,194 @@
+<?php
+    $title = 'Bienvenue - MathysDev.fr';
+    $css_main_var = 'home.css';
+    $css_includes_var = 'includes.css';
+    $article_var = 'index';
+    $aos_var = 'aos.min.js';
+    $js_var = 'includes.js';
+    $js_var_2 = 'home.js';
+    ob_start();
+?>
+
+<div class="custom-cursor"></div>
+
+<section class="overflow-hidden black-background" id="index">
+    <div class="p-0 container-fluid hero position-relative d-flex">
+        <div class="background-hero-wrapper">
+            <img class="background-hero position-absolute" src="/public/images/parallaxe/parallaxe-1.png" alt="Image parallaxe 1">
+            <img class="background-hero-2 position-absolute" src="/public/images/parallaxe/parallaxe-2.png" alt="Image parallaxe 2">
+            <img class="background-hero-3 position-absolute" src="/public/images/parallaxe/parallaxe-3.png" alt="Image parallaxe 3">
+            <img class="background-hero-4 position-absolute" src="/public/images/parallaxe/parallaxe-4.png" alt="Image parallaxe 4">
+        </div>
+
+        <div class="hero-container">
+            <div class="title-container">
+                <span class="overtitle">Bienvenue sur</span>
+                <h1 class="parallaxe-title mb-4">Mathysdev.fr</h1>
+                <span class="mb-4 subtitle">Étudiant Développeur & Concepteur Web</span>
+            </div>
+            <p class="parallax-text">
+                Découvrez mes réalisations et mes compétences en matière de<br> design, AI design, conception et développement web.
+            </p>
+            <a class="btn btn-light-blue btn-xl text-uppercase mt-2 parallaxe-button" href="/decouvrir">Découvrir</a>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="aboutme black-background">
+    <div class="container-fluid">
+        <div class="row">
+
+            <div class="m-auto col-lg-6 col-sm-12" data-aos="fade-right">
+                <h2 class="about-title mb-5">À propos de moi ?</h2>
+                <ul class="mb-4">
+                    <li>Je suis un jeune développeur Web, <b>en formation</b> dans le supérieur.<img src="/public/images/emojis/Graduation Cap.png" alt="Graduation Cap animated" width="25" height="25"/></li>
+                    <li><b>Ma passion ?</b> Le développement, la conception Web, et le Web design.<img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/></li>
+                    <li>Je suis actuellement en formation au sein de la licence professionnelle <b>métiers du numérique</b> à <b>l'Université Grenoble Alpes</b>.<img src="/public/images/emojis/School.png" alt="School animated" width="25" height="25"/></li>
+                </ul>
+                <a class="btn btn-light-blue btn-xl text-uppercase mt-3" href="/a-propos">En savoir plus</a>
+            </div>
+
+            <div class="text-center order-last about-illustration-container col-lg-6 col-sm-12">
+                <img class="logo-website d-flex img-fluid" src="/public/images/logo3d.png" alt="">
+                <h3 class="mt-3">Mathys</h3>
+                <p>Étudiant de 20 ans <img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+<section class="about white-background m-0" id="about">
+    <div class="container-fluid">
+        <div class="row">
+
+            <div class="text-center d-flex about-illustration-container col-lg-4 col-sm-12">
+                <img class="logo-website img-fluid" src="/public/images/logo-white.png" alt="Logo du site version white">
+            </div>
+            
+            <div class="m-auto text-start col-lg-8 col-sm-12" data-aos="fade-left">
+                <h2 class="about-title mb-5">MathysDev.fr c'est quoi ?</h2>
+                <p class="mb-4" id="about-text">Bienvenue sur mon site personnel dédié à mes projets de développement web. <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="25" height="25"/>
+                <br>Je mélange mes compétences en <b>développement web</b>, en <b>webdesign</b> et en utilisant des créations d'IA. <img src="/public/images/emojis/Robot.png" alt="Robot animated" width="25" height="25"/>
+                <br>L'objectif est de créer des sites design pour m'entraîner et devenir encore meilleur dans ce domaine. <img src="/public/images/emojis/Smiling_Face.png" alt="Smiling Face animated" width="25" height="25"/></p>
+                <a class="btn btn-light-blue btn-xl text-uppercase on-white-bg" id="button" href="/contacter">Questions ?</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+<section class="project-section black-background first_project_section">
+    <h2 class="text-center">Voir mes créations ? <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="64" height="64"/></h2>
+    <div class="p-0 container-fluid w-100">
+        <div class="row p-0" data-aos="zoom-out-down">
+            <div class="col-lg-6 col-sm-12 left-text-container">
+                <h3>Licence professionnelle <br>Métiers du Numérique
+                    <img src="/public/images/emojis/Graduation Cap.png" alt="Camera with Flash animated" width="40" height="40"/>
+                    <img src="/public/images/emojis/Technologist Light Skin Tone.png" alt="Glowing Star animated" width="40" height="40"/>
+                </h3>
+                <p class="mt-4">
+                    Le projet de ma licence professionnelle <b>Métiers du Numérique</b> à l'<b>Université Grenoble Alpes</b>.<br>
+                </p>
+                <a class="btn btn-faded btn-xl text-uppercase mt-4" href="https://licence-preprod.mon-projet-web.com/" target="blank">Visiter le site</a>
+            </div>
+            <div class="col-lg-6 col-sm-12 order-first col-left-logo">
+                <a href="https://licence-preprod.mon-projet-web.com/" target="blank">
+                    <img class="logo img-fluid" id="img-project" src="/public/images/icon_lpro.jpg" alt="Image du projet Licence Pro Métiers du Numérique">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="project-section black-background" id="sumexp">
+    <div class="p-0 container-fluid w-100">
+        <div class="row p-0 " data-aos="zoom-out-down">
+            <div class="col-lg-6 col-sm-12 order-last col-right-logo">
+                <a href="https://nightfocus.mathysdev.fr" target="blank">
+                    <img class="logo img-fluid" id="img-project" src="/public/images/icon_nightfocus.jpg" alt="Image du projet NightFocus">
+                </a>
+
+            </div>
+            <div class="col-lg-6 col-sm-12 right-text-container">
+                <h3>NightFocus - La plateforme de <br>partage photographique
+                    <img src="/public/images/emojis/Camera with Flash.png" alt="Camera with Flash animated" width="40" height="40"/>
+                    <img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="40" height="40"/>
+                </h3>
+                <p class="mt-4">
+                    Ce projet est un réseau social destiné aux amateurs de <b>photographie</b> et de <b>partage.</b>
+                </p>
+                <a class="btn btn-faded btn-xl text-uppercase mt-4" href="https://nightfocus.mathysdev.fr" target="blank">Visiter le site</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="project-section black-background" id="wp-sneakers">
+    <div class="p-0 container-fluid w-100">
+        <div class="row p-0" data-aos="zoom-out-down">
+            <div class="col-lg-6 col-sm-12 left-text-container">
+                <h3>WordPress - Sneakers Boutique
+                    <img src="/public/images/emojis/Running Shoe.png" alt="Running Shoe animated" width="40" height="40"/>
+                    <img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="40" height="40"/>
+                </h3>
+                <p class="mt-4">
+                    <b>WP - Sneakers Boutique</b> est une reprise construite avec le CMS <b>Word Press</b>, du premier site <b>Sneakers Boutique FR</b> développé en <b>PHP</b>.
+                </p>
+                <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://wp-sneakersboutique.mathysdev.fr/" target="blank">Visiter le site</a>
+            </div>
+            <div class="col-lg-6 col-sm-12 order-first col-left-logo">
+                <a href="https://wp-sneakersboutique.mathysdev.fr/" target="blank">
+                    <img class="logo img-fluid" id="img-project" src="/public/images/icon_wp_sneakers_boutique.jpg" alt="Image du projet WP - Sneakers Boutique">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="project-section black-background" id="rl-winter">
+    <div class="p-0 container-fluid w-100">
+        <div class="row p-0 " data-aos="zoom-out-down">
+            <div class="col-lg-6 col-sm-12 order-last col-right-logo">
+                <a href="https://rl-tournament.mathysdev.fr/" target="blank">
+                    <img class="logo img-fluid" id="img-project" src="/public/images/logo_rl_tournament.jpg" alt="Image du projet RLWT">
+                </a>
+            </div>
+            <div class="col-lg-6 col-sm-12 right-text-container">
+                <h3>Rocket League Winter <br>Tournament
+                    <img src="/public/images/emojis/Christmas Tree.png" alt="Christmas Tree animated" width="40" height="40"/>
+                    <img src="/public/images/emojis/Trophy.png" alt="Trophy animated" width="40" height="40"/>
+                </h3>
+                <p class="mt-4">RL WT est le site référant d'un petit <b>tournoi</b> sur le jeu <b>Rocket League</b> (jeu compétitif) organisé et déroulé pendant les vacances d'hiver.</p>
+                <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://rl-tournament.mathysdev.fr/" target="blank">Visiter le site</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+<section class="project-section black-background last-project-section">
+    <div class="p-0 container-fluid w-100 text-center" data-aos="fade-up" data-aos-anchor-placement="center-center">
+        <h2>D'autres projets ? <img src="/public/images/emojis/Magic Wand.png" alt="Magic Wand animated" width="64" height="64"/></h2>
+        <a class="btn btn-light-blue btn-xl text-uppercase mt-3" href="/decouvrir">Découvrir</a>
+    </div>
+</section>
+
+<?php
+    $content = ob_get_clean();
+    require 'template.php';

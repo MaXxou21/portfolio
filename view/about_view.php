@@ -1,0 +1,127 @@
+<?php
+    $title = 'A propos - MathysDev.fr';
+    $css_main_var = 'about.css';
+    $css_includes_var = 'includes.css';
+    $article_var = 'about';
+    $aos_var = 'aos.min.js';
+    $js_var = 'includes.js';
+    $js_var_2 = 'cursor.js';
+    ob_start();
+?>
+
+<div class="custom-cursor"></div>
+
+<section class="hero-title black-background m-0">
+    <div class="container">
+        <h1 class="mb-4">A propos de moi</h1>
+        <p>Apprenti développeur, webmaster, webdesigner</p>
+    </div>
+</section>
+
+
+
+<section class="about-section grey-background">
+    <div class="container-fluid">
+        <div class="row">
+
+            <div class="m-auto col-lg-6 col-sm-12" data-aos="fade-right">
+                <h2 class="about-title mb-5">Qui suis-je ?</h2>
+                <p> Bonjour, moi c'est Mathys ! <img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="25" height="25"/> je suis un jeune étudiant Grenoblois de 20 ans.</p>
+
+                <p>J'ai obtenu un Bac+2 en BTS Informatique et réseaux où j'ai redécouvert le développement Web. J'ai ensuite décidé de poursuivre dans la création de site Web au sein de la licence professionnelle des métiers du numérique, conception, rédaction et réalisation Web. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/></p>
+
+                <p>Cette année m'a appris beaucoup de choses sur la création numérique grâce à de nombreux enseignements sur le déroulement complet d'un projet Web et les techniques utilisées en entreprises. <img src="/public/images/emojis/Books.png" alt="Books animated" width="25" height="25"/></p>
+                    
+                <p>Pour l'instant j'ai créé ces sites Web, pour la plupart en tant que <b>"projets persos"</b> afin de me familiariser avec les langages de programmation, les bases de données, le Webdesign, la conception et l'administration de site WordPress. Je suis passionné par le développement Web et le webdesign, et je souhaite en faire mon métier. <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="25" height="25"/><img src="/public/images/emojis/Artist Palette.png" alt="Artist Palette animated" width="25" height="25"/></p>
+                <p>L'objectif pour moi est de m'améliorer dans la création de site Web en ayant pour objectif de gagner de l'argent et de vivre de ma passion. <img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="25" height="25"/><img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
+            </div>
+
+            <div class="text-center order-last about-illustration-container col-lg-6 col-sm-12 d-flex">
+                <div class="m-auto">
+                    <img class="logo-website d-flex img-fluid" src="/public/images/logo3d.png" alt="Image de profil Mathys">
+                    <h3 class="mt-3">Mathys</h3>
+                    <p>Développeur Web full-stack</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="skills-section black-background">
+    <div class="container-fluid text-center">
+        <h2 class="mb-5">Compétences</h2>
+        <div class="row" data-aos="fade-up">
+
+            <div class="col-lg-4 col-sm-12">
+                <h3 class="mb-4">Développement <br>Web <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="40" height="40"/></h3>
+                <ul class="p-0 mb-5 mb-lg-0">
+                    <li class="badge text-bg-light">#HTML</li>
+                    <li class="badge text-bg-light">#CSS</li>
+                    <li class="badge text-bg-light">#JavaScript</li>
+                    <li class="badge text-bg-light">#PHP</li>
+                    <li class="badge text-bg-light">#SQL</li>
+                    <li class="badge text-bg-light">#Python</li>
+                    <li class="badge text-bg-light">#Bootstrap</li>
+                    <li class="badge text-bg-light">#Tailwind</li>
+                    <li class="badge text-bg-light">#Git</li>
+                    <li class="badge text-bg-light">#API REST</li>
+                    <li class="badge text-bg-light">#Document Object Model (DOM)</li>
+                    <li class="badge text-bg-light">#Gestion de VPS</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4 col-sm-12">
+                <h3 class="mb-4">Conception<br> Web <img src="/public/images/emojis/Hammer and Wrench.png" alt="Hammer and Wrench animated" width="40" height="40"/></h3>
+                <ul class="p-0 mb-5 mb-lg-0">
+                    <li class="badge text-bg-light">#Webmaster</li>
+                    <li class="badge text-bg-light">#WordPress</li>
+                    <li class="badge text-bg-light">#Elementor</li>
+                    <li class="badge text-bg-light">#Référencement SEO</li>
+                    <li class="badge text-bg-light">#Intégration</li>
+                    <li class="badge text-bg-light">#Méthodes agiles</li>
+                    <li class="badge text-bg-light">#Webmarketing</li>
+                    <li class="badge text-bg-light">#Gestion de projet</li>
+                    <li class="badge text-bg-light">#Product Value Proposition</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4 col-sm-12">
+                <h3 class="mt-3 mb-lg-5 mb-4">Webdesign <img src="/public/images/emojis/Artist Palette.png" alt="Artist Palette animated" width="40" height="40"/></h3>
+                <ul class="p-0 mb-5 mb-lg-0">
+                    <li class="badge text-bg-light">#UI/UX Design</li>
+                    <li class="badge text-bg-light">#Figma</li>
+                    <li class="badge text-bg-light">#Wireframing</li>
+                    <li class="badge text-bg-light">#Responsive Design</li>
+                    <li class="badge text-bg-light">#Ergonomie</li>
+                    <li class="badge text-bg-light">#Adobe Photoshop</li>
+                    <li class="badge text-bg-light">#Adobe Lightroom Classic</li>
+                    <li class="badge text-bg-light">#Adobe Premiere pro</li>
+                    <li class="badge text-bg-light">#Design sonore</li>
+                    <li class="badge text-bg-light">#Sémiotique</li>
+                </ul>
+            </div>
+    </div>
+</section>
+
+
+<section class="about-section white-background m-0">
+    <div class="container-fluid">
+        <div class="row">
+
+            <div class="text-center d-flex about-illustration-container col-lg-6 col-sm-12">
+                <img class="logo-website img-fluid" src="/public/images/logo-white.png" alt="">
+            </div>
+            
+            <div class="text-end col-lg-6 col-sm-12" data-aos="fade-left">
+                <h2 class="about-title mb-5">Qu'est ce que MathysDev.fr ?</h2>
+                <p class="mb-5">MathysDev.fr <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="25" height="25"/> est mon VPS ou plutôt mon site personnel dédié à mes projets. Ici, j'y concentre mes projets de développpement et de conception web afin de les partager, recevoir des avis et montrer ce dont je suis capable à mes débuts. Je suis donc un développeur et concepteur amateur passionné par la création de sites internet et d'applications web. <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="25" height="25"/></p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<?php
+    $content = ob_get_clean();
+    require 'template.php';

@@ -1,0 +1,53 @@
+.hero-title{
+    padding-top: 12rem;
+    padding-bottom: 8rem;
+}
+.contact{
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+}
+.logo-website{
+    margin: auto;
+    width: 400px;
+    height: auto;
+}
+.form-container{
+    margin: auto;
+    border-radius: 50px;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    padding-left: 4rem;
+    padding-right: 4rem;
+}
+
+
+
+
+@media screen and (max-width: 1200px) {
+	.form-container{
+		padding-top: 2rem;
+		padding-bottom: 2rem;
+		padding-left: 2.5rem;
+		padding-right: 2.5rem;
+	}
+	.logo-website{
+		width: 300px;
+		height: auto;
+		margin-top: 3rem;
+	}
+	
+}
+@media screen and (max-width: 992px) {
+    .form-container{
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+    .logo-website{
+        width: 300px;
+        height: auto;
+        margin-top: 3rem;
+    }
+    
+}

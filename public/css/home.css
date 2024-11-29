@@ -1,0 +1,328 @@
+.background-hero-wrapper {
+    display: flex;
+    height: 100vh;
+    opacity: 0.8;
+}
+.background-hero {
+    height: 100vh;
+    width: 100%;
+    object-fit: cover;
+    /* a l'avant plan */
+    z-index: 3;
+}
+.background-hero-2 {
+    height: 100vh;
+    width: 100%;
+    object-fit: cover;
+    /* au plan du milieu */
+    z-index: 2;
+}
+.background-hero-3{
+    height: 100vh;
+    width: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+.background-hero-4{
+    height: 100vh;
+    width: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+.hero-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    margin-top: 300px;
+    z-index: 4;
+
+}
+.title-container{
+    margin-bottom: 3rem;
+}
+.overtitle{
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: unset;
+    font-family: 'Syne', sans-serif;
+    line-height: 1;
+}
+.parallaxe-title{
+    font-size: 7rem!important;
+    font-weight: 700;
+    letter-spacing: -5px;
+    font-family: 'Syne', sans-serif;
+    line-height: 1
+}
+.subtitle{
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 0px;
+    font-family: 'Syne', sans-serif;
+    line-height: 1;
+}
+.parallax-text{
+    font-size: 1.3rem!important;
+    line-height: 1.8;
+}
+
+section{
+    overflow: hidden;
+}
+.aboutme {
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+    padding-left: 14rem;
+    padding-right: 14rem;
+    background-color: #1F2122;
+    position: relative;
+    z-index: 3;
+}
+.about {
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+    padding-left: 20rem;
+    padding-right: 20rem;
+    background-color: #1F2122;
+    position: relative;
+    z-index: 3;
+}
+.logo-website {
+    margin: auto;
+    width: 300px;
+    height: auto;
+}
+.logo-website:hover {
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+
+.project-section{
+    margin: 0;
+    padding-left: 15rem;
+    padding-right: 15rem;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+.project-section h2{
+    margin-bottom: 6rem;
+}
+.first_project_section{
+    padding-top: 12rem!important;
+}
+.left-text-container{
+    /* centrer le texte verticalement */
+    margin-top: auto;
+    margin-bottom: auto;
+    text-align: start;
+    padding-left: 1.5rem;
+}
+.col-left-logo{
+    padding-right: 1.5rem;
+    text-align: right;
+}
+
+
+.right-text-container{
+    margin-top: auto;
+    margin-bottom: auto;
+    text-align: end;
+    padding-right: 1.5rem;
+}
+.col-right-logo{
+    text-align: left;
+    padding-left: 1.5rem;
+}
+
+.logo{
+    width: 400px;
+    height: auto;
+    border-radius: 60px;
+    /* placer l'image au centre verticalement */
+}
+.logo:hover{
+    transition: all 0.3s ease-in-out;
+    transform: scale(1.03);
+    /* box-shadow: 0 5px 10px rgba(255, 255, 255, 0.8); */
+}
+.last-project-section{
+    padding-top: 12rem!important;
+    padding-bottom: 12rem!important;
+}
+
+
+
+@media screen and (max-width: 1440px){
+    .hero-container {
+        max-width: 1200px;
+    }
+    h3 br{
+        display: none;
+    }
+    .project-section{
+        padding-left: 10rem;
+        padding-right: 10rem;
+    }
+}
+@media screen and (max-width: 1200px) {
+    .hero-container {
+        margin: 0 5rem;
+        margin-top: 200px;
+    }
+    .project-section{
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+    .aboutme{
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+    .about{
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+}
+@media screen and (max-width: 992px){
+    .overtitle{
+        font-size: 1.5rem;
+    }
+    .parallaxe-title{
+        font-size: 4rem!important;
+    }
+    .subtitle{
+        font-size: 2rem;
+    }
+    .parallax-text{
+        font-size: 1rem!important;
+    }
+    
+    .about{
+        position: unset;
+    }
+    .about-text-container{
+        text-align: start!important;
+    }
+    .project-section{
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+    .left-text-container{
+        text-align: center!important;
+        margin-top: 2.5rem;
+        padding-left: 0.75rem;
+    }
+    .right-text-container{
+        text-align: center!important;
+        margin-top: 2.5rem;
+        padding-right: 0.75rem;
+
+    }
+    .col-left-logo{
+        padding-right: 0.75rem;
+        text-align: center;
+    }
+    .col-right-logo{
+        padding-left: 0.75rem;
+        text-align: center;
+    }
+    .order-last{
+        order: -1!important;
+    }
+    .about-illustration-container{
+        margin-bottom: 2.5rem;
+    }
+}
+
+@media screen and (max-width: 768px){
+    article#index{
+        margin-top: 7%;
+    }
+    .background{
+        width: 100%;
+        object-fit: cover;
+    }
+    .background-hero {
+        width: 100%;
+        object-fit: cover;
+    }
+    .background-hero-2 {
+        width: 100%;
+        object-fit: cover;
+    }
+    .hero-container {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        width: 100%;
+        padding: 0 10%;
+        margin: unset;
+    }
+    .hero-text-title {
+        font-size: 2rem!important;
+        margin-top: 0;
+    }
+    .hero-text {
+        font-size: 1.2rem;
+    }
+    .hero-text br{
+        display: none;
+    }
+    .aboutme{
+        padding-top: 9rem;
+        padding-bottom: 9rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    .about{
+        padding-top: 9rem;
+        padding-bottom: 9rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    .about-illustration-container{
+        margin-bottom: 1.5rem;
+    }
+    .logo-website {
+        width: 200px;
+    }
+    .about-title{
+        font-size: 2rem!important;
+    }
+    .project-section{
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    .logo{
+        width: 300px;
+        height: auto;
+    }
+    h2.mb-5{
+        margin-bottom: 1.5rem!important;
+    }
+    a.mt-5{
+        margin-top: 1rem!important;
+    }
+}
+@media screen and (max-width: 576px){
+    .overtitle{
+        font-size: 1rem;
+    }
+    .parallaxe-title{
+        font-size: 2.5rem!important;
+    }
+    .subtitle{
+        font-size: 1.3rem;
+    }
+    .parallax-text{
+        font-size: 1rem!important;
+    }
+    article#index{
+        margin-top: 10%;
+    }
+}
+@media screen and (max-width: 425px) {
+    article#index{
+        margin-top: 13%;
+    }
+}

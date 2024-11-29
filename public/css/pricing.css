@@ -1,0 +1,13 @@
+.hero-title{
+    padding-top: 12rem;
+    padding-bottom: 8rem;
+}
+
+.pricing-section{
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    padding-left: 10rem;
+    padding-right: 10rem;
+    /*background-color: #0a0a0a;*/
+    background-color: #1F2122;
+}

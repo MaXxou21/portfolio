@@ -1,0 +1,100 @@
+.hero-title{
+    padding-top: 12rem;
+    padding-bottom: 8rem;
+}
+section{
+    overflow: hidden;
+}
+
+.about-section{
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+    padding-left: 14rem;
+    padding-right: 14rem;
+    /*background-color: #0a0a0a;*/
+    background-color: #1F2122;
+}
+.logo-website{
+    margin: auto;
+    width: 300px;
+    height: auto;
+}
+.logo-website:hover{
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+.skills-section{
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+    padding-left: 20rem;
+    padding-right: 20rem;
+    background-color: #1F2122;
+
+}
+@media screen and (max-width: 1800px){
+    .about-section{
+        padding-left: 8rem;
+        padding-right: 8rem;
+    }
+    .skills-section{
+        padding-left: 15rem;
+        padding-right: 15rem;
+    }
+}
+@media screen and (max-width: 1600px){
+    .about-section{
+        padding-left: 6rem;
+        padding-right: 6rem;
+    }
+    .skills-section{
+        padding-left: 10rem;
+        padding-right: 10rem;
+    }
+}
+@media screen and (max-width: 1440px) {
+    .about-section{
+        padding-left: 4rem;
+        padding-right: 4rem;
+    }
+    .skills-section{
+        padding-left: 6rem;
+        padding-right: 6rem;
+    }
+}
+@media screen and (max-width: 1200px) {
+    .about-section{
+        padding-left: 2.5rem;
+        padding-right: 2.5rem;
+    }
+    .skills-section{
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+}
+@media screen and (max-width: 1024px) {
+    .skills-section{
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+}
+@media screen and (max-width: 992px) {
+    .about-illustration-container{
+        margin-top: 2rem;
+    }
+    .logo-website{
+        margin-bottom: 2rem;
+    }
+    .text-end{
+        text-align: start!important;
+    }
+    .about-section{
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+}
+@media screen and (max-width: 768px){
+    .about-section{
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+    }
+}
