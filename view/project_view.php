@@ -16,7 +16,7 @@
 <div id="modal" class="modal modal-outside">
     <div class="modal-content">
         <span class="close cursor btn-faded on-white-bg" onclick="closeModal()">&times;</span>
-        <img id="modal-img" class="modal-img" src="/public/images/<?= $project_content->project_illustration ?>">
+        <img id="modal-img" class="modal-img" src="/public/images/projects/<?= $project_content->project_illustration ?>.webp">
     </div>
 </div>
 
@@ -34,7 +34,7 @@
         <div class="left-col container-img">
             <div class="container-project-img">
                 <a onclick="openModal()">
-                    <img class="project-illustration" src="/public/images/<?= $project_content->project_illustration ?>">
+                    <img class="project-illustration" src="/public/images/projects/<?= $project_content->project_illustration ?>_mini.webp">
                 </a>
             </div>
 
