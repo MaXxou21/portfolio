@@ -73,10 +73,13 @@
             
             <div class="m-auto text-start col-lg-8 col-sm-12" data-aos="fade-left">
                 <h2 class="about-title mb-5">MathysDev.fr c'est quoi ?</h2>
-                <p class="mb-4" id="about-text">Bienvenue sur mon site personnel dédié à mes projets de développement web. <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="25" height="25"/>
-                <br>Je mélange mes compétences en <b>développement web</b>, en <b>webdesign</b> et en utilisant des créations d'IA. <img src="/public/images/emojis/Robot.png" alt="Robot animated" width="25" height="25"/>
-                <br>L'objectif est de créer des sites design pour m'entraîner et devenir encore meilleur dans ce domaine. <img src="/public/images/emojis/Smiling_Face.png" alt="Smiling Face animated" width="25" height="25"/></p>
-                <a class="btn btn-light-blue btn-xl text-uppercase on-white-bg" id="button" href="/contacter">Questions ?</a>
+                <p>Bienvenue sur mon site personnel dédié à mes projets de développement web. <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="25" height="25"/></p>
+
+                <p>Je mélange mes compétences en <b>développement web</b>, en <b>webdesign</b> et en utilisant des créations d'IA. <img src="/public/images/emojis/Robot.png" alt="Robot animated" width="25" height="25"/></p>
+
+                <p class="mb-4">L'objectif est de créer des sites design pour m'entraîner et devenir encore meilleur dans ce domaine. <img src="/public/images/emojis/Smiling_Face.png" alt="Smiling Face animated" width="25" height="25"/></p>
+
+                <a class="btn btn-light-blue btn-xl text-uppercase mt-4 on-white-bg" id="button" href="/contacter">Questions ?</a>
             </div>
 
         </div>

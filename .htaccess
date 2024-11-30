@@ -1,7 +1,6 @@
 # enable RewriteEngine module
 RewriteEngine On
 
-
 # Index
 RewriteRule ^accueil$ index.php [L]
 RewriteRule ^accueil$ index.php?action=home [L]
