@@ -8,6 +8,25 @@
     ob_start();
 ?>
 
+<!--<script src="https://www.google.com/recaptcha/api.js" async defer></script>-->
+<!--<script src="https://www.google.com/recaptcha/api.js"></script>-->
+<script src="https://www.google.com/recaptcha/api.js?render=6Le0qY8qAAAAAA6_O1epvd-q_lJy-VM-tUwcwupA"></script>
+
+<script>
+    grecaptcha.ready(function() {
+        grecaptcha.execute('6Le0qY8qAAAAAA6_O1epvd-q_lJy-VM-tUwcwupA', { action: 'contact' }).then(function(token) {
+            // Ajoute le jeton reCAPTCHA dans un champ caché du formulaire
+            document.getElementById('contact-form').insertAdjacentHTML('beforeend',
+                '<input type="hidden" name="recaptcha_token" value="' + token + '">'
+            );
+        });
+    });
+</script>
+
+
+
+
+
 <div class="custom-cursor"></div>
 
 <section class="hero-title grey-background m-0">
@@ -23,7 +42,7 @@
         <div class="row">
 
             <div class="d-flex col-lg-6 col-sm-12">
-                <form class="w-100 form-container faded-background" method="post" action="">
+                <form class="w-100 form-container faded-background" method="post" action="" id="contact-form">
 
                     <div class="input-container d-flex" id="input_username">
                         <img class="form-img" style="width: auto;height: 33px;" src="/public/images/icons/user-filled.png" alt="Icon d'utilisateur de champ de formulaire">
@@ -56,7 +75,8 @@
                         <textarea class="textarea-form" id="message" rows="3" name="message"></textarea>
                     </div>
 
-                    <input type="submit" name="submit" value="Envoyer" class="btn btn-light-blue btn-xl on-white-bg text-uppercase mt-4">
+                    <!--<input type="submit" name="submit" value="Envoyer" class="btn btn-light-blue btn-xl on-white-bg text-uppercase mt-4 g-recaptcha"  data-sitekey="6Le0qY8qAAAAAA6_O1epvd-q_lJy-VM-tUwcwupA" data-callback='onSubmit' data-action='submit'>-->
+                    <button name="submit" type="submit" class="btn btn-light-blue btn-xl on-white-bg text-uppercase mt-4">Envoyer</button>
 
                 </form>
             </div>
@@ -88,10 +108,52 @@
     <div class="container">
         <h2 class="mb-4">Contacter plus rapidement ?</h2>
         <p>Rejoindre mon discord perso :</p>
-        <a class="btn btn-faded btn-xl on-white-bg text-uppercase mt-2" href="#" target="_blank">Rejoindre</a>
+        <a class="btn btn-faded btn-xl on-white-bg text-uppercase mt-2" href="https://discord.gg/bsfTC9EVAx" target="_blank">Rejoindre</a>
         <!-- https://discord.gg/bsfTC9EVAx -->
     </div>
 </section>
+
+<!--
+<script>
+    function onSubmit(token) {
+        document.getElementById("contact-form").submit();
+    }
+</script>
+-->
+
+<!--
+<script>
+    const form = document.querySelector("#contact-form");
+    console.log("Formulaire trouvé :", form);
+    if (form) {
+        form.addEventListener('submit', function (e) {
+            e.preventDefault(); // Empêche l'envoi par défaut du formulaire
+            console.log("Formulaire soumis");
+
+            grecaptcha.ready(function () {
+                grecaptcha.execute('6Le0qY8qAAAAAA6_O1epvd-q_lJy-VM-tUwcwupA', { action: 'submit' }).then(function (token) {
+                    console.log("Token reCAPTCHA reçu :", token);
+                    
+                    // Ajoute le jeton au formulaire
+                    const recaptchaResponseField = document.createElement('input');
+                    recaptchaResponseField.setAttribute('type', 'hidden');
+                    recaptchaResponseField.setAttribute('name', 'g-recaptcha-response');
+                    recaptchaResponseField.setAttribute('value', token);
+                    form.appendChild(recaptchaResponseField);
+
+                    // Envoie le formulaire
+                    console.log("Envoi du formulaire...");
+                    form.submit();
+                }).catch(function (error) {
+                    console.error("Erreur lors de l'exécution de reCAPTCHA :", error);
+                });
+            });
+        });
+    } else {
+        console.error("Formulaire non trouvé");
+    }
+</script>
+-->
 
 <?php
     $content = ob_get_clean();

@@ -7,6 +7,10 @@ use PHPMailer\PHPMailer\Exception;
 //Load Composer's autoloader
 require '../vendor/autoload.php';
 
+
+/* mieux normalement : */
+/* if ($_SERVER['REQUEST_METHOD'] === 'POST') { */
+
 if (isset($_POST['submit'])) {
     // Récupérer les données du formulaire
     $username = htmlspecialchars($_POST['username']);
@@ -18,6 +22,53 @@ if (isset($_POST['submit'])) {
     $email = filter_input(INPUT_POST, 'email', FILTER_VALIDATE_EMAIL);
     $message = filter_input(INPUT_POST, 'message', FILTER_SANITIZE_STRING);*/
 
+    /*
+    $recaptchaResponse = $_POST['g-recaptcha-response'];
+    $secretKey = '***SUPPRIME***';
+    $response = file_get_contents("https://www.google.com/recaptcha/api/siteverify?secret=$secretKey&response=$recaptchaResponse");
+    $responseData = json_decode($response);
+    if (!$responseData->success) {
+        die('Captcha invalide, formulaire non envoyé.');
+    }*/
+    
+
+
+    /*
+    $recaptchaResponse = $_POST['g-recaptcha-response'];
+    $secretKey = '***SUPPRIME***';
+
+    // Envoyer une requête à l'API reCAPTCHA
+    $response = file_get_contents("https://www.google.com/recaptcha/api/siteverify?secret=$secretKey&response=$recaptchaResponse");
+    $responseData = json_decode($response);
+
+    if ($responseData->success && $responseData->score >= 0.5) {
+        // Score suffisant, traiter le formulaire
+        $error = "Formulaire envoyé avec succès.";
+    } else {
+        // Score trop bas ou erreur
+        $error = "Échec du CAPTCHA. Veuillez réessayer.";
+        die('Échec du CAPTCHA. Veuillez réessayer.');
+    }*/
+
+    if (isset($_POST['recaptcha_token'])) {
+        $recaptchaToken = $_POST['recaptcha_token'];
+        $recaptchaSecret = '***SUPPRIME***';
+        $recaptchaURL = 'https://www.google.com/recaptcha/api/siteverify';
+    
+        // Envoie la requête à l'API reCAPTCHA
+        $response = file_get_contents($recaptchaURL . '?secret=' . $recaptchaSecret . '&response=' . $recaptchaToken);
+        $responseKeys = json_decode($response, true);
+    
+        // Vérifie le score du reCAPTCHA
+        if (!$responseKeys["success"] || $responseKeys["score"] < 0.5) {
+            die("ReCAPTCHA non valide. Veuillez réessayer.");
+        }
+    } else {
+        $error = "ReCAPTCHA non soumis. Veuillez réessayer.";
+        //die("ReCAPTCHA non soumis. Veuillez réessayer.");
+    }
+
+    
     // Vérifier que toutes les données ne sont pas vides
     if ($username && $valid_email && $message) {
         // On vérifie que le nom / prénom ne contient que des lettres et des espaces

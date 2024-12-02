@@ -34,12 +34,12 @@ function moveCursor(e) {
     // Déplacement de l'élément background en fonction des déplacements de la souris
     background.style.transform = `translate3d(${deltaX * 27}px, ${deltaY * 27}px, 0)`;
     // Déplacement de l'élément hero_container en fonction des déplacements de la souris
-    hero_container.style.transform = `translate3d(${deltaX * 37}px, ${deltaY * 37}px, 0)`;
+    //hero_container.style.transform = `translate3d(${deltaX * 37}px, ${deltaY * 37}px, 0)`;
     // Si l'URL est la page d'accueil
-    if(window.location.pathname == "/" || window.location.pathname == "/accueil"){
+    /*if(window.location.pathname == "/" || window.location.pathname == "/accueil"){
         // Déplacement de l'élément navbar_container en fonction des déplacements de la souris
         navbar_container.style.transform = `translate3d(${deltaX * 42}px, ${deltaY * 42}px, 0)`;
-    }
+    }*/
     }
   });
 }
