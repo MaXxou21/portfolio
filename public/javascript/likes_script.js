@@ -85,33 +85,6 @@ getLikes();
 
 
 
-// Script du hero
-/*
-const hero = document.querySelector('.hero');
-const background = document.querySelector('.background-hero');
-
-// Fonction pour déplacer le background avec un effet de parallaxe
-function moveBackground(e) {
-  window.requestAnimationFrame(() => {
-    // Récupération des dimensions et position de l'élément hero
-    const heroRect = hero.getBoundingClientRect();
-    const centerX = heroRect.left + heroRect.width / 2;
-    const centerY = heroRect.top + heroRect.height / 2;
-    // Calcul des déplacements en fonction de la position de la souris par rapport à l'élément hero
-    const deltaX = (e.clientX - centerX) / heroRect.width;
-    const deltaY = (e.clientY - centerY) / heroRect.height;
-    // Déplacement de l'élément background en fonction des déplacements de la souris
-    background.style.transform = `translate3d(${deltaX * 24}px, ${deltaY * 24}px, 0)`;
-  });
-}
-
-// Ajout de l'événement de déplacement de la souris
-document.addEventListener('mousemove', moveBackground);
-*/
-
-
-
-
 function openModal() {
   document.getElementById('modal').style.display = 'block';
 }
