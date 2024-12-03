@@ -8,8 +8,6 @@
     ob_start();
 ?>
 
-<!--<script src="https://www.google.com/recaptcha/api.js" async defer></script>-->
-<!--<script src="https://www.google.com/recaptcha/api.js"></script>-->
 <script src="https://www.google.com/recaptcha/api.js?render=6Le0qY8qAAAAAA6_O1epvd-q_lJy-VM-tUwcwupA"></script>
 
 <script>
@@ -22,9 +20,6 @@
         });
     });
 </script>
-
-
-
 
 
 <div class="custom-cursor"></div>
@@ -96,9 +91,6 @@
                     echo '<div class="alert alert-success mt-5" role="alert">' . $success . '</div>';
                 }
             ?>
-            <!-- <div class="alert alert-danger mt-5" role="alert">
-                <strong>Attention !</strong> Le formulaire de contact n'est pas encore fonctionnel à 100%.
-            </div> -->
         </div>
 
     </div>
@@ -112,48 +104,6 @@
         <!-- https://discord.gg/bsfTC9EVAx -->
     </div>
 </section>
-
-<!--
-<script>
-    function onSubmit(token) {
-        document.getElementById("contact-form").submit();
-    }
-</script>
--->
-
-<!--
-<script>
-    const form = document.querySelector("#contact-form");
-    console.log("Formulaire trouvé :", form);
-    if (form) {
-        form.addEventListener('submit', function (e) {
-            e.preventDefault(); // Empêche l'envoi par défaut du formulaire
-            console.log("Formulaire soumis");
-
-            grecaptcha.ready(function () {
-                grecaptcha.execute('6Le0qY8qAAAAAA6_O1epvd-q_lJy-VM-tUwcwupA', { action: 'submit' }).then(function (token) {
-                    console.log("Token reCAPTCHA reçu :", token);
-                    
-                    // Ajoute le jeton au formulaire
-                    const recaptchaResponseField = document.createElement('input');
-                    recaptchaResponseField.setAttribute('type', 'hidden');
-                    recaptchaResponseField.setAttribute('name', 'g-recaptcha-response');
-                    recaptchaResponseField.setAttribute('value', token);
-                    form.appendChild(recaptchaResponseField);
-
-                    // Envoie le formulaire
-                    console.log("Envoi du formulaire...");
-                    form.submit();
-                }).catch(function (error) {
-                    console.error("Erreur lors de l'exécution de reCAPTCHA :", error);
-                });
-            });
-        });
-    } else {
-        console.error("Formulaire non trouvé");
-    }
-</script>
--->
 
 <?php
     $content = ob_get_clean();

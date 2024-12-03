@@ -18,37 +18,6 @@ if (isset($_POST['submit'])) {
     //$valid_email = filter_var($_POST['email'], FILTER_VALIDATE_EMAIL);
     $valid_email = $_POST['email'];
     $message = htmlspecialchars($_POST['message']);
-    /*$username = filter_input(INPUT_POST, 'username', FILTER_SANITIZE_STRING);
-    $email = filter_input(INPUT_POST, 'email', FILTER_VALIDATE_EMAIL);
-    $message = filter_input(INPUT_POST, 'message', FILTER_SANITIZE_STRING);*/
-
-    /*
-    $recaptchaResponse = $_POST['g-recaptcha-response'];
-    $secretKey = '***SUPPRIME***';
-    $response = file_get_contents("https://www.google.com/recaptcha/api/siteverify?secret=$secretKey&response=$recaptchaResponse");
-    $responseData = json_decode($response);
-    if (!$responseData->success) {
-        die('Captcha invalide, formulaire non envoyé.');
-    }*/
-    
-
-
-    /*
-    $recaptchaResponse = $_POST['g-recaptcha-response'];
-    $secretKey = '***SUPPRIME***';
-
-    // Envoyer une requête à l'API reCAPTCHA
-    $response = file_get_contents("https://www.google.com/recaptcha/api/siteverify?secret=$secretKey&response=$recaptchaResponse");
-    $responseData = json_decode($response);
-
-    if ($responseData->success && $responseData->score >= 0.5) {
-        // Score suffisant, traiter le formulaire
-        $error = "Formulaire envoyé avec succès.";
-    } else {
-        // Score trop bas ou erreur
-        $error = "Échec du CAPTCHA. Veuillez réessayer.";
-        die('Échec du CAPTCHA. Veuillez réessayer.');
-    }*/
 
     if (isset($_POST['recaptcha_token'])) {
         $recaptchaToken = $_POST['recaptcha_token'];
@@ -61,7 +30,8 @@ if (isset($_POST['submit'])) {
     
         // Vérifie le score du reCAPTCHA
         if (!$responseKeys["success"] || $responseKeys["score"] < 0.5) {
-            die("ReCAPTCHA non valide. Veuillez réessayer.");
+            $error = "ReCAPTCHA non valide. Veuillez réessayer.";
+            //die("ReCAPTCHA non valide. Veuillez réessayer.");
         }
     } else {
         $error = "ReCAPTCHA non soumis. Veuillez réessayer.";
