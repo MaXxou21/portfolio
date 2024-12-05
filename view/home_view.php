@@ -14,10 +14,10 @@
 <section class="overflow-hidden black-background" id="index">
     <div class="p-0 container-fluid hero position-relative d-flex">
         <div class="background-hero-wrapper">
-            <img class="background-hero position-absolute" src="/public/images/parallaxe/parallaxe-1.png" alt="Image parallaxe 1">
-            <img class="background-hero-2 position-absolute" src="/public/images/parallaxe/parallaxe-2.png" alt="Image parallaxe 2">
-            <img class="background-hero-3 position-absolute" src="/public/images/parallaxe/parallaxe-3.png" alt="Image parallaxe 3">
-            <img class="background-hero-4 position-absolute" src="/public/images/parallaxe/parallaxe-4.png" alt="Image parallaxe 4">
+            <img class="background-hero position-absolute" src="/public/images/parallaxe/parallaxe-1.webp" alt="Image parallaxe 1">
+            <img class="background-hero-2 position-absolute" src="/public/images/parallaxe/parallaxe-2.webp" alt="Image parallaxe 2">
+            <img class="background-hero-3 position-absolute" src="/public/images/parallaxe/parallaxe-3.webp" alt="Image parallaxe 3">
+            <img class="background-hero-4 position-absolute" src="/public/images/parallaxe/parallaxe-4.webp" alt="Image parallaxe 4">
         </div>
 
         <div class="hero-container">
