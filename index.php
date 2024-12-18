@@ -26,6 +26,10 @@ if (isset($_GET['action'])){
         case 'pricing':
             pricing_page();
             break;
+
+        case 'hiddenProjects':
+            hidden_projects_page();
+            break;
         
         case 'error404':
             error404_page();

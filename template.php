@@ -11,13 +11,15 @@
         <!--============ CSS IMPORT ============-->
         <link rel="stylesheet" href="/public/css/<?= $css_main_var ?>"/>
         <link rel="stylesheet" href="/public/css/<?= $css_includes_var ?>"/>
-        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+        <link rel="stylesheet" href="/public/css/uicons-brands.css">
         <!--============ FONT LIST ============-->
         <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-	</head>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    </head>
 
 	<body class="background">
         <?php include("public/includes/menu.php"); ?>

@@ -11,12 +11,14 @@ RewriteRule ^decouvrir$ index.php?action=discover [L]
 # Project page
 RewriteRule ^decouvrir/projet/([a-zA-Z0-9-]+)$ index.php?action=project&project=$1 [L]
 
-
 # contact page
 RewriteRule ^contacter$ index.php?action=contact [L]
 
 # A propos
 RewriteRule ^a-propos$ index.php?action=about [L]
+
+# Hidden projects page
+RewriteRule ^projets-caches$ index.php?action=hiddenProjects [L]
 
 # Pricing
 RewriteRule ^pricing$ index.php?action=pricing [L]
