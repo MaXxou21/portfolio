@@ -38,7 +38,7 @@
 
             <div class="text-center order-last about-illustration-container col-lg-6 col-sm-12 d-flex">
                 <div class="m-auto">
-                    <img class="logo-website d-flex img-fluid" src="/public/images/logo3d.png" alt="Image de profil Mathys">
+                    <img class="logo-website d-flex img-fluid" src="/public/images/portfolio/logo3d.png" alt="Image de profil Mathys">
                     <h3 class="mt-3">Mathys</h3>
                     <p>Développeur Web full-stack</p>
                 </div>
@@ -110,7 +110,7 @@
         <div class="row">
 
             <div class="text-center d-flex about-illustration-container col-lg-6 col-sm-12">
-                <img class="logo-website img-fluid" src="/public/images/logo-white.png" alt="">
+                <img class="logo-website img-fluid" src="/public/images/portfolio/logo-white.png" alt="">
             </div>
             
             <div class="text-end col-lg-6 col-sm-12" data-aos="fade-left">

@@ -77,7 +77,7 @@
             </div>
 
             <div class="d-flex col-lg-6 col-sm-12">
-                <img class="logo-website img-fluid" src="/public/images/logo-black.png" alt="">
+                <img class="logo-website img-fluid" src="/public/images/portfolio/logo-black.png" alt="">
             </div>
 
         </div>

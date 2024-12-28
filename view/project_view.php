@@ -86,7 +86,7 @@
 <section class="hero-section <?= $project_content->parallax_section_class ?>" id="hero-section">
     <div class="p-0 container-fluid hero position-relative">
         <div class="background-hero-wrapper">
-            <img class="background-hero w-100" src="/public/images/<?= $project_content->parallax_picture ?>">
+            <img class="background-hero w-100" src="/public/images/websites/<?= $project_content->parallax_picture ?>">
         </div>
 
         <div class="hero-container position-absolute">

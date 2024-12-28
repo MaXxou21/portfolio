@@ -8,6 +8,16 @@
     $js_var_2 = 'cursor.js';
     $js_var_3 = 'scrollToTop.js';
     ob_start();
+
+    // Initialisation des variables des délais
+    $delayStart = 300;
+    $delayIncrement = 200;
+    // si taille d'écran > 768px alors $projectsPerRow = 3;
+    if (isset($_SESSION['screenWidth']) && $_SESSION['screenWidth'] < 768) {
+        $projectsPerRow = 1;
+    } else {
+        $projectsPerRow = 3;
+    }
 ?>
 
 <div class="custom-cursor"></div>
@@ -63,8 +73,8 @@
 
 <section class="title-hero-section d-flex overflow-hidden black-section m-0" id="top-section">
     <div class="text-container m-auto text-center">
-        <h1 class="page-title mb-5">Mon autre univers</h1>
-        <span class="subtitle">Photoshop, créations audiovisuelles et autres projets que j'ai <br>réalisé par passion au cours de ma vie</span>
+        <h1 class="page-title">Mon autre univers</h1>
+        <span class="subtitle">Photoshop, créations audiovisuelles et autres projets que j'ai <br>réalisé par passion de mon enfance à aujourd'hui.</span>
     </div>
     <!--<div id="scroll-to-content" title="Descendre au contenu">
 	</div>-->
@@ -85,30 +95,51 @@
             // Tableau des projets existants
             $projects = [
                 [
-                    "title" => "Adzif - Déco",
-                    "image" => "sample_thumb.png",
-                    "link" => "decouvrir/projet/lumensoft",
-                    "year-tag" => "2019"
+                    "title" => "Montage de mon premier PC",
+                    "image" => "pc_build_thumb.webp",
+                    "link" => "",
+                    "year-tag" => "2024",
+                    "tag" => "Travail personnel"
                 ],
                 [
-                    "title" => "Adzif - Déco",
-                    "image" => "sample_thumb.png",
-                    "link" => "decouvrir/projet/lumensoft",
-                    "year-tag" => "2019"
+                    "title" => "La 1ère Compagnie d'Arc du Dauphiné Grenoble",
+                    "image" => "cie_arc_thumb.webp",
+                    "link" => "",
+                    "year-tag" => "2024",
+                    "tag" => "Travail scolaire"
                 ],
                 [
-                    "title" => "Adzif - Déco",
-                    "image" => "sample_thumb.png",
-                    "link" => "decouvrir/projet/lumensoft",
-                    "year-tag" => "2019"
-                ]
+                    "title" => "Sound Re-Design - Jujutsu Kaisen (Anime)",
+                    "image" => "sound_re_design_jjk_thumb.webp",
+                    "link" => "",
+                    "year-tag" => "2024",
+                    "tag" => "Travail personnel"
+                ],
+                [
+                    "title" => "TikTok - Tour de ma Licence Pro des Métiers du Numérique",
+                    "image" => "webmarketing_thumb.webp",
+                    "link" => "",
+                    "year-tag" => "2024",
+                    "tag" => "Travail scolaire"
+                ],
+                [
+                    "title" => "Trailer film Espagnol - Al Filo del Abismo",
+                    "image" => "trailer_espagnol_thumb.webp",
+                    "link" => "",
+                    "year-tag" => "2020",
+                    "tag" => "Travail scolaire"
+                ],
             ];
         ?>
 
         <h3 class="project-list-title">Projets audiovisuel</h3>
         <div class="projects-list">
-            <?php $delay = 100; foreach ($projects as $project) : ?>
-                <div class="project-card" data-aos="zoom-in-up" data-aos-delay="<?php $delay += 200; echo $delay; ?>">
+            <?php
+                foreach ($projects as $index => $project) :
+                // Calculer le delay en fonction de l'index
+                $delay = $delayStart + ($index % $projectsPerRow) * $delayIncrement;
+            ?>
+                <div class="project-card" data-aos="zoom-in-up" data-aos-delay="<?= $delay; ?>">
                     <div class="project-card-img">
                         <a href="<?= $project['link'] ?>">
                             <img src="/public/images/hiddenProjects/<?= $project['image'] ?>" alt="Image du projet <?= $project['title'] ?>">
@@ -117,8 +148,12 @@
                     <div class="mt-4 project-card-content">
                         <a class="" href="<?= $project['link'] ?>">
                             <h4 class="project-title"><?= $project['title'] ?></h4>
+                            <div class="arrow-link">
+                                <!-- A FAIRE -->
+                            </div>
                         </a>
                         <p class="project-year-tag"><?= $project['year-tag'] ?></p>
+                        <span class="project-tag"><?= $project['tag'] ?></span>
                     </div>
                 </div>
             <?php endforeach; ?>
@@ -130,41 +165,60 @@
             // Tableau des projets existants
             $projects = [
                 [
-                    "title" => "Adzif - Déco",
-                    "image" => "sample_thumb.png",
-                    "link" => "decouvrir/projet/lumensoft",
-                    "year-tag" => "2019"
+                    "title" => "Wallpaper - Sword Art Online Design",
+                    "image" => "sao_wallpaper_thumb.webp",
+                    "link" => "",
+                    "year-tag" => "2024",
+                    "tag" => "Travail personnel"
                 ],
                 [
-                    "title" => "Adzif - Déco",
-                    "image" => "sample_thumb.png",
-                    "link" => "decouvrir/projet/lumensoft",
-                    "year-tag" => "2019"
+                    "title" => "Bannière YouTube dans le style Print Stream",
+                    "image" => "new_banner_yt_thumb.webp",
+                    "link" => "",
+                    "year-tag" => "2024",
+                    "tag" => "Travail personnel"
                 ],
                 [
-                    "title" => "Adzif - Déco",
-                    "image" => "sample_thumb.png",
-                    "link" => "decouvrir/projet/lumensoft",
-                    "year-tag" => "2019"
-
+                    "title" => "Bannière YouTube test dans le style Minecraft",
+                    "image" => "izway_banner_thumb.webp",
+                    "link" => "",
+                    "year-tag" => "2024",
+                    "tag" => "Travail personnel"
                 ],
                 [
-                    "title" => "Adzif - Déco",
-                    "image" => "sample_thumb.png",
-                    "link" => "decouvrir/projet/lumensoft",
-                    "year-tag" => "2019"
+                    "title" => "Affiche pour le diplôme Universitaire de mon école",
+                    "image" => "affiche_du_thumb.webp",
+                    "link" => "",
+                    "year-tag" => "2024",
+                    "tag" => "Travail scolaire"
                 ],
                 [
-                    "title" => "Adzif - Déco",
-                    "image" => "sample_thumb.png",
-                    "link" => "decouvrir/projet/lumensoft",
-                    "year-tag" => "2019"
+                    "title" => "Publicité / article dans le style des années 60 - Travail Anglais",
+                    "image" => "english_ads_thumb.webp",
+                    "link" => "",
+                    "year-tag" => "2023",
+                    "tag" => "Travail scolaire"
                 ],
                 [
-                    "title" => "Adzif - Déco",
-                    "image" => "sample_thumb.png",
-                    "link" => "decouvrir/projet/lumensoft",
-                    "year-tag" => "2019"
+                    "title" => "Bannière YouTube de test dans le style Minecraft",
+                    "image" => "mc_new_gen_banner_thumb.webp",
+                    "link" => "",
+                    "year-tag" => "2022",
+                    "tag" => "Travail personnel"
+                ],
+                [
+                    "title" => "Bannière YouTube pour une chaîe d'AMV d'animes",
+                    "image" => "haikyuu_banner_thumb.webp",
+                    "link" => "",
+                    "year-tag" => "2022",
+                    "tag" => "Travail personnel"
+                ],
+                [
+                    "title" => "Header pour Twitter",
+                    "image" => "header_Twitter_thumb.webp",
+                    "link" => "",
+                    "year-tag" => "2022",
+                    "tag" => "Travail personnel"
                 ]
             ];
         ?>
@@ -172,10 +226,11 @@
         <h3 class="project-list-title">Réalisés sur Photoshop</h3>
         <div class="projects-list">
             <?php
-            $delay = 100;
-            foreach ($projects as $project) :
+                foreach ($projects as $index => $project) :
+                // Calculer le delay en fonction de l'index
+                $delay = $delayStart + ($index % $projectsPerRow) * $delayIncrement;
             ?>
-                <div class="project-card" data-aos="zoom-in-up" data-aos-delay="<?php $delay += 200; echo $delay; ?>">
+                <div class="project-card" data-aos="zoom-in-up" data-aos-delay="<?= $delay; ?>">
                     <div class="project-card-img">
                         <a href="<?= $project['link'] ?>">
                             <img src="/public/images/hiddenProjects/<?= $project['image'] ?>" alt="Image du projet <?= $project['title'] ?>">
@@ -186,10 +241,15 @@
                             <h4 class="project-title"><?= $project['title'] ?></h4>
                         </a>
                         <p class="project-year-tag"><?= $project['year-tag'] ?></p>
+                        <span class="project-tag"><?= $project['tag'] ?></span>
                     </div>
                 </div>
             <?php endforeach; ?>
         </div>
+
+        <h3 class="project-list-title">Modélisation en 3D</h3>
+        <h3 class="project-list-title">Dessins numériques</h3>
+        <h3 class="project-list-title">Autres projets divers</h3>
 
 
 

@@ -51,7 +51,7 @@
             </div>
 
             <div class="text-center order-last about-illustration-container col-lg-6 col-sm-12">
-                <img class="logo-website d-flex img-fluid" src="/public/images/logo3d.png" alt="">
+                <img class="logo-website d-flex img-fluid" src="/public/images/portfolio/logo3d.png" alt="">
                 <h3 class="mt-3">Mathys</h3>
                 <p>Étudiant de 20 ans <img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
             </div>
@@ -68,7 +68,7 @@
         <div class="row">
 
             <div class="text-center d-flex about-illustration-container col-lg-4 col-sm-12">
-                <img class="logo-website img-fluid" src="/public/images/logo-white.png" alt="Logo du site version white">
+                <img class="logo-website img-fluid" src="/public/images/portfolio/logo-white.png" alt="Logo du site version white">
             </div>
             
             <div class="m-auto text-start col-lg-8 col-sm-12" data-aos="fade-left">
@@ -105,7 +105,7 @@
             </div>
             <div class="col-lg-6 col-sm-12 order-first col-left-logo">
                 <a href="https://licence-preprod.mon-projet-web.com/" target="blank">
-                    <img class="logo img-fluid" id="img-project" src="/public/images/icon_lpro.jpg" alt="Image du projet Licence Pro Métiers du Numérique">
+                    <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_lpro.jpg" alt="Image du projet Licence Pro Métiers du Numérique">
                 </a>
             </div>
         </div>
@@ -119,7 +119,7 @@
         <div class="row p-0 " data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 order-last col-right-logo">
                 <a href="https://nightfocus.mathysdev.fr" target="blank">
-                    <img class="logo img-fluid" id="img-project" src="/public/images/icon_nightfocus.jpg" alt="Image du projet NightFocus">
+                    <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_nightfocus.jpg" alt="Image du projet NightFocus">
                 </a>
 
             </div>
@@ -154,7 +154,7 @@
             </div>
             <div class="col-lg-6 col-sm-12 order-first col-left-logo">
                 <a href="https://wp-sneakersboutique.mathysdev.fr/" target="blank">
-                    <img class="logo img-fluid" id="img-project" src="/public/images/icon_wp_sneakers_boutique.jpg" alt="Image du projet WP - Sneakers Boutique">
+                    <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_wp_sneakers_boutique.jpg" alt="Image du projet WP - Sneakers Boutique">
                 </a>
             </div>
         </div>
@@ -167,7 +167,7 @@
         <div class="row p-0 " data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 order-last col-right-logo">
                 <a href="https://rl-tournament.mathysdev.fr/" target="blank">
-                    <img class="logo img-fluid" id="img-project" src="/public/images/logo_rl_tournament.jpg" alt="Image du projet RLWT">
+                    <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/logo_rl_tournament.jpg" alt="Image du projet RLWT">
                 </a>
             </div>
             <div class="col-lg-6 col-sm-12 right-text-container">

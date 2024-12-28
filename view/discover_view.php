@@ -155,7 +155,7 @@ for ($i = 0; $i < $nbProjects; $i++) {
                     <div class="project-container w-100">
                         <div class="illustration-container mb-4">
                             <a href="<?php echo $project['link']; ?>">
-                                <img class="discover-illustration" src="/public/images/<?php echo $project['image']; ?>.jpg" alt="">
+                                <img class="discover-illustration" src="/public/images/portfolio/<?php echo $project['image']; ?>.jpg" alt="">
                             </a>
                         </div>
                         <a href="<?php echo $project['link']; ?>">
@@ -181,7 +181,7 @@ for ($i = 0; $i < $nbProjects; $i++) {
                     <div class="project-container w-100">
                         <div class="illustration-container mb-4">
                             <a href="<?php echo $project['link']; ?>">
-                                <img class="discover-illustration" src="/public/images/<?php echo $project['image']; ?>.jpg" alt="image du projet <?php echo $project['image']; ?>">
+                                <img class="discover-illustration" src="/public/images/portfolio/<?php echo $project['image']; ?>.jpg" alt="image du projet <?php echo $project['image']; ?>">
                             </a>
                         </div>
                         <a href="<?php echo $project['link']; ?>">

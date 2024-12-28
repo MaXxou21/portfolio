@@ -97,7 +97,7 @@ a {
     display: block;
 }
 .social-link-item {
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     color: #000;
     transition: color 0.3s;
 }
@@ -106,11 +106,13 @@ a {
     width: 5rem;
     background-color: #000;
     margin: 0 auto;
+    margin-right: 1rem;
 }
 .social-text {
     /*transform: rotate(-90deg);*/
     font-weight: 600;
     font-family: "DM Sans", sans-serif;
+    margin-left: 1rem;
 }
 .social-link-container .fi {
     transform: rotate(90deg);
@@ -121,15 +123,22 @@ a {
 
 
 
+
+
+/* ====== Page ====== */
+
+/* === Hero Section === */
+
 .title-hero-section {
-    height: 600px;
-    padding: 12rem 0 12rem 0;
+    height: 620px;
+    padding: 14rem 0 12rem 0;
 }.text-container {
     z-index: 1;
 }
 .page-title {
     font-size: 7rem!important;
     text-transform: uppercase;
+    margin-bottom: 5rem;
 }
 .subtitle {
     /*font-size: 1.25rem!important;*/
@@ -228,4 +237,14 @@ a {
 .project-title {
     font-weight: 700;
     line-height: 125%;
+}
+.project-tag {
+    font-weight: 600;
+    font-size: 0.8rem!important;
+    color: #fff;
+    padding: 0.3rem 0.6rem;
+    border-radius: 1rem;
+    background-color: #000;
+    display: flex;
+    width: fit-content;
 }
