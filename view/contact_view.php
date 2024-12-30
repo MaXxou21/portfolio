@@ -52,6 +52,9 @@
                         </div>
                     </div>
 
+                    <input type="hidden" name="lastname" id="lastname">
+
+
                     <div class="input-container d-flex" id="input_email">
                         <img class="form-img" style="width: auto;height: 33px;" src="/public/images/icons/message-filled.png" alt="Icon d'e-mail de champ de formulaire">
                         <div class="wave-group">
