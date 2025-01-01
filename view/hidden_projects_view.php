@@ -99,14 +99,16 @@
                     "image" => "pc_build_thumb.webp",
                     "link" => "",
                     "year-tag" => "2024",
-                    "tag" => "Travail personnel"
+                    "tag" => "Travail personnel",
+                    "bonus_tag" => "Page projet détaillée"
                 ],
                 [
                     "title" => "La 1ère Compagnie d'Arc du Dauphiné Grenoble",
                     "image" => "cie_arc_thumb.webp",
                     "link" => "projets-caches/compagnie-arc-grenoble",
                     "year-tag" => "2024",
-                    "tag" => "Travail scolaire"
+                    "tag" => "Travail scolaire",
+                    "bonus_tag" => "Page projet détaillée"
                 ],
                 [
                     "title" => "Sound Re-Design - Jujutsu Kaisen (Anime)",
@@ -127,7 +129,8 @@
                     "image" => "trailer_espagnol_thumb.webp",
                     "link" => "projets-caches/trailer-espagnol",
                     "year-tag" => "2020",
-                    "tag" => "Travail scolaire"
+                    "tag" => "Travail scolaire",
+                    "bonus_tag" => "Page projet détaillée"
                 ],
             ];
         ?>
@@ -153,7 +156,13 @@
                             </div>
                         </a>
                         <p class="project-year-tag"><?= $project['year-tag'] ?></p>
-                        <span class="project-tag"><?= $project['tag'] ?></span>
+                        <div class="d-flex">
+                            <span class="project-tag"><?= $project['tag'] ?></span>
+                            <?php if (isset($project['bonus_tag'])) :
+                                echo '<span class="project-bonus-tag">' . $project['bonus_tag'] . '</span>';
+                            endif; ?>
+                        </div>
+
                     </div>
                 </div>
             <?php endforeach; ?>
@@ -241,7 +250,12 @@
                             <h4 class="project-title"><?= $project['title'] ?></h4>
                         </a>
                         <p class="project-year-tag"><?= $project['year-tag'] ?></p>
-                        <span class="project-tag"><?= $project['tag'] ?></span>
+                        <div class="d-flex">
+                            <span class="project-tag"><?= $project['tag'] ?></span>
+                            <?php if (isset($project['bonus_tag'])) :
+                                echo '<span class="project-bonus-tag">' . $project['bonus_tag'] . '</span>';
+                            endif; ?>
+                        </div>
                     </div>
                 </div>
             <?php endforeach; ?>

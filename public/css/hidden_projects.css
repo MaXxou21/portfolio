@@ -248,3 +248,14 @@ a {
     display: flex;
     width: fit-content;
 }
+.project-bonus-tag {
+    margin-left: 10px;
+    font-weight: 600;
+    font-size: 0.8rem!important;
+    color: #fff;
+    padding: 0.3rem 0.6rem;
+    border-radius: 1rem;
+    background-color: #920000;
+    display: flex;
+    width: fit-content;
+}
