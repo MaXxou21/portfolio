@@ -52,4 +52,14 @@ $(document).ready(function() {
 
     displaySocialMediaLinks();
 
+
+    // Récupérer l'icon de la navbar 
+    const navIcon = document.querySelector('.navbar-logo');
+    // Changer l'attribut "src" de l'icon de la navbar
+    // si url = projets-caches/projet-X
+    if (window.location.pathname.includes('projets-caches/')) {
+        navIcon.src = '/public/images/logo-white-navbar.png';
+    }
+    
+
 });
