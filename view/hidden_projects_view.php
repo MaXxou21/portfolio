@@ -104,7 +104,7 @@
                 [
                     "title" => "La 1ère Compagnie d'Arc du Dauphiné Grenoble",
                     "image" => "cie_arc_thumb.webp",
-                    "link" => "",
+                    "link" => "projets-caches/compagnie-arc-grenoble",
                     "year-tag" => "2024",
                     "tag" => "Travail scolaire"
                 ],

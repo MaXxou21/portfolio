@@ -6,7 +6,7 @@ p {
     font-weight: 400!important;
 }
 a {
-    color: #000;
+    color: #323232;
     text-decoration: none;
 }
 .black-section {
@@ -15,7 +15,7 @@ a {
 }
 .white-section {
     background-color: #fff;
-    color: #000;
+    color: #323232;
 }
 .active {
     opacity: 1;

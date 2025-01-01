@@ -4,6 +4,8 @@ h1, h2, h3, h4, p, a, li {
 
 p {
     font-weight: 400!important;
+    line-height: 1.6!important;
+    margin-bottom: 1.5rem;
 }
 a {
     color: #000;
@@ -15,7 +17,7 @@ a {
 }
 .white-section {
     background-color: #fff;
-    color: #000;
+    color: #323232;
 }
 .active {
     opacity: 1;
@@ -161,7 +163,15 @@ a {
 .first-section {
     padding: 16rem 0 5rem 0;
 }
+.page-title {
+    line-height: 1;
+}
 .subtitle {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #4e4e4e;
+}
+.description {
     font-size: 1.5rem;
     font-weight: 500;
 }
@@ -174,6 +184,11 @@ a {
     font-weight: 400;
     color: #4e4e4e;
 }
+.yt-integration {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
 
 .padding-section {
     padding: 4rem 0;
@@ -182,4 +197,7 @@ a {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 0.5rem;
+}
+.list-details li {
+    margin-bottom: 15px;
 }
