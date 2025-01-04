@@ -68,16 +68,3 @@ function error404_page(){
     // view page 
     include_once 'view/404_view.php';
 }
-
-
-
-function hidden_projects_page(){
-    // view page 
-    include_once 'view/hidden_projects_view.php';
-}
-
-// Page des projets cachés
-function hidden_project_page(){
-    // view page 
-    include_once 'view/template_hidden_project_view.php';
-}

@@ -17,12 +17,6 @@ RewriteRule ^contacter$ index.php?action=contact [L]
 # A propos
 RewriteRule ^a-propos$ index.php?action=about [L]
 
-# Hidden projects page
-RewriteRule ^projets-caches$ index.php?action=hiddenProjects [L]
-
-# Hidden project page
-RewriteRule ^projets-caches/([a-zA-Z0-9-]+)$ index.php?action=hiddenProject&project=$1 [L]
-
 # Pricing
 RewriteRule ^pricing$ index.php?action=pricing [L]
 
