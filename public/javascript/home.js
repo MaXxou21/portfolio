@@ -7,6 +7,8 @@ const background = document.querySelector('.background-hero');
 const background_2 = document.querySelector('.background-hero-2');
 const background_3 = document.querySelector('.background-hero-3');
 
+// Effet parallax pour les éléments de fond
+
 // Fonction pour déplacer le curseur personnalisé
 function moveCursor(e) {
   window.requestAnimationFrame(() => {
