@@ -1,64 +1,101 @@
 .background-hero-wrapper {
-    display: flex;
-    height: 100vh;
-    opacity: 0.8;
-}
-.background-hero {
-    height: 100vh;
     width: 100%;
-    object-fit: cover;
-    /* a l'avant plan */
-    z-index: 3;
-}
-.background-hero-2 {
     height: 100vh;
-    width: 100%;
-    object-fit: cover;
-    /* au plan du milieu */
-    z-index: 2;
+    position: relative;
+    background: none;
 }
-.background-hero-3{
-    height: 100vh;
+.layer1, .layer2, .layer3 {
+    position: relative;
     width: 100%;
-    object-fit: cover;
-    z-index: 1;
+    height: 100%;
+    overflow: hidden;
 }
-.background-hero-4{
-    height: 100vh;
+
+/* clouds positionnement */
+.layer1-cloud1-wrapper {
+    bottom: -60%;
+    left: -10%;
+    z-index: 30;
+}
+.layer1-cloud2-wrapper {
+    top: -20%;
+    right: -42%;
+    z-index: 30;
+}
+
+.layer2-cloud1-wrapper {
+    top: 0%;
+    left: 0%;
+    z-index: 20;
+}
+.layer2-cloud2-wrapper {
+    top: -26%;
+    right: 25%;
+    z-index: 20;
+}
+.layer2-cloud3-wrapper {
+    bottom: 3%;
+    right: 0%;
+    z-index: 20;
+}
+
+.layer3-cloud1-wrapper {
+    top: 20%;
+    right: 33%;
+    z-index: 10;
+}
+
+.background-hero-wrapper video {
+    top: 0;
+    left: 0;
     width: 100%;
+    height: 100%;
     object-fit: cover;
-    z-index: 0;
+    z-index: 1; /* Mettre la vidéo en arrière-plan */
 }
+
 .hero-container {
     max-width: 1400px;
     margin: 0 auto;
-    margin-top: 300px;
-    z-index: 4;
-
+    padding-top: 300px;
+    text-align: center;
+    z-index: 15;
 }
+
+.layer1-cloud1-wrapper, .layer1-cloud2-wrapper,
+.layer2-cloud1-wrapper, .layer2-cloud2-wrapper, .layer2-cloud3-wrapper, .layer3-cloud1-wrapper {
+    /* désactiver le clic */
+    pointer-events: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
 .title-container{
     margin-bottom: 3rem;
 }
-.overtitle{
-    font-size: 2rem;
-    font-weight: 700;
-    letter-spacing: unset;
-    font-family: 'Syne', sans-serif;
-    line-height: 1;
-}
 .parallaxe-title{
-    font-size: 7rem!important;
-    font-weight: 700;
+    font-size: 6rem!important;
+    font-weight: 800;
     letter-spacing: -5px;
     font-family: 'Syne', sans-serif;
     line-height: 1
 }
 .subtitle{
-    font-size: 3rem;
+    font-size: 2.55rem;
     font-weight: 700;
     letter-spacing: 0px;
     font-family: 'Syne', sans-serif;
     line-height: 1;
+    color: #e4e4e4;
 }
 .parallax-text{
     font-size: 1.3rem!important;
@@ -182,9 +219,6 @@ section{
     }
 }
 @media screen and (max-width: 992px){
-    .overtitle{
-        font-size: 1.5rem;
-    }
     .parallaxe-title{
         font-size: 4rem!important;
     }
@@ -236,30 +270,50 @@ section{
     article#index{
         margin-top: 7%;
     }
-    .background{
-        width: 100%;
-        object-fit: cover;
+    .background-hero-wrapper {
+        display: flex;
     }
-    .background-hero {
-        width: 100%;
-        object-fit: cover;
+
+    /* clouds positionnement */
+    .layer1-cloud1-wrapper {
+        bottom: -100%;
+        left: -130%;
     }
-    .background-hero-2 {
-        width: 100%;
-        object-fit: cover;
+    .layer1-cloud2-wrapper {
+        top: -62%;
+        right: -180%;
     }
+
+    .layer2-cloud1-wrapper {
+        top: -30%;
+        left: -90%;
+    }
+    .layer2-cloud2-wrapper {
+        top: 60%;
+        right: 0%;
+    }
+    .layer2-cloud3-wrapper {
+        bottom: -30%;
+        right: -80%;
+    }
+
+    .layer3-cloud1-wrapper {
+        top: 30%;
+        right: 25%;
+    }
+    
+    
     .hero-container {
-        position: absolute;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
         text-align: center;
-        width: 100%;
-        padding: 0 10%;
-        margin: unset;
+        padding-top: 0;
+        margin: auto;
     }
-    .hero-text-title {
-        font-size: 2rem!important;
+
+    .title-container, .parallax-text {
+        padding: 0 8%;
+    }
+    .parallaxe-title {
+        font-size:  3rem!important;
         margin-top: 0;
     }
     .hero-text {
@@ -305,11 +359,19 @@ section{
     }
 }
 @media screen and (max-width: 576px){
-    .overtitle{
-        font-size: 1rem;
+    
+
+    .background-hero-wrapper video {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
     }
-    .parallaxe-title{
-        font-size: 2.5rem!important;
+
+    
+    .parallaxe-title {
+        font-size:  2rem!important;
+        letter-spacing: -2px;
     }
     .subtitle{
         font-size: 1.3rem;
@@ -325,4 +387,47 @@ section{
     article#index{
         margin-top: 13%;
     }
+}
+
+
+
+
+
+
+
+/* Animation for clouds */
+
+@keyframes floatUpDown {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-50px); }
+  100% { transform: translateY(0); }
+}
+
+.float-animation {
+  animation: floatUpDown 8s ease-in-out infinite;
+}
+
+.layer1-cloud1 {
+    animation-delay: 0s;
+    animation-duration: 6s;
+}
+.layer1-cloud2 {
+    animation-delay: 2s;
+    animation-duration: 10s;
+}
+.layer2-cloud1 {
+    animation-delay: 1s;
+    animation-duration: 15s;
+}
+.layer2-cloud2 {
+    animation-delay: 3s;
+    animation-duration: 12s;
+}
+.layer2-cloud3 {
+    animation-delay: 0.5s;
+    animation-duration: 20s;
+}
+.layer3-cloud1 {
+    animation-delay: 2.5s;
+    animation-duration: 25s;
 }

@@ -1,11 +1,22 @@
+
 // Sélection pour le curseur
 const customCursor = document.querySelector('.custom-cursor');
 const buttonsAndLinks = document.querySelectorAll('button, a, .logo-website, .logo, .project-illustration, input');
 // Sélection des éléments HTML nécessaires
-const hero = document.querySelector('.hero');
-const background = document.querySelector('.background-hero');
-const background_2 = document.querySelector('.background-hero-2');
-const background_3 = document.querySelector('.background-hero-3');
+const hero = document.querySelector('.background-hero-wrapper');
+const layer1_cloud1 = document.querySelector('.layer1-cloud1-wrapper');
+const layer1_cloud2 = document.querySelector('.layer1-cloud2-wrapper');
+
+const layer2_cloud1 = document.querySelector('.layer2-cloud1-wrapper');
+const layer2_cloud2 = document.querySelector('.layer2-cloud2-wrapper');
+const layer2_cloud3 = document.querySelector('.layer2-cloud3-wrapper');
+
+const layer3_cloud1 = document.querySelector('.layer3-cloud1-wrapper');
+
+const hero_container = document.querySelector('.hero-container');
+
+
+
 
 // Effet parallax pour les éléments de fond
 
@@ -23,20 +34,17 @@ function moveCursor(e) {
     const deltaY = (e.clientY - centerY) / heroRect.height;
     // Si la largeur de la fenêtre est supérieure à 1200px
     if(window.innerWidth > 1200){
-    // Si l'élément background_3 existe.
-    if(background_3 != null){
-        // Déplacement de l'élément background_3 en fonction des déplacements de la souris
-        background_3.style.transform = `translate3d(${deltaX * 12}px, ${deltaY * 12}px, 0)`;
-    }
-    // Si l'élément background_2 existe
-    if(background_2 != null){
-        // Déplacement de l'élément background_2 en fonction des déplacements de la souris
-        background_2.style.transform = `translate3d(${deltaX * 17}px, ${deltaY * 17}px, 0)`;
-    }
-    // Déplacement de l'élément background en fonction des déplacements de la souris
-    background.style.transform = `translate3d(${deltaX * 27}px, ${deltaY * 27}px, 0)`;
+      layer1_cloud1.style.transform = `translate3d(${deltaX * 80}px, ${deltaY * 80}px, 0)`;
+      layer1_cloud2.style.transform = `translate3d(${deltaX * 100}px, ${deltaY * 100}px, 0)`;
+
+      layer2_cloud1.style.transform = `translate3d(${deltaX * 45}px, ${deltaY * 45}px, 0)`;
+      layer2_cloud2.style.transform = `translate3d(${deltaX * 60}px, ${deltaY * 60}px, 0)`;
+      layer2_cloud3.style.transform = `translate3d(${deltaX * 30}px, ${deltaY * 30}px, 0)`;
+
+      layer3_cloud1.style.transform = `translate3d(${deltaX * 14}px, ${deltaY * 14}px, 0)`;
+      
     // Déplacement de l'élément hero_container en fonction des déplacements de la souris
-    //hero_container.style.transform = `translate3d(${deltaX * 37}px, ${deltaY * 37}px, 0)`;
+    hero_container.style.transform = `translate3d(${deltaX * 25}px, ${deltaY * 25}px, 0)`;
     // Si l'URL est la page d'accueil
     /*if(window.location.pathname == "/" || window.location.pathname == "/accueil"){
         // Déplacement de l'élément navbar_container en fonction des déplacements de la souris

@@ -12,25 +12,53 @@
 <div class="custom-cursor"></div>
 
 <section class="overflow-hidden black-background" id="index">
-    <div class="p-0 container-fluid hero position-relative d-flex">
+    <div class="p-0 container-fluid">
         <div class="background-hero-wrapper">
-            <img class="background-hero position-absolute" src="/public/images/parallaxe/parallaxe-1.webp" alt="Image parallaxe 1">
-            <img class="background-hero-2 position-absolute" src="/public/images/parallaxe/parallaxe-2.webp" alt="Image parallaxe 2">
-            <img class="background-hero-3 position-absolute" src="/public/images/parallaxe/parallaxe-3.webp" alt="Image parallaxe 3">
-            <img class="background-hero-4 position-absolute" src="/public/images/parallaxe/parallaxe-4.webp" alt="Image parallaxe 4">
+
+            <div class="hero-container position-relative">
+                <div class="title-container">
+                    <!--<span class="overtitle">Bienvenue sur</span>-->
+                    <h1 class="parallaxe-title mb-2">Mathysdev.fr</h1>
+                    <span class="mb-4 subtitle">Étudiant Développeur & Concepteur Web</span>
+                </div>
+                <p class="parallax-text">
+                    Découvrez mes réalisations et mes compétences en matière de<br> design, AI design, conception et développement web.
+                </p>
+                <a class="btn btn-light-blue btn-xl text-uppercase mt-2 parallaxe-button on-white-bg" href="/decouvrir">Découvrir</a>
+            </div>
+
+
+            <div class="layer-1">
+                <div class="layer1-cloud1-wrapper position-absolute">
+                    <img class="cloud float-animation layer1-cloud1" src="/public/images/parallax/layer1_cloud1.png" alt="Image parallaxe 1">
+                </div>
+                <div class="layer1-cloud2-wrapper position-absolute">
+                    <img class="cloud float-animation layer1-cloud2" src="/public/images/parallax/layer1_cloud2.png" alt="Image parallaxe 2">
+                </div>
+            </div>
+            <div class="layer-2">
+                <div class="layer2-cloud1-wrapper position-absolute">
+                    <img class="cloud float-animation layer2-cloud1" src="/public/images/parallax/layer2_cloud1.png" alt="Image parallaxe 3">
+                </div>
+                <div class="layer2-cloud2-wrapper position-absolute">
+                    <img class="cloud float-animation layer2-cloud2" src="/public/images/parallax/layer2_cloud2.png" alt="Image parallaxe 4">
+                </div>
+                <div class="layer2-cloud3-wrapper position-absolute">
+                    <img class="cloud float-animation layer2-cloud3" src="/public/images/parallax/layer2_cloud3.png" alt="Image parallaxe 5">
+                </div>
+            </div>
+            <div class="layer-3">
+                <div class="layer3-cloud1-wrapper position-absolute">
+                    <img class="cloud float-animation layer3-cloud1" src="/public/images/parallax/layer3_cloud1.png" alt="Image parallaxe 6">
+                </div>
+            </div>
+            <video class="video-bg position-absolute" autoplay muted loop playsinline>
+                <source src="/public/images/parallax/portfolio_web_bg_blur.mp4" type="video/mp4">
+            </video>
+            
         </div>
 
-        <div class="hero-container">
-            <div class="title-container">
-                <span class="overtitle">Bienvenue sur</span>
-                <h1 class="parallaxe-title mb-4">Mathysdev.fr</h1>
-                <span class="mb-4 subtitle">Étudiant Développeur & Concepteur Web</span>
-            </div>
-            <p class="parallax-text">
-                Découvrez mes réalisations et mes compétences en matière de<br> design, AI design, conception et développement web.
-            </p>
-            <a class="btn btn-light-blue btn-xl text-uppercase mt-2 parallaxe-button" href="/decouvrir">Découvrir</a>
-        </div>
+        
     </div>
 </section>
 

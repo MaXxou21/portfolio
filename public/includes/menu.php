@@ -3,7 +3,7 @@
 
         <a class="navbar-brand" href="/accueil">
             <div class="img-menu-container-index">
-                <img src="/public/images/logo-black-navbar.png" alt="Logo" class="img-menu img-menu-1 navbar-logo">
+                <img src="/public/images/logo-black-navbar_shadow.png" alt="Logo" class="img-menu img-menu-1 navbar-logo">
             </div>
         </a>
 
