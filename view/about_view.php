@@ -26,6 +26,21 @@
 
             <div class="m-auto col-lg-6 col-sm-12" data-aos="fade-right">
                 <h2 class="about-title mb-5">Qui suis-je ?</h2>
+
+                <p>Salut ! Moi, c'est Mathys ! <img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="25" height="25"/> depuis mon plus jeune âge, dès mon premier ordinateur, j’ai commencé à toucher à un maximum de domaines en informatique.</p>
+
+                <p>À 12 ans, j'ai commencé à réaliser des bannières et des logos pour YouTube, je me faisais de l’argent de poche, avec du Photoshop et de la modélisation 3D sur Cinéma 4D. Je maîtrisais aussi déjà les logiciels de montage comme Sony Vegas et par la suite Premiere pro pour réaliser des vidéos.</p>
+
+                <p>Au lycée, j'ai découvert pas mal de nouveau domaine et notamment des langages de programmation grâce à mon bac STI2D, qui était très orienté numérique.</p>
+
+                <p>Par la suite, j’ai décidé de m’engager sur 2 années de BTS Informatique SN IR, où j’ai vraiment touché à tous les domaines techniques de l’informatique et où je me suis pris de passion pour le développement web. J’ai également appris à administrer un VPS/Serveur Web durant ma formation. <img src="/public/images/emojis/Books.png" alt="Books animated" width="25" height="25"/></p>
+
+                <p>J’ai fait une 3ᵉ année en Licence Pro des métiers du numérique en conception, rédaction et réalisation Web dans laquelle j’ai découvert l’ensemble des métiers autours des sites web et particulièrement WordPress. <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="25" height="25"/> À la fin de l’année, on a pu réaliser en groupe un projet réel et complet de A à Z. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/> </p>
+
+                <p>Suite à ma licence, j’ai réalisé un stage de 3 mois au sein d’une Agence Web, dans laquelle j’ai réalisé 4 sites Wordpress pour des entreprises, où j'ai beaucoup appris et pu mettre en pratique ces compétences. <img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="25" height="25"/><img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
+
+
+                <!--
                 <p> Bonjour, moi c'est Mathys ! <img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="25" height="25"/> je suis un jeune étudiant Grenoblois de 20 ans.</p>
 
                 <p>J'ai obtenu un Bac+2 en BTS Informatique et réseaux où j'ai redécouvert le développement Web. J'ai ensuite décidé de poursuivre dans la création de site Web au sein de la licence professionnelle des métiers du numérique, conception, rédaction et réalisation Web. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/></p>
@@ -34,6 +49,7 @@
                     
                 <p>Pour l'instant j'ai créé ces sites Web, pour la plupart en tant que <b>"projets persos"</b> afin de me familiariser avec les langages de programmation, les bases de données, le Webdesign, la conception et l'administration de site WordPress. Je suis passionné par le développement Web et le webdesign, et je souhaite en faire mon métier. <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="25" height="25"/><img src="/public/images/emojis/Artist Palette.png" alt="Artist Palette animated" width="25" height="25"/></p>
                 <p>L'objectif pour moi est de m'améliorer dans la création de site Web en ayant pour objectif de gagner de l'argent et de vivre de ma passion. <img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="25" height="25"/><img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
+                -->
             </div>
 
             <div class="text-center order-last about-illustration-container col-lg-6 col-sm-12 d-flex">
@@ -80,9 +96,11 @@
                     <li class="badge text-bg-light">#Référencement SEO</li>
                     <li class="badge text-bg-light">#Intégration</li>
                     <li class="badge text-bg-light">#Méthodes agiles</li>
-                    <li class="badge text-bg-light">#Webmarketing</li>
+                    <li class="badge text-bg-light">#Scrum</li>
                     <li class="badge text-bg-light">#Gestion de projet</li>
                     <li class="badge text-bg-light">#Product Value Proposition</li>
+                    <li class="badge text-bg-light">#Design thinking</li>
+                    <li class="badge text-bg-light">#Rédaction Web</li>
                 </ul>
             </div>
 
@@ -101,10 +119,38 @@
                     <li class="badge text-bg-light">#Sémiotique</li>
                 </ul>
             </div>
+        </div>
+        <div class="row mt-5" data-aos="fade-up">
+            <div class="col-lg-8 col-sm-12 m-auto">
+                <h3 class="mb-4">Autres <br>comptétences <img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="40" height="40"/></h3>
+                <ul class="p-0 mb-5 mb-lg-0">
+                    <li class="badge text-bg-light">#Science de l'info-com</li>
+                    <li class="badge text-bg-light">#droits de l'internet</li>
+                    <li class="badge text-bg-light">#stratégie des organisations</li>
+                    <li class="badge text-bg-light">#Communication des entreprises</li>
+                    <li class="badge text-bg-light">#Webmarketing</li>
+                    <li class="badge text-bg-light">#Socio-économie</li>
+                    <li class="badge text-bg-light">#Vidéo</li>
+                    <li class="badge text-bg-light">#Photographie</li>
+                    <li class="badge text-bg-light">#Design Sonore</li>
+                    <li class="badge text-bg-light">#Sémiotique</li>
+                </ul>
+            </div>
+        </div>
+
+
     </div>
 </section>
 
-
+<section class="site-section white-background m-0">
+    <div class="container-fluid">
+        <div data-aos="fade-left">
+            <h2 class="about-title mb-5">Qu'est ce que MathysDev.fr ?</h2>
+            <p class="text-extra-large mb-5">Mathysdev.fr <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="40" height="40"/> est mon Serveur Privé Virtuel (VPS) où plutôt un serveur Linux dédié à mes projets. Ici, j’y concentre mes projets en développement et conception Web, ainsi que les travaux que j’ai pu mener dans un cadre professionnel. Je souhaitais montrer de quoi je suis capable en tant qu’amateur passionné par la création d’interface ! <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="40" height="40"/></p>
+        </div>
+    </div>
+</div>
+<!--
 <section class="about-section white-background m-0">
     <div class="container-fluid">
         <div class="row">
@@ -115,13 +161,13 @@
             
             <div class="text-end col-lg-6 col-sm-12" data-aos="fade-left">
                 <h2 class="about-title mb-5">Qu'est ce que MathysDev.fr ?</h2>
-                <p class="mb-5">MathysDev.fr <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="25" height="25"/> est mon VPS ou plutôt mon site personnel dédié à mes projets. Ici, j'y concentre mes projets de développpement et de conception web afin de les partager, recevoir des avis et montrer ce dont je suis capable à mes débuts. Je suis donc un développeur et concepteur amateur passionné par la création de sites internet et d'applications web. <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="25" height="25"/></p>
+                <p class="mb-5">Mathysdev.fr <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="25" height="25"/> est mon VPS ou plutôt mon site personnel dédié à mes projets. Ici, j'y concentre mes projets de développpement et de conception web afin de les partager, recevoir des avis et montrer ce dont je suis capable à mes débuts. Je suis donc un développeur et concepteur amateur passionné par la création de sites internet et d'applications web. <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="25" height="25"/></p>
             </div>
 
         </div>
     </div>
 </section>
-
+-->
 <?php
     $content = ob_get_clean();
     require 'template.php';

@@ -26,7 +26,7 @@ $projects = [
         "description" => "Site vitrine d'une agence de signalétique, enseigne, marquage adhésif.",
         "emoji1" => "Round Pushpin",
         "emoji2" => "Couch and Lamp",
-        "link" => "decouvrir/projet/lumensoft"
+        "link" => "decouvrir/projet/adzif-deco"
     ],
     [
         "title" => "DJ Mariage Grenoble",
@@ -34,7 +34,7 @@ $projects = [
         "description" => "Site vitrine de prestation de DJ pour mariage.",
         "emoji1" => "DVD",
         "emoji2" => "Ring",
-        "link" => "decouvrir/projet/lumensoft"
+        "link" => "decouvrir/projet/dj-mariage-grenoble"
     ],
     [
         "title" => "DJ Entreprise Grenoble",
@@ -42,7 +42,7 @@ $projects = [
         "description" => "Site vitrine de prestation de DJ pour évenements d'entreprise.",
         "emoji1" => "DVD",
         "emoji2" => "Briefcase",
-        "link" => "decouvrir/projet/lumensoft"
+        "link" => "decouvrir/projet/dj-entreprise-grenoble"
     ],
     [
         "title" => "DJ Pixa-Event - DJ & Événementiel",

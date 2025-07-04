@@ -1,6 +1,7 @@
 <?php
 
 function home_page(){
+    $page = 'accueil';
     // view page 
     include_once 'view/home_view.php';
 }

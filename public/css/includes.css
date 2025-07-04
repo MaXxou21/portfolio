@@ -44,7 +44,7 @@ h2{
     line-height: 1;
 }
 h3{
-    font-size: 2.1rem!important;
+    font-size: 2.1rem;
     font-weight: 700;
     line-height: 125%;
     letter-spacing: unset;
@@ -65,7 +65,7 @@ p{
 	font-size: 1.1rem!important;
 }*/
 p{
-    font-size: 1.1rem!important;
+    font-size: 1.1rem;
     letter-spacing: -0.02em;
     /* color: #1F2122; */
     margin-top: 12px;
@@ -90,14 +90,11 @@ li{
 .navbar{
     position: absolute;
     width: 100%;
-    top: 0;
-    right: 0;
-    left: 0;
     z-index: 99;
-    padding-left: 5rem;
-    padding-right: 5rem;
-    font-size: 1.5rem;
-    padding-top: 3rem;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    font-size: 1.2rem;
+    padding-top: 2rem;
     padding-bottom: 2rem;
     transition: all 0.3s ease-in-out;
     /* Annuler transition sur la box-shadow */
@@ -138,6 +135,9 @@ nav.scrolled {
     margin-left: 1.6rem;
     margin-right: 1.6rem;
 }
+.nav-link:hover{
+    color: white;
+}
 
 .nav-item:hover{
     transition: all 0.3s ease-in-out;
@@ -150,7 +150,8 @@ nav.scrolled {
     position: absolute;
     width: 100%;
     transform: scaleX(0);
-    height: 1px;
+    height: 3px;
+    border-radius: 3px;
     bottom: 0;
     left: 0;
     background-color: #ffffff;

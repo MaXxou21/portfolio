@@ -56,8 +56,7 @@
 
 .hero-container {
     max-width: 1400px;
-    margin: 0 auto;
-    padding-top: 300px;
+    margin: auto;
     text-align: center;
     z-index: 15;
 }
@@ -102,27 +101,62 @@
     line-height: 1.8;
 }
 
-section{
-    overflow: hidden;
-}
+
 .aboutme {
-    padding-top: 10rem;
-    padding-bottom: 10rem;
-    padding-left: 14rem;
-    padding-right: 14rem;
+    padding-top: 14rem;
+    padding-bottom: 14rem; /* -2 pour compenser les 3deg de skew */
     background-color: #1F2122;
     position: relative;
-    z-index: 3;
+    z-index: 5;
 }
+/*
+.aboutme::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background: inherit;
+    z-index: -1;
+    bottom: 0;
+    transform-origin: left bottom;
+    transform: skewY(3deg);
+}*/
+/*
+.text-inclinaison {
+    transform: skewY(3deg);
+}
+.text-perspective {
+    transform: perspective(800px) rotateY(10deg);
+}
+*/
+
 .about {
-    padding-top: 10rem;
-    padding-bottom: 10rem;
-    padding-left: 20rem;
-    padding-right: 20rem;
+    padding-top: 14rem; /* +2 pour compenser les 3deg de skew */
+    padding-bottom: 14rem; /* -2 pour compenser les 3deg de skew */
     background-color: #1F2122;
     position: relative;
-    z-index: 3;
+    z-index: 2;
 }
+/*
+.about::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background: inherit;
+    z-index: -1;
+    bottom: 0;
+    transform-origin: right bottom;
+    transform: skewY(-3deg);
+}*/
+
+.experience-title {
+    font-size: 2rem;
+}
+.mt--5px {
+    margin-top: -5px;
+}
+
 .logo-website {
     margin: auto;
     width: 300px;
@@ -135,8 +169,6 @@ section{
 
 .project-section{
     margin: 0;
-    padding-left: 15rem;
-    padding-right: 15rem;
     padding-top: 6rem;
     padding-bottom: 6rem;
 }
@@ -144,7 +176,7 @@ section{
     margin-bottom: 6rem;
 }
 .first_project_section{
-    padding-top: 12rem!important;
+    padding-top: 14rem!important; /* +2 pour compenser les 3deg de skew */
 }
 .left-text-container{
     /* centrer le texte verticalement */
@@ -195,30 +227,52 @@ section{
     h3 br{
         display: none;
     }
-    .project-section{
-        padding-left: 10rem;
-        padding-right: 10rem;
+
+    /* clouds positionnement */
+    .layer1-cloud1-wrapper {
+        bottom: -65%;
+        left: -15%;
+    }
+    .layer1-cloud2-wrapper {
+        top: -30%;
+        right: -52%;
+    }
+
+    .layer2-cloud1-wrapper {
+        top: -10%;
+        left: -10%;
+    }
+    .layer2-cloud3-wrapper {
+        bottom: -7%;
+        right: -7%;
     }
 }
 @media screen and (max-width: 1200px) {
-    .hero-container {
-        margin: 0 5rem;
-        margin-top: 200px;
+    /* clouds positionnement */
+    .layer1-cloud1-wrapper {
+        bottom: -70%;
+        left: -20%;
     }
-    .project-section{
-        padding-left: 3rem;
-        padding-right: 3rem;
+    .layer1-cloud2-wrapper {
+        top: -40%;
+        right: -62%;
     }
-    .aboutme{
-        padding-left: 3rem;
-        padding-right: 3rem;
+
+    .layer2-cloud1-wrapper {
+        top: -20%;
+        left: -20%;
     }
-    .about{
-        padding-left: 3rem;
-        padding-right: 3rem;
+    .layer2-cloud3-wrapper {
+        bottom: -15%;
+        right: -15%;
     }
 }
 @media screen and (max-width: 992px){
+    /* clouds positionnement */
+    .layer1-cloud1-wrapper {
+        bottom: -75%;
+        left: -50%;
+    }
     .parallaxe-title{
         font-size: 4rem!important;
     }
@@ -234,10 +288,6 @@ section{
     }
     .about-text-container{
         text-align: start!important;
-    }
-    .project-section{
-        padding-left: 3rem;
-        padding-right: 3rem;
     }
     .left-text-container{
         text-align: center!important;
@@ -276,32 +326,26 @@ section{
 
     /* clouds positionnement */
     .layer1-cloud1-wrapper {
-        bottom: -100%;
-        left: -130%;
+        bottom: -70%;
+        left: -70%;
     }
     .layer1-cloud2-wrapper {
-        top: -62%;
-        right: -180%;
+        top: -45%;
+        right: -82%;
     }
 
     .layer2-cloud1-wrapper {
-        top: -30%;
-        left: -90%;
+        top: -20%;
+        left: -50%;
     }
     .layer2-cloud2-wrapper {
-        top: 60%;
-        right: 0%;
-    }
+    top: -20%;
+    right: 5%;
+}
     .layer2-cloud3-wrapper {
-        bottom: -30%;
-        right: -80%;
+        bottom: -10%;
+        right: -30%;
     }
-
-    .layer3-cloud1-wrapper {
-        top: 30%;
-        right: 25%;
-    }
-    
     
     .hero-container {
         text-align: center;
@@ -316,6 +360,9 @@ section{
         font-size:  3rem!important;
         margin-top: 0;
     }
+    .parallax-text br{
+        display: none;
+    }
     .hero-text {
         font-size: 1.2rem;
     }
@@ -325,14 +372,10 @@ section{
     .aboutme{
         padding-top: 9rem;
         padding-bottom: 9rem;
-        padding-left: 1rem;
-        padding-right: 1rem;
     }
     .about{
         padding-top: 9rem;
         padding-bottom: 9rem;
-        padding-left: 1rem;
-        padding-right: 1rem;
     }
     .about-illustration-container{
         margin-bottom: 1.5rem;
@@ -342,10 +385,6 @@ section{
     }
     .about-title{
         font-size: 2rem!important;
-    }
-    .project-section{
-        padding-left: 1rem;
-        padding-right: 1rem;
     }
     .logo{
         width: 300px;
@@ -387,6 +426,35 @@ section{
     article#index{
         margin-top: 13%;
     }
+
+    /* clouds positionnement */
+    .layer1-cloud1-wrapper {
+        bottom: -100%;
+        left: -130%;
+    }
+    .layer1-cloud2-wrapper {
+        top: -62%;
+        right: -180%;
+    }
+
+    .layer2-cloud1-wrapper {
+        top: -30%;
+        left: -90%;
+    }
+    .layer2-cloud2-wrapper {
+        top: 60%;
+        right: 0%;
+    }
+    .layer2-cloud3-wrapper {
+        bottom: -30%;
+        right: -80%;
+    }
+
+    .layer3-cloud1-wrapper {
+        top: 30%;
+        right: 25%;
+    }
+    
 }
 
 

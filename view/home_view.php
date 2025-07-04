@@ -13,7 +13,7 @@
 
 <section class="overflow-hidden black-background" id="index">
     <div class="p-0 container-fluid">
-        <div class="background-hero-wrapper">
+        <div class="background-hero-wrapper d-flex">
 
             <div class="hero-container position-relative">
                 <div class="title-container">
@@ -22,7 +22,7 @@
                     <span class="mb-4 subtitle">Étudiant Développeur & Concepteur Web</span>
                 </div>
                 <p class="parallax-text">
-                    Découvrez mes réalisations et mes compétences en matière de<br> design, AI design, conception et développement web.
+                    Développeur web full-stack junior avec des affinités PHP et<br> concepteur web avec WordPress sur Grenoble, passionné d’UI UX.
                 </p>
                 <a class="btn btn-light-blue btn-xl text-uppercase mt-2 parallaxe-button on-white-bg" href="/decouvrir">Découvrir</a>
             </div>
@@ -64,18 +64,23 @@
 
 
 
-<section class="aboutme black-background">
-    <div class="container-fluid">
+<section class="aboutme white-background">
+    <div class="container">
         <div class="row">
-
             <div class="m-auto col-lg-6 col-sm-12" data-aos="fade-right">
-                <h2 class="about-title mb-5">À propos de moi ?</h2>
-                <ul class="mb-4">
-                    <li>Je suis un jeune développeur Web, <b>en formation</b> dans le supérieur.<img src="/public/images/emojis/Graduation Cap.png" alt="Graduation Cap animated" width="25" height="25"/></li>
-                    <li><b>Ma passion ?</b> Le développement, la conception Web, et le Web design.<img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/></li>
-                    <li>Je suis actuellement en formation au sein de la licence professionnelle <b>métiers du numérique</b> à <b>l'Université Grenoble Alpes</b>.<img src="/public/images/emojis/School.png" alt="School animated" width="25" height="25"/></li>
-                </ul>
-                <a class="btn btn-light-blue btn-xl text-uppercase mt-3" href="/a-propos">En savoir plus</a>
+                <div class="text-inclinaison">
+                    <h2 class="about-title mb-5">À propos de moi ?</h2>
+                    <p>Depuis mes 12 ans, je m'intéresse à tout ce qui gravite autour du numérique : design graphique, vidéo, 3D... puis le développement web est devenu une vraie passion pour moi. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/></p>
+                    <p>Aujourd'hui, j'essaye de combiner mes compétences créatives et techniques pour créer des interfaces modernes et fonctionnelles. <img src="/public/images/emojis/Technologist Light Skin Tone.png" alt="Technologist Light Skin Tone animated" width="25" height="25"/></p>
+                    <!--
+                    <ul class="mb-4">
+                        <li>Je suis un jeune développeur Web, <b>en formation</b> qui adore apprendre.<img src="/public/images/emojis/Graduation Cap.png" alt="Graduation Cap animated" width="25" height="25"/></li>
+                        <li><b>Ma passion ?</b> Le développement, la conception Web, et le Web design.<img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/></li>
+                        <li>Je suis actuellement en formation au sein de la licence professionnelle <b>métiers du numérique</b> à <b>l'Université Grenoble Alpes</b>.<img src="/public/images/emojis/School.png" alt="School animated" width="25" height="25"/></li>
+                    </ul>
+                    -->
+                    <a class="btn btn-faded btn-xl text-uppercase mt-3" href="/a-propos">Mes compétences</a>
+                </div>
             </div>
 
             <div class="text-center order-last about-illustration-container col-lg-6 col-sm-12">
@@ -91,35 +96,73 @@
 
 
 
-<section class="about white-background m-0" id="about">
-    <div class="container-fluid">
+<section class="about black-background m-0 overflow-hidden" id="about">
+    <div class="container">
+        <h2 class="mb-5">Mon expérience professionnelle</h2>
+
+        <div class="experience-container mb-5">
+            <div class="d-flex align-items-center">
+                <img class="mt--5px" src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="40" height="40">
+                <span class="experience-date ms-2">2024 - Aujourd'hui</span>
+            </div>
+            <h3 class="experience-title">Linaven - Concepteur Web</h3>
+            <p class="experience-texte"><i>Stage de 3 mois au sein d'une agence Web.</i></p>
+        </div>
+
+        <div class="experience-container mb-5">
+            <div class="d-flex align-items-center">
+                <img src="/public/images/emojis/Graduation Cap.png" alt="graduation cap animated" width="40" height="40"/>
+                <span class="experience-date ms-2">2023 - 2024</span>
+            </div>
+            <h3 class="experience-title">Licence pro - métiers du numérique</h3>
+            <p class="experience-texte"><i>Conception, rédaction et réalisation Web + Communication.</i></p>
+        </div>
+
+        <div class="experience-container mb-5">
+            <div class="d-flex align-items-center">
+                <img src="/public/images/emojis/Graduation Cap.png" alt="graduation cap animated" width="40" height="40"/>
+                <span class="experience-date ms-2">2021 - 2023</span>
+            </div>
+            <h3 class="experience-title">BTS - SN Informatique et Réseaux</h3>
+            <p class="experience-texte"><i>2 années d'informatique et de développement Web avec mention très bien.</i></p>
+        </div>
+            
+    </div>
+</section>
+
+
+<!--
+<section class="about black-background m-0 overflow-hidden" id="about">
+    <div class="container">
         <div class="row">
 
             <div class="text-center d-flex about-illustration-container col-lg-4 col-sm-12">
-                <img class="logo-website img-fluid" src="/public/images/portfolio/logo-white.png" alt="Logo du site version white">
+                <img class="logo-website img-fluid" src="/public/images/portfolio/logo-black.png" alt="Logo du site version white">
             </div>
             
             <div class="m-auto text-start col-lg-8 col-sm-12" data-aos="fade-left">
-                <h2 class="about-title mb-5">MathysDev.fr c'est quoi ?</h2>
-                <p>Bienvenue sur mon site personnel dédié à mes projets de développement web. <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="25" height="25"/></p>
+                <div class="text-perspective">
+                    <h2 class="about-title mb-5">MathysDev.fr c'est quoi ?</h2>
+                    <p>Bienvenue sur mon site personnel dédié à mes projets de développement web. <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="25" height="25"/></p>
 
-                <p>Je mélange mes compétences en <b>développement web</b>, en <b>webdesign</b> et en utilisant des créations d'IA. <img src="/public/images/emojis/Robot.png" alt="Robot animated" width="25" height="25"/></p>
+                    <p>Je mélange mes compétences en <b>développement web</b>, en <b>webdesign</b> et en utilisant des créations d'IA. <img src="/public/images/emojis/Robot.png" alt="Robot animated" width="25" height="25"/></p>
 
-                <p class="mb-4">L'objectif est de créer des sites design pour m'entraîner et devenir encore meilleur dans ce domaine. <img src="/public/images/emojis/Smiling_Face.png" alt="Smiling Face animated" width="25" height="25"/></p>
+                    <p class="mb-4">L'objectif est de créer des sites design pour m'entraîner et devenir encore meilleur dans ce domaine. <img src="/public/images/emojis/Smiling_Face.png" alt="Smiling Face animated" width="25" height="25"/></p>
 
-                <a class="btn btn-light-blue btn-xl text-uppercase mt-4 on-white-bg" id="button" href="/contacter">Questions ?</a>
+                    <a class="btn btn-light-blue btn-xl text-uppercase mt-4 on-white-bg" id="button" href="/contacter">Questions ?</a>
+                </div>
             </div>
 
         </div>
     </div>
 </section>
+-->
 
 
 
-
-<section class="project-section black-background first_project_section">
+<section class="project-section grey-background first_project_section overflow-hidden">
     <h2 class="text-center">Voir mes créations ? <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="64" height="64"/></h2>
-    <div class="p-0 container-fluid w-100">
+    <div class="p-0 container w-100">
         <div class="row p-0" data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 left-text-container">
                 <h3>Licence professionnelle <br>Métiers du Numérique
@@ -142,8 +185,8 @@
 
 
 
-<section class="project-section black-background" id="sumexp">
-    <div class="p-0 container-fluid w-100">
+<section class="project-section grey-background overflow-hidden" id="sumexp">
+    <div class="p-0 container w-100">
         <div class="row p-0 " data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 order-last col-right-logo">
                 <a href="https://nightfocus.mathysdev.fr" target="blank">
@@ -167,8 +210,8 @@
 
 
 
-<section class="project-section black-background" id="wp-sneakers">
-    <div class="p-0 container-fluid w-100">
+<section class="project-section grey-background overflow-hidden" id="wp-sneakers">
+    <div class="p-0 container w-100">
         <div class="row p-0" data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 left-text-container">
                 <h3>WordPress - Sneakers Boutique
@@ -190,8 +233,8 @@
 </section>
 
 
-<section class="project-section black-background" id="rl-winter">
-    <div class="p-0 container-fluid w-100">
+<section class="project-section grey-background overflow-hidden" id="rl-winter">
+    <div class="p-0 container w-100">
         <div class="row p-0 " data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 order-last col-right-logo">
                 <a href="https://rl-tournament.mathysdev.fr/" target="blank">
@@ -213,8 +256,8 @@
 
 
 
-<section class="project-section black-background last-project-section">
-    <div class="p-0 container-fluid w-100 text-center" data-aos="fade-up" data-aos-anchor-placement="center-center">
+<section class="project-section black-background last-project-section overflow-hidden">
+    <div class="p-0 container w-100 text-center" data-aos="fade-up" data-aos-anchor-placement="center-center">
         <h2>D'autres projets ? <img src="/public/images/emojis/Magic Wand.png" alt="Magic Wand animated" width="64" height="64"/></h2>
         <a class="btn btn-light-blue btn-xl text-uppercase mt-3" href="/decouvrir">Découvrir</a>
     </div>

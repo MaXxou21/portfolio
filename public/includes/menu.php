@@ -3,7 +3,11 @@
 
         <a class="navbar-brand" href="/accueil">
             <div class="img-menu-container-index">
-                <img src="/public/images/logo-black-navbar_shadow.png" alt="Logo" class="img-menu img-menu-1 navbar-logo">
+                <?php if (isset($page) && $page === 'accueil') { ?>
+                    <img src="/public/images/logo-white-navbar.png" alt="Logo" class="img-menu img-menu-1 navbar-logo">
+                <?php } else { ?>
+                    <img src="/public/images/logo-black-navbar.png" alt="Logo" class="img-menu img-menu-1 navbar-logo">
+                <?php } ?>
             </div>
         </a>
 
@@ -14,7 +18,7 @@
                 <span></span>
                 <span></span>
             </label>
-        </button>
+        </button> 
 
         <div class="collapse navbar-collapse" id="navbarResponsive">
             <ul class="navbar-nav ms-auto">
