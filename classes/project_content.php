@@ -9,6 +9,15 @@ class Project_content{
     public $hero_h2_title;
     public $hero_text;
     public $project_illustration;
+    public $project_illustration_2;
+    public $project_illustration_3;
+    public $project_illustration_4;
+    public $project_illustration_5;
+    public $project_illustration_6;
+    public $project_illustration_7;
+    public $project_illustration_8;
+    public $project_illustration_9;
+    public $project_illustration_10;
     public $objectives_text;
     public $project_name;
     public $project_introduction;
@@ -48,7 +57,7 @@ class Project_content{
     
     function select_project_content($url_project_name){
         $query = "SELECT
-                    id, url_project_name, hero_h2_title, hero_text, project_illustration, objectives_text, project_name, project_introduction, project_status, project_link, description_text, parallax_section_class, parallax_picture, technical_features
+                    id, url_project_name, hero_h2_title, hero_text, project_illustration, project_illustration_2, project_illustration_3, project_illustration_4, project_illustration_5, project_illustration_6, project_illustration_7, project_illustration_8, project_illustration_9, project_illustration_10, objectives_text, project_name, project_introduction, project_status, project_link, description_text, parallax_section_class, parallax_picture, technical_features
                 FROM
                     " . $this->table_name . "
                 WHERE

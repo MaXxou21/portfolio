@@ -85,12 +85,29 @@ getLikes();
 
 
 
+
+
+// modal principal
 function openModal() {
   document.getElementById('modal').style.display = 'block';
+  // Récupérer l'id de l'image cliquée
+  var imgId = event.target.id;
+  // Créer l'id de l'image dans le modal
+  var modalImg = "modal-img-" + imgId;
+  // Récupérer l'élément image dans le modal
+  var modalImgElement = document.getElementById(modalImg);
+  // définir block l'image dans le modal
+  modalImgElement.style.display = 'block';
 }
 
 function closeModal() {
   document.getElementById('modal').style.display = 'none';
+  // Récupérer tous les éléments image dans le modal
+  var modalImgs = document.querySelectorAll('.modal-img');
+  // Boucle pour cacher toutes les images dans le modal
+  modalImgs.forEach(function(img) {
+    img.style.display = 'none';
+  });
 }
 
 var window = document.getElementById('modal');

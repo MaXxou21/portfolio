@@ -144,10 +144,17 @@
 
 <section class="site-section white-background m-0">
     <div class="container-fluid">
-        <div data-aos="fade-left">
-            <h2 class="about-title mb-5">Qu'est ce que MathysDev.fr ?</h2>
-            <p class="text-extra-large mb-5">Mathysdev.fr <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="40" height="40"/> est mon Serveur Privé Virtuel (VPS) où plutôt un serveur Linux dédié à mes projets. Ici, j’y concentre mes projets en développement et conception Web, ainsi que les travaux que j’ai pu mener dans un cadre professionnel. Je souhaitais montrer de quoi je suis capable en tant qu’amateur passionné par la création d’interface ! <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="40" height="40"/></p>
-        </div>
+        <div class="row">
+
+            <div class="text-center d-flex about-illustration-container col-lg-4 col-sm-12">
+                <img class="img-fluid m-auto icono-img" src="/public/images/icono.png" alt="">
+            </div>
+            
+            <div class="col-lg-8 col-sm-12 ps-5 m-auto" data-aos="fade-left">
+                <h2 class="about-title mb-4">Qu'est ce que MathysDev.fr ?</h2>
+                <p class="">Mathysdev.fr <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="20" height="20"/> est mon Serveur Privé Virtuel (VPS) où plutôt un serveur Linux dédié à mes projets. Ici, j’y concentre mes projets en développement et conception Web, ainsi que les travaux que j’ai pu mener dans un cadre professionnel.<img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="20" height="20"/></p>
+            </div>
+
     </div>
 </div>
 <!--

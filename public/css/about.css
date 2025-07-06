@@ -38,11 +38,11 @@ section{
 
 }
 
-.text-extra-large {
-    font-size: 2rem;
-    line-height: 1.5;
-    font-weight: 500;
+.icono-img {
+    width: 100%;
+    height: fit-content;
 }
+
 @media screen and (max-width: 1800px){
     .about-section, .site-section{
         padding-left: 8rem;

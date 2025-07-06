@@ -35,16 +35,28 @@
     overflow: hidden;
     border-radius: 60px;
 }
+.container-project-img-secondary {
+    border-radius: 20px;
+    overflow: hidden;
+}
+
 .container-second-img{
     display: grid;
-    grid-template-columns: calc(50% - 0px) calc(50% - 0px);
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.project-illustration-secondary {
+    width: 100%;
+    height: auto;
 }
 
 .project-illustration{
     width: 100%;
     height: auto;
 }
-.project-illustration:hover{
+.project-illustration:hover, .project-illustration-secondary:hover{
     transform: scale(1.1);
     transition: all 0.3s ease-in-out;
 }
@@ -234,6 +246,7 @@ h3 {
 }
 .modal-img{
     border-radius: 23px;
+    display: none; /* Hide all images by default */
 }
 
 .close{

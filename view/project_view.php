@@ -13,11 +13,23 @@
 
 <div class="custom-cursor"></div>
 
+
 <div id="modal" class="modal modal-outside">
     <div class="modal-content">
         <span class="close cursor btn-faded on-white-bg" onclick="closeModal()">&times;</span>
-        <img id="modal-img" class="modal-img" src="/public/images/projects/<?= $project_content->project_illustration ?>.webp">
+        <img id="modal-img-1" class="modal-img" src="/public/images/projects/<?= $project_content->project_illustration ?>.webp">
+        <?php
+        // Boucle pour afficher les images supplémentaires si elles existent
+        for ($i = 2; $i <= 10; $i++) {
+            $property = 'project_illustration_' . $i;
+            if ($project_content->$property == '1') {
+                echo '<img id="modal-img-' . $i . '" class="modal-img" src="/public/images/projects/' . $project_content->project_illustration . '_' . $i . '.webp">';
+            }
+        }
+        ?>
+
     </div>
+    
 </div>
 
 <section class="hero-title black-background m-0">
@@ -34,11 +46,24 @@
         <div class="left-col container-img">
             <div class="container-project-img">
                 <a onclick="openModal()">
-                    <img class="project-illustration" src="/public/images/projects/<?= $project_content->project_illustration ?>_mini.webp">
+                    <img id="1" class="project-illustration" src="/public/images/projects/<?= $project_content->project_illustration ?>_mini.webp">
                 </a>
             </div>
 
             <div class="container-second-img">
+                <?php 
+                // Boucle pour afficher les images supplémentaires si elles existent
+                for ($i = 2; $i <= 10; $i++) {
+                    $property = 'project_illustration_' . $i;
+                    if ($project_content->$property == '1') {
+                        echo '<div class="container-project-img-secondary">
+                                <a onclick="openModal()">
+                                    <img id="' . $i . '" class="project-illustration-secondary" src="/public/images/projects/' . $project_content->project_illustration . '_' . $i . '_mini.webp">
+                                </a>
+                              </div>';
+                    }
+                }
+                ?>
             </div>
 
             <div class="pt-4 first-informations text-start">
