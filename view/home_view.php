@@ -70,8 +70,8 @@
             <div class="m-auto col-lg-6 col-sm-12" data-aos="fade-right">
                 <div class="text-inclinaison">
                     <h2 class="about-title mb-5">À propos de moi ?</h2>
-                    <p>Depuis mes 12 ans, je m'intéresse à tout ce qui gravite autour du numérique : design graphique, vidéo, 3D... puis le développement web est devenu une vraie passion pour moi. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/></p>
-                    <p>Aujourd'hui, j'essaye de combiner mes compétences créatives et techniques pour créer des interfaces modernes et fonctionnelles. <img src="/public/images/emojis/Technologist Light Skin Tone.png" alt="Technologist Light Skin Tone animated" width="25" height="25"/></p>
+                    <p>Depuis mes 12 ans, je m'intéresse à tout ce qui gravite autour du numérique : design graphique, vidéo, 3D... puis le développement web est devenu une passion pour moi. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/></p>
+                    <p>Aujourd'hui, j'essaye de combiner mes compétences créatives et techniques en informatique pour créer des interfaces modernes et fonctionnelles. <img src="/public/images/emojis/Technologist Light Skin Tone.png" alt="Technologist Light Skin Tone animated" width="25" height="25"/></p>
                     <!--
                     <ul class="mb-4">
                         <li>Je suis un jeune développeur Web, <b>en formation</b> qui adore apprendre.<img src="/public/images/emojis/Graduation Cap.png" alt="Graduation Cap animated" width="25" height="25"/></li>
@@ -84,7 +84,7 @@
             </div>
 
             <div class="text-center order-last about-illustration-container col-lg-6 col-sm-12">
-                <img class="logo-website d-flex img-fluid" src="/public/images/portfolio/logo3d.png" alt="">
+                <img class="logo-website d-flex img-fluid" src="/public/images/portfolio/my_render_logo.webp" alt="">
                 <h3 class="mt-3">Mathys</h3>
                 <p>Étudiant de 20 ans <img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
             </div>

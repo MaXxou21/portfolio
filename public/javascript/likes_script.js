@@ -98,7 +98,29 @@ function openModal() {
   var modalImgElement = document.getElementById(modalImg);
   // définir block l'image dans le modal
   modalImgElement.style.display = 'block';
+  // remettre le scroll en haut du modal
+  document.getElementById('modal').scrollTop = 0;
 }
+
+
+// Fonction pour changer d'image dans le modal
+function plusSlides(n) {
+  // Récupérer tous les éléments image dans le modal
+  var modalImgs = document.querySelectorAll('.modal-img');
+  // Trouver l'index de l'image actuellement affichée
+  var currentIndex = Array.from(modalImgs).findIndex(img => img.style.display === 'block');
+  // Cacher l'image actuellement affichée
+  if (currentIndex !== -1) {
+    modalImgs[currentIndex].style.display = 'none';
+  }
+  // Calculer le nouvel index
+  var newIndex = (currentIndex + n + modalImgs.length) % modalImgs.length;
+  // Afficher la nouvelle image
+  modalImgs[newIndex].style.display = 'block';
+  // remettre le scroll en haut du modal
+  document.getElementById('modal').scrollTop = 0;
+}
+
 
 function closeModal() {
   document.getElementById('modal').style.display = 'none';

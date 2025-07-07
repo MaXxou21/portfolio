@@ -16,6 +16,10 @@
 
 <div id="modal" class="modal modal-outside">
     <div class="modal-content">
+
+        <span class="previous-btn cursor on-white-bg" onclick="plusSlides(-1)">&lt;</span>
+        <span class="next-btn cursor on-white-bg" onclick="plusSlides(1)">&gt;</span>
+
         <span class="close cursor btn-faded on-white-bg" onclick="closeModal()">&times;</span>
         <img id="modal-img-1" class="modal-img" src="/public/images/projects/<?= $project_content->project_illustration ?>.webp">
         <?php
