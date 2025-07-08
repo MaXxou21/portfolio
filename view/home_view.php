@@ -24,6 +24,12 @@
                 <p class="parallax-text">
                     Développeur web full-stack junior avec des affinités PHP et<br> concepteur web avec WordPress sur Grenoble, passionné d’UI UX.
                 </p>
+                <button class="learn-more">
+                    <span class="circle" aria-hidden="true">
+                    <span class="icon arrow"></span>
+                    </span>
+                    <span class="button-text">scroll</span>
+                </button>
                 <a class="btn btn-light-blue btn-xl text-uppercase mt-2 parallaxe-button on-white-bg" href="/decouvrir">Découvrir</a>
             </div>
 
@@ -100,32 +106,64 @@
     <div class="container">
         <h2 class="mb-5">Mon expérience professionnelle</h2>
 
-        <div class="experience-container mb-5">
-            <div class="d-flex align-items-center">
-                <img class="mt--5px" src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="40" height="40">
-                <span class="experience-date ms-2">2024 - Aujourd'hui</span>
-            </div>
-            <h3 class="experience-title">Linaven - Concepteur Web</h3>
-            <p class="experience-texte"><i>Stage de 3 mois au sein d'une agence Web.</i></p>
-        </div>
+        <div class="row">
 
-        <div class="experience-container mb-5">
-            <div class="d-flex align-items-center">
-                <img src="/public/images/emojis/Graduation Cap.png" alt="graduation cap animated" width="40" height="40"/>
-                <span class="experience-date ms-2">2023 - 2024</span>
-            </div>
-            <h3 class="experience-title">Licence pro - métiers du numérique</h3>
-            <p class="experience-texte"><i>Conception, rédaction et réalisation Web + Communication.</i></p>
-        </div>
+            <div class="col-lg-6 col-sm-12 pe-5 border-end">
 
-        <div class="experience-container mb-5">
-            <div class="d-flex align-items-center">
-                <img src="/public/images/emojis/Graduation Cap.png" alt="graduation cap animated" width="40" height="40"/>
-                <span class="experience-date ms-2">2021 - 2023</span>
+                <div class="experience-container mb-5">
+                    <div class="d-flex align-items-center">
+                        <img class="mt--5px" src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="40" height="40">
+                        <span class="experience-date ms-2">2024</span>
+                    </div>
+                    <h3 class="experience-title">Linaven - Concepteur Web</h3>
+                    <p class="experience-texte"><i>Stage de 3 mois au sein d'une agence Web.</i></p>
+                </div>
+
+                <div class="experience-container mb-5">
+                    <div class="d-flex align-items-center">
+                        <img src="/public/images/emojis/Graduation Cap.png" alt="graduation cap animated" width="40" height="40"/>
+                        <span class="experience-date ms-2">2023 - 2024</span>
+                    </div>
+                    <h3 class="experience-title">Licence pro - métiers du numérique</h3>
+                    <p class="experience-texte"><i>Conception, rédaction et réalisation Web + Communication.</i></p>
+                </div>
+
+                <div class="experience-container mb-5">
+                    <div class="d-flex align-items-center">
+                        <img class="mt--5px" src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="40" height="40">
+                        <span class="experience-date ms-2">2022</span>
+                    </div>
+                    <h3 class="experience-title">Stage Informatique - Mairie de Meylan</h3>
+                    <p class="experience-texte"><i>Mise en place de 2 serveurs, un serveur FOG et un RDS pour le déploiement du télétravail dans la mairie.</i></p>
+                </div>
+
             </div>
-            <h3 class="experience-title">BTS - SN Informatique et Réseaux</h3>
-            <p class="experience-texte"><i>2 années d'informatique et de développement Web avec mention très bien.</i></p>
-        </div>
+
+            <div class="col-lg-6 col-sm-12 ps-5">
+
+                <div class="experience-container mb-5">
+                    <div class="d-flex align-items-center">
+                        <img src="/public/images/emojis/Graduation Cap.png" alt="graduation cap animated" width="40" height="40"/>
+                        <span class="experience-date ms-2">2021 - 2023</span>
+                    </div>
+                    <h3 class="experience-title">BTS - SN Informatique et Réseaux</h3>
+                    <p class="experience-texte"><i>2 années d'informatique et de développement web avec mention très bien.</i></p>
+                </div>
+
+                <div class="experience-container mb-5">
+                    <div class="d-flex align-items-center">
+                        <img src="/public/images/emojis/Graduation Cap.png" alt="graduation cap animated" width="40" height="40"/>
+                        <span class="experience-date ms-2">2019 - 2021</span>
+                    </div>
+                    <h3 class="experience-title">Bac - STI2D Systèmes d'Information et Numérique</h3>
+                    <p class="experience-texte"><i>2 années de Bac technologique avec mention bien.</i></p>
+                </div>
+
+                <div class="experience-container">
+                    <h3 class="experience-title">. . .</h3>
+                </div>
+
+            </div>
             
     </div>
 </section>
@@ -161,7 +199,7 @@
 
 
 <section class="project-section grey-background first_project_section overflow-hidden">
-    <h2 class="text-center">Voir mes créations ? <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="64" height="64"/></h2>
+    <h2 class="text-center">Mes créations ? <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="64" height="64"/></h2>
     <div class="p-0 container w-100">
         <div class="row p-0" data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 left-text-container">
@@ -172,7 +210,7 @@
                 <p class="mt-4">
                     Le projet de ma licence professionnelle <b>Métiers du Numérique</b> à l'<b>Université Grenoble Alpes</b>.<br>
                 </p>
-                <a class="btn btn-faded btn-xl text-uppercase mt-4" href="https://licence-preprod.mon-projet-web.com/" target="blank">Visiter le site</a>
+                <a class="btn btn-faded btn-xl text-uppercase mt-4" href="https://licence-preprod.mon-projet-web.com/" target="blank">Voir le projet</a>
             </div>
             <div class="col-lg-6 col-sm-12 order-first col-left-logo">
                 <a href="https://licence-preprod.mon-projet-web.com/" target="blank">
@@ -202,7 +240,7 @@
                 <p class="mt-4">
                     Ce projet est un réseau social destiné aux amateurs de <b>photographie</b> et de <b>partage.</b>
                 </p>
-                <a class="btn btn-faded btn-xl text-uppercase mt-4" href="https://nightfocus.mathysdev.fr" target="blank">Visiter le site</a>
+                <a class="btn btn-faded btn-xl text-uppercase mt-4" href="https://nightfocus.mathysdev.fr" target="blank">Voir le projet</a>
             </div>
         </div>
     </div>
@@ -221,7 +259,7 @@
                 <p class="mt-4">
                     <b>WP - Sneakers Boutique</b> est une reprise construite avec le CMS <b>Word Press</b>, du premier site <b>Sneakers Boutique FR</b> développé en <b>PHP</b>.
                 </p>
-                <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://wp-sneakersboutique.mathysdev.fr/" target="blank">Visiter le site</a>
+                <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://wp-sneakersboutique.mathysdev.fr/" target="blank">Voir le projet</a>
             </div>
             <div class="col-lg-6 col-sm-12 order-first col-left-logo">
                 <a href="https://wp-sneakersboutique.mathysdev.fr/" target="blank">
@@ -247,7 +285,7 @@
                     <img src="/public/images/emojis/Trophy.png" alt="Trophy animated" width="40" height="40"/>
                 </h3>
                 <p class="mt-4">RL WT est le site référant d'un petit <b>tournoi</b> sur le jeu <b>Rocket League</b> (jeu compétitif) organisé et déroulé pendant les vacances d'hiver.</p>
-                <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://rl-tournament.mathysdev.fr/" target="blank">Visiter le site</a>
+                <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://rl-tournament.mathysdev.fr/" target="blank">Voir le projet</a>
             </div>
         </div>
     </div>

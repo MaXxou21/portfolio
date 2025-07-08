@@ -103,8 +103,8 @@
 
 
 .aboutme {
-    padding-top: 14rem;
-    padding-bottom: 14rem; /* -2 pour compenser les 3deg de skew */
+    padding-top: 10rem;
+    padding-bottom: 10rem; /* -2 pour compenser les 3deg de skew */
     background-color: #1F2122;
     position: relative;
     z-index: 5;
@@ -131,8 +131,8 @@
 */
 
 .about {
-    padding-top: 14rem; /* +2 pour compenser les 3deg de skew */
-    padding-bottom: 14rem; /* -2 pour compenser les 3deg de skew */
+    padding-top: 10rem; /* +2 pour compenser les 3deg de skew */
+    padding-bottom: 10rem; /* -2 pour compenser les 3deg de skew */
     background-color: #1F2122;
     position: relative;
     z-index: 2;
@@ -169,14 +169,14 @@
 
 .project-section{
     margin: 0;
-    padding-top: 6rem;
-    padding-bottom: 6rem;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
 }
 .project-section h2{
     margin-bottom: 6rem;
 }
 .first_project_section{
-    padding-top: 14rem!important; /* +2 pour compenser les 3deg de skew */
+    padding-top: 10rem!important; /* +2 pour compenser les 3deg de skew */
 }
 .left-text-container{
     /* centrer le texte verticalement */

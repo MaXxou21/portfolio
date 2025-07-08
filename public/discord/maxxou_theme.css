@@ -288,7 +288,7 @@ rect[mask="url(#svg-mask-status-idle)"] {
     border-radius: 20px;
 }
 /* List and items of server list + folders */
-.listItem__650eb, .wrapper__48112 {
+.listItem__650eb, .folderGroup__48112 {
     width: 100%;
     /* margin-bottom: 12px; */ /* Enlevé car rajoute margin en bas des serveurs */
 }
@@ -299,7 +299,7 @@ rect[mask="url(#svg-mask-status-idle)"] {
 }
 
 /* Folder of servers items in servers list */
-.closedFolderIconWrapper__48112 {
+.folderPreview__48112 {
     padding: 6px;
 }
 
@@ -326,7 +326,7 @@ rect[mask="url(#svg-mask-status-idle)"] {
 
 
 /* expanded folder */
-.expandedFolderBackground__48112 {
+.folderGroupBackground__48112 {
     display: none; /* bug with BetterFolder */
 }
 
@@ -690,7 +690,7 @@ div[style="background: var(--green-360);"] .barFill_a562c8 {
     border-radius: 20px;
     padding: 30px;
 }
-:where(.outer_c0bea0).biteSize_c0bea0 {
+:where(.outer_c0bea0).user-profile-popout {
     border-radius: 32px;
 }
 /* title */
