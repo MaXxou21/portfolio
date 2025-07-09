@@ -52,10 +52,13 @@ if (isset($_POST['submit'])) {
                             $database = new Database("portfolio_database");
                             $db = $database->get_connection();
                             // requete sql pour ajouter le message de contact dans la base de données
-                            $sql = "INSERT INTO contact_form_temp (username, email, message) VALUES ('$username', '$email', '$message')";
+                            // OLD INJECTION $sql = "INSERT INTO contact_form_temp (username, email, message) VALUES ('$username', '$email', '$message')";
+                            $sql = "INSERT INTO contact_form_temp (username, email, message) VALUES (?, ?, ?)";
                             // on exécute la requete sql
                             $stmt = $db->prepare($sql);
-                            $stmt->execute();
+                            // OLD INJECTION $stmt->execute();
+                            $stmt->execute([$username, $email, $message]);
+                            
                             $success = "Message envoyé, Merci de m'avoir contacté !";
 
                             

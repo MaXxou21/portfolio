@@ -21,16 +21,13 @@
                     <h1 class="parallaxe-title mb-2">Mathysdev.fr</h1>
                     <span class="mb-4 subtitle">Étudiant Développeur & Concepteur Web</span>
                 </div>
-                <p class="parallax-text">
+                <p class="parallax-text mb-5">
                     Développeur web full-stack junior avec des affinités PHP et<br> concepteur web avec WordPress sur Grenoble, passionné d’UI UX.
                 </p>
-                <button class="learn-more">
-                    <span class="circle" aria-hidden="true">
+                <a class="parallax-button" href="#about">
                     <span class="icon arrow"></span>
                     </span>
-                    <span class="button-text">scroll</span>
-                </button>
-                <a class="btn btn-light-blue btn-xl text-uppercase mt-2 parallaxe-button on-white-bg" href="/decouvrir">Découvrir</a>
+                </a>
             </div>
 
 
@@ -70,7 +67,7 @@
 
 
 
-<section class="aboutme white-background">
+<section class="aboutme white-background" id="about">
     <div class="container">
         <div class="row">
             <div class="m-auto col-lg-6 col-sm-12" data-aos="fade-right">
@@ -85,7 +82,7 @@
                         <li>Je suis actuellement en formation au sein de la licence professionnelle <b>métiers du numérique</b> à <b>l'Université Grenoble Alpes</b>.<img src="/public/images/emojis/School.png" alt="School animated" width="25" height="25"/></li>
                     </ul>
                     -->
-                    <a class="btn btn-faded btn-xl text-uppercase mt-3" href="/a-propos">Mes compétences</a>
+                    <a class="btn btn-faded on-white-bg btn-xl text-uppercase mt-3" href="/a-propos">Mes compétences</a>
                 </div>
             </div>
 
@@ -100,11 +97,9 @@
 </section>
 
 
-
-
-<section class="about black-background m-0 overflow-hidden" id="about">
+<section class="about black-background m-0 overflow-hidden" id="exp-pro">
     <div class="container">
-        <h2 class="mb-5">Mon expérience professionnelle</h2>
+        <h2 class="mb-5">Mon expérience <span class="text-accent-black">professionnelle</span></h2>
 
         <div class="row">
 
@@ -115,7 +110,7 @@
                         <img class="mt--5px" src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="40" height="40">
                         <span class="experience-date ms-2">2024</span>
                     </div>
-                    <h3 class="experience-title">Linaven - Concepteur Web</h3>
+                    <h3 class="experience-title">Linaven - <span class="text-accent-black">Concepteur Web</span></h3>
                     <p class="experience-texte"><i>Stage de 3 mois au sein d'une agence Web.</i></p>
                 </div>
 
@@ -124,7 +119,7 @@
                         <img src="/public/images/emojis/Graduation Cap.png" alt="graduation cap animated" width="40" height="40"/>
                         <span class="experience-date ms-2">2023 - 2024</span>
                     </div>
-                    <h3 class="experience-title">Licence pro - métiers du numérique</h3>
+                    <h3 class="experience-title">Licence pro - <span class="text-accent-black">métiers du numérique</span></h3>
                     <p class="experience-texte"><i>Conception, rédaction et réalisation Web + Communication.</i></p>
                 </div>
 
@@ -133,7 +128,7 @@
                         <img class="mt--5px" src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="40" height="40">
                         <span class="experience-date ms-2">2022</span>
                     </div>
-                    <h3 class="experience-title">Stage Informatique - Mairie de Meylan</h3>
+                    <h3 class="experience-title">Stage Informatique - <span class="text-accent-black">Mairie de Meylan</span></h3>
                     <p class="experience-texte"><i>Mise en place de 2 serveurs, un serveur FOG et un RDS pour le déploiement du télétravail dans la mairie.</i></p>
                 </div>
 
@@ -146,7 +141,7 @@
                         <img src="/public/images/emojis/Graduation Cap.png" alt="graduation cap animated" width="40" height="40"/>
                         <span class="experience-date ms-2">2021 - 2023</span>
                     </div>
-                    <h3 class="experience-title">BTS - SN Informatique et Réseaux</h3>
+                    <h3 class="experience-title">BTS SN - <span class="text-accent-black">Informatique et Réseaux</span></h3>
                     <p class="experience-texte"><i>2 années d'informatique et de développement web avec mention très bien.</i></p>
                 </div>
 
@@ -155,7 +150,7 @@
                         <img src="/public/images/emojis/Graduation Cap.png" alt="graduation cap animated" width="40" height="40"/>
                         <span class="experience-date ms-2">2019 - 2021</span>
                     </div>
-                    <h3 class="experience-title">Bac - STI2D Systèmes d'Information et Numérique</h3>
+                    <h3 class="experience-title">Bac STI2D - <span class="text-accent-black">Systèmes d'Information et Numérique</span></h3>
                     <p class="experience-texte"><i>2 années de Bac technologique avec mention bien.</i></p>
                 </div>
 
@@ -165,6 +160,25 @@
 
             </div>
             
+    </div>
+</section>
+
+
+
+<section class="crea-num crea-num-background overflow-hidden" id="crea-num">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-9 col-sm-12">
+                <h2 class="mb-4">Découvrez mon portfolio sur mes <span class="text-accent-white">créations numériques </span></h2>
+                <!--
+                <h2 class="mb-4">Mes créations numériques</h2>
+                <p>Découvrez mon portfolio sur mes créations numériques !</p>
+                -->
+            </div>
+            <div class="col-lg-3 col-sm-12 text-center m-auto">
+                <a class="btn btn-faded on-white-bg btn-xl text-uppercase mt-3" href="https://crea-num.mathysdev.fr" target="_blank">Visiter le site</a>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -198,7 +212,7 @@
 
 
 
-<section class="project-section grey-background first_project_section overflow-hidden">
+<section class="project-section black-background first_project_section overflow-hidden">
     <h2 class="text-center">Mes créations ? <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="64" height="64"/></h2>
     <div class="p-0 container w-100">
         <div class="row p-0" data-aos="zoom-out-down">
@@ -227,20 +241,20 @@
     <div class="p-0 container w-100">
         <div class="row p-0 " data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 order-last col-right-logo">
-                <a href="https://nightfocus.mathysdev.fr" target="blank">
-                    <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_nightfocus.jpg" alt="Image du projet NightFocus">
+                <a href="https://mathysdev.fr/decouvrir/projet/lumensoft" target="blank">
+                    <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_lumensoft.webp" alt="Image du projet NightFocus">
                 </a>
 
             </div>
             <div class="col-lg-6 col-sm-12 right-text-container">
-                <h3>NightFocus - La plateforme de <br>partage photographique
-                    <img src="/public/images/emojis/Camera with Flash.png" alt="Camera with Flash animated" width="40" height="40"/>
-                    <img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="40" height="40"/>
+                <h3>Lumensoft - Matériel Airsoft et <br>services d'entretien
+                    <img src="/public/images/emojis/Water Pistol.png" alt="Camera with Flash animated" width="40" height="40"/>
+                    <img src="/public/images/emojis/Battery.png" alt="Glowing Star animated" width="40" height="40"/>
                 </h3>
                 <p class="mt-4">
-                    Ce projet est un réseau social destiné aux amateurs de <b>photographie</b> et de <b>partage.</b>
+                    E-commerce réalisé pour la vente en ligne ainsi que la location d'airsorft et d'accessoires de l'entreprise Lumensoft.
                 </p>
-                <a class="btn btn-faded btn-xl text-uppercase mt-4" href="https://nightfocus.mathysdev.fr" target="blank">Voir le projet</a>
+                <a class="btn btn-faded btn-xl text-uppercase mt-4" href="https://mathysdev.fr/decouvrir/projet/lumensoft" target="blank">Voir le projet</a>
             </div>
         </div>
     </div>
@@ -248,7 +262,7 @@
 
 
 
-<section class="project-section grey-background overflow-hidden" id="wp-sneakers">
+<section class="project-section black-background overflow-hidden" id="wp-sneakers">
     <div class="p-0 container w-100">
         <div class="row p-0" data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 left-text-container">

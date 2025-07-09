@@ -102,6 +102,68 @@
 }
 
 
+
+/* Parallax button on UIVerse */ 
+.parallax-button {
+ display: inline-block;
+ outline: none;
+ border: 0;
+ vertical-align: middle;
+ padding: 0;
+ transition: all 0.3s ease-in-out;
+ position: relative;
+ margin: 0;
+ width: 3rem;
+ height: 3rem;
+ background: #292929;
+ border-radius: 1.625rem;
+}
+
+a.parallax-button .icon {
+ transition: all 0.3s ease-in-out;
+ position: absolute;
+ top: 0;
+ bottom: 0;
+ margin: auto;
+ background: #fff;
+}
+
+a.parallax-button .icon.arrow {
+ transition: all 0.3s ease-in-out;
+ left: 0.625rem;
+ width: 1.125rem;
+ height: 0.125rem;
+ background: none;
+}
+
+a.parallax-button .icon.arrow::before {
+ position: absolute;
+ content: "";
+ top: -0.29rem;
+ right: 0.0625rem;
+ width: 0.625rem;
+ height: 0.625rem;
+ border-top: 0.125rem solid #fff;
+ border-right: 0.125rem solid #fff;
+ transform: rotate(45deg);
+}
+
+a.parallax-button:hover .icon.arrow {
+ background: #fff;
+ transform: translate(1rem, 0);
+}
+
+a.parallax-button:hover {
+    width: 4.3rem;
+}
+
+
+
+
+
+
+
+
 .aboutme {
     padding-top: 10rem;
     padding-bottom: 10rem; /* -2 pour compenser les 3deg de skew */
@@ -131,8 +193,8 @@
 */
 
 .about {
-    padding-top: 10rem; /* +2 pour compenser les 3deg de skew */
-    padding-bottom: 10rem; /* -2 pour compenser les 3deg de skew */
+    padding-top: 10rem;
+    padding-bottom: 10rem;
     background-color: #1F2122;
     position: relative;
     z-index: 2;
@@ -157,14 +219,37 @@
     margin-top: -5px;
 }
 
+
+
+
+.crea-num {
+    padding-top: 14rem;
+    padding-bottom: 14rem;
+}
+.crea-num-background {
+    background-image: url(/public/images/crea-num-bg.webp);
+    background-color: #FFFEFD;
+    background-position: center;
+    color: #1F2122;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+
+
+
+
 .logo-website {
     margin: auto;
     width: 300px;
     height: auto;
+    transition: all 0.3s ease-in-out;
+
 }
 .logo-website:hover {
     transform: scale(1.1);
-    transition: all 0.3s ease-in-out;
+    transition: all 0.45s cubic-bezier(0.65, 0, 0.076, 1);
 }
 
 .project-section{
@@ -206,11 +291,12 @@
     width: 400px;
     height: auto;
     border-radius: 60px;
+    transition: all 0.2s ease-in-out;
     /* placer l'image au centre verticalement */
 }
 .logo:hover{
-    transition: all 0.3s ease-in-out;
-    transform: scale(1.03);
+    transition: all 0.2s ease-in-out;
+    transform: scale(1.05);
     /* box-shadow: 0 5px 10px rgba(255, 255, 255, 0.8); */
 }
 .last-project-section{

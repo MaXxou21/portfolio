@@ -2,6 +2,7 @@
     background-color: #000000;
 }
 
+
 .black-background{
     background-image: url(/public/images/black-bg.png.webp);
     background-color: #0a0a0a;
@@ -81,10 +82,16 @@ b{
     font-weight: 1000;
 }
 a{
-    font-family: poppins!important;
+    font-family: poppins;
 }
 li{
     font-family: poppins!important;
+}
+.text-accent-black{
+    color: #8eb7bd;
+}
+.text-accent-white{
+    color: #658387;
 }
 
 .navbar{
@@ -236,7 +243,11 @@ nav.scrolled {
     border-radius: 23px;
 	box-shadow: 0 5px 10px rgba(0, 0, 0, 0.8);
 	color: #000000;
-    padding: 0.8rem 1.6rem;
+    padding: 1rem 1.6rem;
+    transition: 0.2s ease all;
+    font-family: syne !important;
+    line-height: 1;
+    font-weight: 500;
 }
 .btn:hover{
 	color: #000000;
@@ -266,7 +277,7 @@ nav.scrolled {
     color: #ffffff;
 }
 .on-white-bg{
-    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
 }
 .on-white-bg:hover{
     box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2)
