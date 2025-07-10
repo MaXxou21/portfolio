@@ -213,7 +213,7 @@
 
 
 <section class="project-section black-background first_project_section overflow-hidden">
-    <h2 class="text-center">Mes créations ? <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="64" height="64"/></h2>
+    <h2 class="text-center mb-5">Mes créations ? <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="64" height="64"/></h2>
     <div class="p-0 container w-100">
         <div class="row p-0" data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 left-text-container">
@@ -237,7 +237,7 @@
 
 
 
-<section class="project-section grey-background overflow-hidden" id="sumexp">
+<section class="project-section black-background overflow-hidden" id="sumexp">
     <div class="p-0 container w-100">
         <div class="row p-0 " data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 order-last col-right-logo">
@@ -266,18 +266,18 @@
     <div class="p-0 container w-100">
         <div class="row p-0" data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 left-text-container">
-                <h3>WordPress - Sneakers Boutique
-                    <img src="/public/images/emojis/Running Shoe.png" alt="Running Shoe animated" width="40" height="40"/>
-                    <img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="40" height="40"/>
+                <h3>DJ - Soirées d'entreprises Grenoble
+                    <img src="/public/images/emojis/DVD.png" alt="DVD animated" width="40" height="40"/>
+                    <img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="40" height="40"/>
                 </h3>
                 <p class="mt-4">
-                    <b>WP - Sneakers Boutique</b> est une reprise construite avec le CMS <b>Word Press</b>, du premier site <b>Sneakers Boutique FR</b> développé en <b>PHP</b>.
+                    DJ Soirée d'entreprise Grenoble est un site vitrine promouvant les services de DJ de Pixa Event sur Grenoble.
                 </p>
-                <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://wp-sneakersboutique.mathysdev.fr/" target="blank">Voir le projet</a>
+                <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://mathysdev.fr/decouvrir/projet/dj-entreprise-grenoble" target="blank">Voir le projet</a>
             </div>
             <div class="col-lg-6 col-sm-12 order-first col-left-logo">
-                <a href="https://wp-sneakersboutique.mathysdev.fr/" target="blank">
-                    <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_wp_sneakers_boutique.jpg" alt="Image du projet WP - Sneakers Boutique">
+                <a href="https://mathysdev.fr/decouvrir/projet/dj-entreprise-grenoble" target="blank">
+                    <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_djentreprisegrenoble.webp" alt="Image du projet DJ soirée d'entreprise Grenoble">
                 </a>
             </div>
         </div>
@@ -285,21 +285,22 @@
 </section>
 
 
-<section class="project-section grey-background overflow-hidden" id="rl-winter">
+
+<section class="project-section black-background overflow-hidden" id="rl-winter">
     <div class="p-0 container w-100">
         <div class="row p-0 " data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 order-last col-right-logo">
-                <a href="https://rl-tournament.mathysdev.fr/" target="blank">
-                    <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/logo_rl_tournament.jpg" alt="Image du projet RLWT">
+                <a href="https://nightfocus.mathysdev.fr/" target="blank">
+                    <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_nightfocus.jpg" alt="Image du projet RLWT">
                 </a>
             </div>
             <div class="col-lg-6 col-sm-12 right-text-container">
-                <h3>Rocket League Winter <br>Tournament
-                    <img src="/public/images/emojis/Christmas Tree.png" alt="Christmas Tree animated" width="40" height="40"/>
-                    <img src="/public/images/emojis/Trophy.png" alt="Trophy animated" width="40" height="40"/>
+                <h3>NightFocus - La plateforme de <br>partage photographique
+                    <img src="/public/images/emojis/Camera with Flash.png" alt="Camera with Flash animated" width="40" height="40"/>
+                    <img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="40" height="40"/>
                 </h3>
-                <p class="mt-4">RL WT est le site référant d'un petit <b>tournoi</b> sur le jeu <b>Rocket League</b> (jeu compétitif) organisé et déroulé pendant les vacances d'hiver.</p>
-                <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://rl-tournament.mathysdev.fr/" target="blank">Voir le projet</a>
+                <p class="mt-4">Ce projet est un réseau social codé à la main en PHP pur et a pour objectif de renforcer mes compétences et la gestion de base de données.</p>
+                <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://nightfocus.mathysdev.fr/" target="blank">Voir le projet</a>
             </div>
         </div>
     </div>
@@ -310,8 +311,8 @@
 
 <section class="project-section black-background last-project-section overflow-hidden">
     <div class="p-0 container w-100 text-center" data-aos="fade-up" data-aos-anchor-placement="center-center">
-        <h2>D'autres projets ? <img src="/public/images/emojis/Magic Wand.png" alt="Magic Wand animated" width="64" height="64"/></h2>
-        <a class="btn btn-light-blue btn-xl text-uppercase mt-3" href="/decouvrir">Découvrir</a>
+        <h2 class="mb-5">Voir les autres projets ? <img src="/public/images/emojis/Magic Wand.png" alt="Magic Wand animated" width="64" height="64"/></h2>
+        <a class="btn btn-light-blue btn-xl text-uppercase" href="/decouvrir">Découvrir</a>
     </div>
 </section>
 

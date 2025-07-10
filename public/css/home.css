@@ -257,9 +257,7 @@ a.parallax-button:hover {
     padding-top: 4rem;
     padding-bottom: 4rem;
 }
-.project-section h2{
-    margin-bottom: 6rem;
-}
+
 .first_project_section{
     padding-top: 10rem!important; /* +2 pour compenser les 3deg de skew */
 }
@@ -506,6 +504,13 @@ a.parallax-button:hover {
     }
     article#index{
         margin-top: 10%;
+    }
+    .crea-num {
+        padding-top: 10rem;
+        padding-bottom: 10rem;
+    }
+    .crea-num h2 {
+        text-align: center;
     }
 }
 @media screen and (max-width: 425px) {

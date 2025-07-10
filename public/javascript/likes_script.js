@@ -100,7 +100,29 @@ function openModal() {
   modalImgElement.style.display = 'block';
   // remettre le scroll en haut du modal
   document.getElementById('modal').scrollTop = 0;
+  // cacher la barre de scroll de la page
+  document.body.style.overflow = 'hidden';
 }
+
+
+// Changer de modal avec les flèches gauche et droite du clavier en utilisant plusSlides
+document.addEventListener('keydown', function(event) {
+  // Vérifier si le modal est ouvert
+  if (document.getElementById('modal').style.display === 'block') {
+    // Si la touche pressée est la flèche gauche, appeler plusSlides(-1)
+    if (event.key === 'ArrowLeft') {
+      plusSlides(-1);
+    }
+    // Si la touche pressée est la flèche droite, appeler plusSlides(1)
+    else if (event.key === 'ArrowRight') {
+      plusSlides(1);
+    }
+    // Si la touche pressée est la touche "Escape", fermer le modal
+    else if (event.key === 'Escape') {
+      closeModal();
+    }
+  }
+});
 
 
 // Fonction pour changer d'image dans le modal
@@ -130,6 +152,9 @@ function closeModal() {
   modalImgs.forEach(function(img) {
     img.style.display = 'none';
   });
+  // remettre le scroll de la page
+  document.body.style.overflow = 'auto';
+  
 }
 
 var window = document.getElementById('modal');
