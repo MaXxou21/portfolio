@@ -234,6 +234,34 @@ a.parallax-button:hover {
     background-size: cover;
     background-repeat: no-repeat;
 }
+/* ===== button with icon animated ===== */
+.btn-icon-text .btn-icon-animation {
+    margin-top: 0px;
+    transition: all 0.3s ease;
+    opacity: 0;
+    visibility: hidden;
+    max-height: 0;
+    overflow: hidden;
+	transform: translateY(20px);
+}
+.btn-icon-text:hover .btn-icon-animation {
+    margin-top: 8px;
+    transition: all 0.3s ease;
+    opacity: 1;
+    visibility: visible;
+    max-height: 16px;
+	transform: translateY(0);
+}
+.btn-icon-text:active .btn-icon-animation {
+	transform: scale(0.9);
+}
+.btn-icon {
+    display: block;
+    margin: auto;
+}
+.button-animated-container{
+    height: 70px;
+}
 
 
 

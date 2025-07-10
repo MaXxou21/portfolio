@@ -24,7 +24,7 @@
                 <p class="parallax-text mb-5">
                     Développeur web full-stack junior avec des affinités PHP et<br> concepteur web avec WordPress sur Grenoble, passionné d’UI UX.
                 </p>
-                <a class="parallax-button" href="#about">
+                <a class="parallax-button btn-faded" href="#about">
                     <span class="icon arrow"></span>
                     </span>
                 </a>
@@ -176,7 +176,13 @@
                 -->
             </div>
             <div class="col-lg-3 col-sm-12 text-center m-auto">
-                <a class="btn btn-faded on-white-bg btn-xl text-uppercase mt-3" href="https://crea-num.mathysdev.fr" target="_blank">Visiter le site</a>
+                <div class="button-animated-container m-auto position-relative">
+                    <a class="btn btn-icon-text btn-faded on-white-bg btn-xl text-uppercase" href="https://crea-num.mathysdev.fr" target="_blank">
+                        <span>Visiter le site</span>
+                        <img class="btn-icon btn-icon-animation" src="/public/images/icons/arrow-up-right-from-square.webp" alt="icon de flèche droite">
+                    </a>
+                </div>
+
             </div>
         </div>
     </div>
@@ -224,10 +230,10 @@
                 <p class="mt-4">
                     Le projet de ma licence professionnelle <b>Métiers du Numérique</b> à l'<b>Université Grenoble Alpes</b>.<br>
                 </p>
-                <a class="btn btn-faded btn-xl text-uppercase mt-4" href="https://licence-preprod.mon-projet-web.com/" target="blank">Voir le projet</a>
+                <a class="btn btn-faded btn-xl text-uppercase mt-4" href="https://mathysdev.fr/decouvrir/projet/lpro">Voir le projet</a>
             </div>
             <div class="col-lg-6 col-sm-12 order-first col-left-logo">
-                <a href="https://licence-preprod.mon-projet-web.com/" target="blank">
+                <a href="https://mathysdev.fr/decouvrir/projet/lpro">
                     <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_lpro.jpg" alt="Image du projet Licence Pro Métiers du Numérique">
                 </a>
             </div>
@@ -237,12 +243,12 @@
 
 
 
-<section class="project-section black-background overflow-hidden" id="sumexp">
+<section class="project-section black-background overflow-hidden">
     <div class="p-0 container w-100">
         <div class="row p-0 " data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 order-last col-right-logo">
-                <a href="https://mathysdev.fr/decouvrir/projet/lumensoft" target="blank">
-                    <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_lumensoft.webp" alt="Image du projet NightFocus">
+                <a href="https://mathysdev.fr/decouvrir/projet/lumensoft">
+                    <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_lumensoft.webp" alt="Image du projet Lumensoft">
                 </a>
 
             </div>
@@ -254,7 +260,7 @@
                 <p class="mt-4">
                     E-commerce réalisé pour la vente en ligne ainsi que la location d'airsorft et d'accessoires de l'entreprise Lumensoft.
                 </p>
-                <a class="btn btn-faded btn-xl text-uppercase mt-4" href="https://mathysdev.fr/decouvrir/projet/lumensoft" target="blank">Voir le projet</a>
+                <a class="btn btn-faded btn-xl text-uppercase mt-4" href="https://mathysdev.fr/decouvrir/projet/lumensoft">Voir le projet</a>
             </div>
         </div>
     </div>
@@ -262,7 +268,7 @@
 
 
 
-<section class="project-section black-background overflow-hidden" id="wp-sneakers">
+<section class="project-section black-background overflow-hidden">
     <div class="p-0 container w-100">
         <div class="row p-0" data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 left-text-container">
@@ -273,10 +279,10 @@
                 <p class="mt-4">
                     DJ Soirée d'entreprise Grenoble est un site vitrine promouvant les services de DJ de Pixa Event sur Grenoble.
                 </p>
-                <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://mathysdev.fr/decouvrir/projet/dj-entreprise-grenoble" target="blank">Voir le projet</a>
+                <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://mathysdev.fr/decouvrir/projet/dj-entreprise-grenoble">Voir le projet</a>
             </div>
             <div class="col-lg-6 col-sm-12 order-first col-left-logo">
-                <a href="https://mathysdev.fr/decouvrir/projet/dj-entreprise-grenoble" target="blank">
+                <a href="https://mathysdev.fr/decouvrir/projet/dj-entreprise-grenoble">
                     <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_djentreprisegrenoble.webp" alt="Image du projet DJ soirée d'entreprise Grenoble">
                 </a>
             </div>
@@ -286,12 +292,12 @@
 
 
 
-<section class="project-section black-background overflow-hidden" id="rl-winter">
+<section class="project-section black-background overflow-hidden">
     <div class="p-0 container w-100">
         <div class="row p-0 " data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 order-last col-right-logo">
-                <a href="https://nightfocus.mathysdev.fr/" target="blank">
-                    <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_nightfocus.jpg" alt="Image du projet RLWT">
+                <a href="https://mathysdev.fr/decouvrir/projet/nightfocus">
+                    <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_nightfocus.jpg" alt="Image du projet NightFocus">
                 </a>
             </div>
             <div class="col-lg-6 col-sm-12 right-text-container">
@@ -300,7 +306,7 @@
                     <img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="40" height="40"/>
                 </h3>
                 <p class="mt-4">Ce projet est un réseau social codé à la main en PHP pur et a pour objectif de renforcer mes compétences et la gestion de base de données.</p>
-                <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://nightfocus.mathysdev.fr/" target="blank">Voir le projet</a>
+                <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://mathysdev.fr/decouvrir/projet/nightfocus">Voir le projet</a>
             </div>
         </div>
     </div>
