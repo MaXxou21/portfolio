@@ -112,9 +112,9 @@
                     <li class="badge text-bg-light">#Wireframing</li>
                     <li class="badge text-bg-light">#Responsive Design</li>
                     <li class="badge text-bg-light">#Ergonomie</li>
-                    <li class="badge text-bg-light">#Adobe Photoshop</li>
-                    <li class="badge text-bg-light">#Adobe Lightroom Classic</li>
-                    <li class="badge text-bg-light">#Adobe Premiere pro</li>
+                    <li class="badge text-bg-light">#Photoshop</li>
+                    <li class="badge text-bg-light">#Lightroom Classic</li>
+                    <li class="badge text-bg-light">#Premiere pro</li>
                     <li class="badge text-bg-light">#Design sonore</li>
                     <li class="badge text-bg-light">#Sémiotique</li>
                 </ul>

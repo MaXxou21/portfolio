@@ -37,7 +37,7 @@ h1{
     line-height: 85%;
 }
 h2{
-    font-size: 4rem!important;
+    font-size: 4rem;
     font-weight: 700;
     letter-spacing: unset;
     font-family: 'Syne', sans-serif;
@@ -173,6 +173,20 @@ nav.scrolled {
 
 
 
+.navbar-title {
+    margin: auto;
+    font-size: 1.8rem;
+    margin-left: 0.4rem;
+    font-weight: 700;
+    letter-spacing: unset;
+    font-family: 'Syne', sans-serif;
+    font-feature-settings: 'pnum' on, 'lnum' on;
+    line-height: 85%;
+}
+
+
+
+
 
 /* android navbar */
 .android-navbar{
@@ -285,9 +299,41 @@ nav.scrolled {
 footer{
     /* background-color: #0a0a0a;
     color: #fff; */
-    padding: 100px 0;
+    padding: 100px 0 150px 0;
 }
 
+.footer-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: unset;
+    line-height: 1.1;
+}
+.footer-logo {
+    width: 80px;
+    height: auto;
+}
+.footer-link {
+    font-weight: 600;
+    color: #ffffff;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+.footer-link:hover {
+    color: #ffffff;
+}
+.right-arrow {
+    fill: #ffffff;
+}
+.footer-link:hover .right-arrow {
+    transform: translateX(0.5rem);
+    transition: all 0.3s ease-in-out;
+}
+.pe-10 {
+    padding-right: 7rem;
+}
+.ps-10 {
+    padding-left: 7rem;
+}
 
 
 

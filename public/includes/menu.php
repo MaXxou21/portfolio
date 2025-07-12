@@ -1,7 +1,7 @@
 <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
     <div class="container-fluid navbar-container p-0">
 
-        <a class="navbar-brand" href="/accueil">
+        <a class="navbar-brand d-flex" href="/accueil">
             <div class="img-menu-container-index">
                 <?php if (isset($page) && $page === 'accueil') { ?>
                     <img src="/public/images/logo-white-navbar.png" alt="Logo" class="img-menu img-menu-1 navbar-logo">
@@ -9,6 +9,7 @@
                     <img src="/public/images/logo-black-navbar.png" alt="Logo" class="img-menu img-menu-1 navbar-logo">
                 <?php } ?>
             </div>
+            <span class="navbar-title">MathysDev</span>
         </a>
 
         <button data-bs-toggle="collapse" class="navbar-toggler" data-bs-target="#navbarResponsive" aria-label="Bouton du menu">

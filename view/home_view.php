@@ -167,59 +167,24 @@
 
 <section class="crea-num crea-num-background overflow-hidden" id="crea-num">
     <div class="container">
-        <div class="row">
-            <div class="col-lg-9 col-sm-12">
-                <h2 class="mb-4">Découvrez mon portfolio sur mes <span class="text-accent-white">créations numériques </span></h2>
-                <!--
-                <h2 class="mb-4">Mes créations numériques</h2>
-                <p>Découvrez mon portfolio sur mes créations numériques !</p>
-                -->
-            </div>
-            <div class="col-lg-3 col-sm-12 text-center m-auto">
-                <div class="button-animated-container m-auto position-relative">
-                    <a class="btn btn-icon-text btn-faded on-white-bg btn-xl text-uppercase" href="https://crea-num.mathysdev.fr" target="_blank">
-                        <span>Visiter le site</span>
-                        <img class="btn-icon btn-icon-animation" src="/public/images/icons/arrow-up-right-from-square.webp" alt="icon de flèche droite">
-                    </a>
-                </div>
-
-            </div>
-        </div>
-    </div>
-</section>
-
-
-<!--
-<section class="about black-background m-0 overflow-hidden" id="about">
-    <div class="container">
-        <div class="row">
-
-            <div class="text-center d-flex about-illustration-container col-lg-4 col-sm-12">
-                <img class="logo-website img-fluid" src="/public/images/portfolio/logo-black.png" alt="Logo du site version white">
-            </div>
-            
-            <div class="m-auto text-start col-lg-8 col-sm-12" data-aos="fade-left">
-                <div class="text-perspective">
-                    <h2 class="about-title mb-5">MathysDev.fr c'est quoi ?</h2>
-                    <p>Bienvenue sur mon site personnel dédié à mes projets de développement web. <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="25" height="25"/></p>
-
-                    <p>Je mélange mes compétences en <b>développement web</b>, en <b>webdesign</b> et en utilisant des créations d'IA. <img src="/public/images/emojis/Robot.png" alt="Robot animated" width="25" height="25"/></p>
-
-                    <p class="mb-4">L'objectif est de créer des sites design pour m'entraîner et devenir encore meilleur dans ce domaine. <img src="/public/images/emojis/Smiling_Face.png" alt="Smiling Face animated" width="25" height="25"/></p>
-
-                    <a class="btn btn-light-blue btn-xl text-uppercase mt-4 on-white-bg" id="button" href="/contacter">Questions ?</a>
-                </div>
+        <div class="row text-center">
+            <h2 class="mb-5">Découvrez mon portfolio sur mes <span class="text-accent-white">créations numériques </span></h2>
+            <div class="button-animated-container m-auto position-relative">
+                <a class="btn btn-icon-text btn-faded on-white-bg btn-xl text-uppercase" href="https://crea-num.mathysdev.fr" target="_blank">
+                    <span>Visiter le site</span>
+                    <img class="btn-icon btn-icon-animation" src="/public/images/icons/arrow-up-right-from-square.webp" alt="icon de flèche droite">
+                </a>
             </div>
 
         </div>
     </div>
 </section>
--->
+
 
 
 
 <section class="project-section black-background first_project_section overflow-hidden">
-    <h2 class="text-center mb-5">Mes créations ? <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="64" height="64"/></h2>
+    <h2 class="text-center mb-5">Mes projets Web ? <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="64" height="64"/></h2>
     <div class="p-0 container w-100">
         <div class="row p-0" data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 left-text-container">
