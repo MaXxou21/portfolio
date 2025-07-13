@@ -54,7 +54,7 @@
 
             <div class="text-center order-last about-illustration-container col-lg-6 col-sm-12 d-flex">
                 <div class="m-auto">
-                    <img class="logo-website d-flex img-fluid" src="/public/images/portfolio/logo3d.png" alt="Image de profil Mathys">
+                    <img class="logo-website d-flex img-fluid" src="/public/images/portfolio/my_render_logo.webp" alt="Avatar de Mathys">
                     <h3 class="mt-3">Mathys</h3>
                     <p>Développeur Web full-stack</p>
                 </div>
@@ -150,7 +150,7 @@
                 <img class="img-fluid m-auto icono-img" src="/public/images/icono.png" alt="">
             </div>
             
-            <div class="col-lg-8 col-sm-12 ps-5 m-auto" data-aos="fade-left">
+            <div class="col-lg-8 col-sm-12 ps-lg-5 m-auto" data-aos="fade-left">
                 <h2 class="about-title mb-4">Qu'est ce que MathysDev.fr ?</h2>
                 <p class="">Mathysdev.fr <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="20" height="20"/> est mon Serveur Privé Virtuel (VPS) où plutôt un serveur Linux dédié à mes projets. Ici, j’y concentre mes projets en développement et conception Web, ainsi que les travaux que j’ai pu mener dans un cadre professionnel.<img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="20" height="20"/></p>
             </div>

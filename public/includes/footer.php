@@ -2,9 +2,9 @@
     <div class="container">
         <div class="row">
 
-            <div class="col-lg-6 col-sm-12 pe-10">
+            <div class="col-lg-6 col-sm-12 pe-lg-5">
                 <h2 class="footer-title mb-5">Mon portfolio Web</h2>
-                <p>Je suis Mathys juste un jeune développeur qui souhaite réaliser des projets avec passion. J'ai créé ce portfolio pour présenter mes projets et mes compétences.</p>
+                <p class="mb-4">Je suis Mathys juste un jeune développeur qui souhaite réaliser des projets avec passion. J'ai créé ce portfolio pour présenter mes projets et mes compétences.</p>
                 <a href="https://mathysdev.fr" class="footer-link" target="_blank">
                     Mon autre portfolio
                     <svg class="right-arrow" viewBox="0 0 46 16" height="10" width="30" xmlns="http://www.w3.org/2000/svg">
@@ -14,7 +14,7 @@
             </div>
 
 
-            <div class="col-lg-6 col-sm-12 ps-10">
+            <div class="col-lg-6 col-sm-12 ps-lg-5 mt-5 mt-lg-0 text-lg-start text-center">
                 <img src="/public/images/logo-black-navbar.png" alt="Logo MathysDev" class="footer-logo mb-3">
                 <p class="mb-3">© 2022-<?php echo date("Y"); ?> | Développé avec passion ❤️</p>
                 <p>contact : mathys.gadaud@mathysdev.fr</p>

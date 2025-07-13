@@ -246,6 +246,19 @@ nav.scrolled {
     display: block;
 }
 
+/* Scroll to top */
+.scroll-to-top-container {
+    background: linear-gradient(to bottom right, #8eb7bd, #658388);
+    border-radius: 38%;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+}
+.a-container:hover .scroll-to-top-container {
+    background: linear-gradient(to bottom right, #c5f5fc, #658388);
+    transition: all 0.3s ease-in-out;
+    transform: translateY(-5px);
+}
+
 
 
 
@@ -271,12 +284,18 @@ nav.scrolled {
 }
 .btn-light-blue{
     /* background: linear-gradient(to bottom right, #b3eaf1, #7da5aa); */
+    /* BTN Light blue 2024
     background: linear-gradient(to bottom right, #c5f5fc, #7ab6be);
+    */
+    background: linear-gradient(to bottom right, #8eb7bd, #658388);
     --bs-btn-active-color: #ffffff;
     color: #ffffff;
 }
 .btn-light-blue:hover{
+    /* BTN Light blue 2024
     background: linear-gradient(to bottom right, #cff9ff, #91d3db);
+    */
+    background: linear-gradient(to bottom right, #c5f5fc, #658388);
     color: #ffffff;
 }
 .btn-faded{
@@ -327,12 +346,6 @@ footer{
 .footer-link:hover .right-arrow {
     transform: translateX(0.5rem);
     transition: all 0.3s ease-in-out;
-}
-.pe-10 {
-    padding-right: 7rem;
-}
-.ps-10 {
-    padding-left: 7rem;
 }
 
 
@@ -580,9 +593,26 @@ footer{
     h3{
         font-size: 2rem!important;
     }
+    .navbar {
+        background-color: #0a0a0a;
+        border-bottom: 1px solid #373737;
+    }
+    .navbar-collapse {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
     .nav-link{
         margin-left: 1rem;
         margin-right: 1rem;
+        text-align: center;
+        font-size: 1.5rem;
+        font-weight: 600;
+        letter-spacing: unset;
+        font-family: 'Syne', sans-serif;
+    }
+    .navbar-nav .nav-link {
+        padding-top: 0.75rem;
+        padding-bottom: 0.75rem;
     }
 }
 
@@ -601,14 +631,16 @@ footer{
 		padding-bottom: 0.5rem;
 		padding-left: 1rem;
 		padding-right: 1rem;
-        background-color: #0a0a0a;
 	}
+    .navbar-title {
+        font-size: 1.5rem;
+    }
     .android-navbar{
         margin-bottom: 2%;
     }
     .a-container{
-        padding-left: 8px;
-        padding-right: 8px;
+        padding-left: 5px;
+        padding-right: 5px;
     }
     .navbar-logo{
         width: auto;

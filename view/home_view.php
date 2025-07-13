@@ -87,7 +87,7 @@
             </div>
 
             <div class="text-center order-last about-illustration-container col-lg-6 col-sm-12">
-                <img class="logo-website d-flex img-fluid" src="/public/images/portfolio/my_render_logo.webp" alt="">
+                <img class="logo-website d-flex img-fluid" src="/public/images/portfolio/my_render_logo.webp" alt="Avatar de Mathys">
                 <h3 class="mt-3">Mathys</h3>
                 <p>Étudiant de 20 ans <img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
             </div>
@@ -103,7 +103,7 @@
 
         <div class="row">
 
-            <div class="col-lg-6 col-sm-12 pe-5 border-end">
+            <div class="col-lg-6 col-sm-12 pe-lg-5 border-end">
 
                 <div class="experience-container mb-5">
                     <div class="d-flex align-items-center">
@@ -134,7 +134,7 @@
 
             </div>
 
-            <div class="col-lg-6 col-sm-12 ps-5">
+            <div class="col-lg-6 col-sm-12 ps-lg-5">
 
                 <div class="experience-container mb-5">
                     <div class="d-flex align-items-center">
@@ -185,8 +185,8 @@
 
 <section class="project-section black-background first_project_section overflow-hidden">
     <h2 class="text-center mb-5">Mes projets Web ? <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="64" height="64"/></h2>
-    <div class="p-0 container w-100">
-        <div class="row p-0" data-aos="zoom-out-down">
+    <div class="container w-100">
+        <div class="row" data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 left-text-container">
                 <h3>Licence professionnelle <br>Métiers du Numérique
                     <img src="/public/images/emojis/Graduation Cap.png" alt="Camera with Flash animated" width="40" height="40"/>
@@ -209,8 +209,8 @@
 
 
 <section class="project-section black-background overflow-hidden">
-    <div class="p-0 container w-100">
-        <div class="row p-0 " data-aos="zoom-out-down">
+    <div class="container w-100">
+        <div class="row" data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 order-last col-right-logo">
                 <a href="https://mathysdev.fr/decouvrir/projet/lumensoft">
                     <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_lumensoft.webp" alt="Image du projet Lumensoft">
@@ -234,8 +234,8 @@
 
 
 <section class="project-section black-background overflow-hidden">
-    <div class="p-0 container w-100">
-        <div class="row p-0" data-aos="zoom-out-down">
+    <div class="container w-100">
+        <div class="row" data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 left-text-container">
                 <h3>DJ - Soirées d'entreprises Grenoble
                     <img src="/public/images/emojis/DVD.png" alt="DVD animated" width="40" height="40"/>
@@ -258,8 +258,8 @@
 
 
 <section class="project-section black-background overflow-hidden">
-    <div class="p-0 container w-100">
-        <div class="row p-0 " data-aos="zoom-out-down">
+    <div class="container w-100">
+        <div class="row" data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 order-last col-right-logo">
                 <a href="https://mathysdev.fr/decouvrir/projet/nightfocus">
                     <img class="logo img-fluid" id="img-project" src="/public/images/portfolio/icon_nightfocus.jpg" alt="Image du projet NightFocus">
@@ -281,7 +281,7 @@
 
 
 <section class="project-section black-background last-project-section overflow-hidden">
-    <div class="p-0 container w-100 text-center" data-aos="fade-up" data-aos-anchor-placement="center-center">
+    <div class="container w-100 text-center" data-aos="fade-up" data-aos-anchor-placement="center-center">
         <h2 class="mb-5">Voir les autres projets ? <img src="/public/images/emojis/Magic Wand.png" alt="Magic Wand animated" width="64" height="64"/></h2>
         <a class="btn btn-light-blue btn-xl text-uppercase" href="/decouvrir">Découvrir</a>
     </div>

@@ -326,8 +326,8 @@ a.parallax-button:hover {
     /* box-shadow: 0 5px 10px rgba(255, 255, 255, 0.8); */
 }
 .last-project-section{
-    padding-top: 12rem!important;
-    padding-bottom: 12rem!important;
+    padding-top: 12rem;
+    padding-bottom: 12rem;
 }
 
 
@@ -420,6 +420,11 @@ a.parallax-button:hover {
         padding-left: 0.75rem;
         text-align: center;
     }
+
+    .border-end {
+        border-right: none!important;
+    }
+
     .order-last{
         order: -1!important;
     }
@@ -429,9 +434,6 @@ a.parallax-button:hover {
 }
 
 @media screen and (max-width: 768px){
-    article#index{
-        margin-top: 7%;
-    }
     .background-hero-wrapper {
         display: flex;
     }
@@ -489,6 +491,10 @@ a.parallax-button:hover {
         padding-top: 9rem;
         padding-bottom: 9rem;
     }
+    .last-project-section{
+        padding-top: 9rem;
+        padding-bottom: 9rem;
+    }
     .about-illustration-container{
         margin-bottom: 1.5rem;
     }
@@ -530,9 +536,6 @@ a.parallax-button:hover {
     .parallax-text{
         font-size: 1rem!important;
     }
-    article#index{
-        margin-top: 10%;
-    }
     .crea-num {
         padding-top: 10rem;
         padding-bottom: 10rem;
@@ -540,11 +543,11 @@ a.parallax-button:hover {
     .crea-num h2 {
         text-align: center;
     }
+    .logo{
+        width: 280px;
+    }
 }
 @media screen and (max-width: 425px) {
-    article#index{
-        margin-top: 13%;
-    }
 
     /* clouds positionnement */
     .layer1-cloud1-wrapper {

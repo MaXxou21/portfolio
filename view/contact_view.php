@@ -99,7 +99,7 @@
     </div>
 </section>
 
-<section class="hero-title white-background m-0">
+<section class="discord-section white-background m-0">
     <div class="container">
         <h2 class="mb-4">Contacter plus rapidement ?</h2>
         <p>Rejoindre mon discord perso :</p>

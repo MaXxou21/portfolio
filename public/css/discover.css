@@ -32,12 +32,15 @@ a{
     overflow: hidden;
     border-radius: 15%;
 }
-.left-col{
-    padding-right: 2rem;
-}
-.right-col{
-    padding-left: 2rem;
-    margin-top: 8rem;
+
+@media screen and (min-width: 992px){
+    .left-col{
+        padding-right: 2rem;
+    }
+    .right-col{
+        padding-left: 2rem;
+        margin-top: 8rem;
+    }
 }
 @media screen and (max-width: 768px){
     .right-col{
