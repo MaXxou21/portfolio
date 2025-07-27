@@ -381,18 +381,28 @@ div[aria-label="Serveurs"] ul {
     width: 40px!important;
     height: 40px!important;
 }
-.wrapper__44b0c foreignObject[mask="url(#svg-mask-avatar-status-round-32)"], .wrapper__44b0c foreignObject[mask="url(#svg-mask-diagonal-facepile-32)"] {
+.wrapper__44b0c foreignObject[mask="url(#svg-mask-avatar-status-round-32)"], .wrapper__44b0c foreignObject[mask="url(#svg-mask-diagonal-facepile-32)"], .wrapper__44b0c foreignObject[mask="url(#:rl:)"], .wrapper__44b0c foreignObject[mask="url(#:rn:)"] {
     width: 40px!important;
     height: 40px!important;
 }
-.mask__44b0c[width="40"] .pointerEvents__44b0c {
-    x: 30!important;
-    y: 30!important;
+/* Rect rond de status de connecté sous avatar */
+.mask__44b0c[width="40"] .pointerEvents__44b0c, .mask__44b0c rect[color="black"] {
+    x: 27!important;
+    y: 27!important;
+    height: 13px;
+    width: 13px;
 } 
+/* MESSAGE TEMPORAIRE : Casse le rect pour les gens en ne pas dérangger (le fait disparaitre) */
+.mask__44b0c circle {
+    cx: 20;
+    cy: 20;
+    r: 20;
+}
+/* OLD
 .status__44b0c, .svg__44b0c {
     top: 50%;
     transform: translateY(-50%);
-}
+}*/
 
 /* === Private messages item === */
 /* item */
