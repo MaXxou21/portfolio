@@ -89,7 +89,7 @@
             <div class="text-center order-last about-illustration-container col-lg-6 col-sm-12">
                 <img class="logo-website d-flex img-fluid" src="/public/images/portfolio/my_render_logo.webp" alt="Avatar de Mathys">
                 <h3 class="mt-3">Mathys</h3>
-                <p>Étudiant de 20 ans <img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
+                <p>Étudiant de 22 ans <img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
             </div>
 
         </div>
@@ -184,7 +184,7 @@
 
 
 <section class="project-section black-background first_project_section overflow-hidden">
-    <h2 class="text-center mb-5">Mes projets Web ? <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="64" height="64"/></h2>
+    <h2 class="text-center mb-5">Mes projets <span class="text-accent-black">Web ?</span> <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="64" height="64"/></h2>
     <div class="container w-100">
         <div class="row" data-aos="zoom-out-down">
             <div class="col-lg-6 col-sm-12 left-text-container">
@@ -282,7 +282,7 @@
 
 <section class="project-section black-background last-project-section overflow-hidden">
     <div class="container w-100 text-center" data-aos="fade-up" data-aos-anchor-placement="center-center">
-        <h2 class="mb-5">Voir les autres projets ? <img src="/public/images/emojis/Magic Wand.png" alt="Magic Wand animated" width="64" height="64"/></h2>
+        <h2 class="mb-5">Voir les <span class="text-accent-black">autres projets ?</span> <img src="/public/images/emojis/Magic Wand.png" alt="Magic Wand animated" width="64" height="64"/></h2>
         <a class="btn btn-light-blue btn-xl text-uppercase" href="/decouvrir">Découvrir</a>
     </div>
 </section>

@@ -118,7 +118,7 @@
             <img class="background-hero w-100" src="/public/images/websites/<?= $project_content->parallax_picture ?>">
         </div>
 
-        <div class="hero-container position-absolute">
+        <div class="hero-container">
             <h2 class="hero-text-title pb-5">Description</h2>
             <div class="hero-text">
                 <?= $project_content->description_text ?>
