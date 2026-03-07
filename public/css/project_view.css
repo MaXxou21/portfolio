@@ -22,7 +22,7 @@
     column-gap: 50px;
 }
 .left-col{
-    margin-top: 6rem;
+    margin-top: 4rem;
 }
 
 .container-img{
@@ -60,12 +60,23 @@
     transform: scale(1.1);
     transition: all 0.3s ease-in-out;
 }
+.badge {
+    border-radius: 23px;
+}
 .project-status{
-    font-size: 1rem;
+    font-size: 1.1rem;
+}
+.year-badge{
+    font-size: 1.1rem;
+    margin-right: 0.5rem;
+    background-color: #000!important;
 }
 
-.project-tite{
+.project-title{
     font-size: 4rem!important;
+}
+.introduction {
+    font-size: 1.4rem;
 }
 
 /* ===== buttons ===== */
@@ -312,7 +323,7 @@ h3 {
         padding-left: 50px;
     }
     .left-col{
-        margin-top: 8rem;
+        margin-top: 6rem;
     }
 }
 @media screen and (max-width: 1200px) {
@@ -379,7 +390,7 @@ h3 {
     .left-col{
         margin-top: 0;
     }
-    .project-tite{
+    .project-title{
         font-size: 2.5rem!important;
     }
     .background-hero {

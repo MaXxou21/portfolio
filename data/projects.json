@@ -3,49 +3,52 @@
         "id": 1,
         "slug": "sneakers-boutique-fr",
         "name": "Sneakers Boutique FR",
+        "year": "2022",
         "introduction": "Boutique fictive de sneakers en ligne",
         "status": "Arrêté",
         "link": "sneakersboutique.mathysdev.fr",
 
-        "technical_features": "Pour information, les sneakers ont été sélectionnés au hasard sur des boutiques de Sneakers en ligne et que certaines ont été sélectionnés pour la particularité de leur aspect visuel et pas forcément pour leur popularité.<br>Certaines sont vendues à des prix déraisonnables, car j'ai sélectionné les prix dans une pointure plus rare. Malgré cela il s'agit de prix réel.",
+        "technical_features": "<li>Gestion PHP d'une BDD Mysql</li><li>Dashboard admin gestion des articles sur le site</li><li>Gestion de compte utilisateur</li><li>Gestion de contenus en favoris</li>",
 
         "hero_overtitle": "Mon premier projet",
         "hero_text": "Apprendre, découvrir les sites de ventes en ligne et la gestion de base de données.",
 
         "illustration": "sneakersboutique_preview",
-        "illustrations_number": "1",
+        "illustrations_number": "5",
         "objectives_text": "L'objectif pour moi était d'apprendre la <b>gestion de produits</b> d'un <b>site de vente</b> utilisant une <b>base de données</b> contenant différentes tables et communiquant entre elles, ainsi que les <b>API</b>. Mais également de voir les notions de <b>sessions d'utilisateurs</b> en php et les composants associés tels qu'avoir des produits en favoris par exemple.",
 
-        "content": ""
+        "content": "sneakers-boutique-fr.php"
     },
     {
         "id": "2",
         "slug": "sumexp",
         "name": "SUMEXP",
+        "year": "2023",
         "introduction": "Supervision Unité de Mélanges EXpérimentale Pharma",
         "status": "Terminé",
         "link": "sumexp.mathysdev.fr",
 
-        "technical_features": "Durant ce projet, nous avons été deux à travailler sur le site Web, je me suis moi-même occupé du front-end, avec une partie du back-end. Mon collègue s'est occupé de la partie back-end, c'est-à-dire une partie de la base de données et des API. <br>J'ai également travaillé et aidé sur la partie Arduino et Python du projet ainsi que l'élaboration des structures des deux bases de données.",
+        "technical_features": "<li>Gestion de BDD Mysql multi-relationnelles complexes</li><li>Interface de surveillance avec système de logging de la machine</li><li>Interface de gestion et de création de recettes et mélanges</li><li>Utilisation des toutes premières IA génératives disponible en 2022 avec Photoshop pour corriger les défauts</li>",
 
         "hero_overtitle": "Mon projet du BTS",
         "hero_text": "SUMEXP est un projet d’étude en BTS Informatique. Ce site a pour but d’automatiser une production de mélange chimique au sein d’une usine.",
 
         "illustration": "sumexp_preview",
-        "illustrations_number": "",
-        "objectives_text": "Notre équipe est composée de <b>4 étudiants</b> en BTS Informatique. Nous avons travaillé sur ce projet dans le cadre d'un <b>projet d'étude</b>, nous avions pour objectif d'<b>instrumenter une unité de mélange expérimentale</b>. <br>Le projet allait du Serveur Web à un Raspberry Pi avec une interface Python, jusqu'à la partie machine avec Arduino en C++.",
+        "illustrations_number": "11",
+        "objectives_text": "Notre équipe est composée de <b>4 étudiants</b> en BTS Informatique. Nous avons travaillé sur ce projet dans le cadre d'un <b>projet d'étude</b>, nous avions pour objectif d'<b>instrumenter une unité de mélange expérimentale</b>. <br>Le projet allait du Serveur Web à un Raspberry Pi avec une interface Python, jusqu'à la partie machine avec Arduino en C++. <br><br>Durant ce projet, nous avons été deux à travailler sur le site Web, je me suis moi-même occupé du front-end, avec une partie du back-end. Mon collègue s'est occupé de la partie back-end, c'est-à-dire une partie de la base de données et des API. <br>J'ai également travaillé et aidé sur la partie Arduino et Python du projet ainsi que l'élaboration des structures des deux bases de données.",
 
-        "content": ""
+        "content": "sumexp.php"
     },
     {
         "id": "3",
         "slug": "nightfocus",
         "name": "NightFocus",
+        "year": "2023",
         "introduction": "Le réseau social pour les photographes",
         "status": "En cours",
         "link": "nightfocus.mathysdev.fr",
 
-        "technical_features": "<li>La <b>Masonry library</b> d'Isotope a été utilisé pour l'effet Masonry des images, comme sur Pinterest</li> <li>Utilisation de la class PHP <b>SimpleImage</b> par Cory LaViska pour gérer l'importation et la compression des images vers mon serveur</li> <li>Future création de la messagerie en temps réel avec framework</li> <li>Icônes du site intégrées et utilisées comme 'Font' avec la bibliothèque <b>UIcons - Regular Rounded Icons</b></li>",
+        "technical_features": "<li>Gestion d'une BDD type 'Réseau social' simple</li><li>La <b>Masonry library</b> d'Isotope a été utilisé pour l'effet Masonry des images, comme sur Pinterest</li> <li>Utilisation de la class PHP <b>SimpleImage</b> par Cory LaViska pour gérer l'importation et la compression des images vers mon serveur</li> <li>Future création de la messagerie en temps réel avec framework</li> <li>Utilisation d'une grosse bibliothèque d'icons</li>",
 
         "hero_overtitle": "Mon premier réseau social",
         "hero_text": "un projet qui se rapproche au maximum d'un réseau social",
@@ -54,12 +57,13 @@
         "illustrations_number": "7",
         "objectives_text": "J'ai créé NightFocus pour <b>découvrir le fonctionnement de base d'un réseau social</b> (publications, abonnements, profil, commentaires, messagerie). Ce projet permet de m'entrainer notamment au niveau de la sécurité des utilisateurs et des fonctionnalités.",
 
-        "content": ""
+        "content": "nightfocus.php"
     },
     {
         "id": "4",
         "slug": "wp-sneakers-boutique",
         "name": "WP - Sneakers Boutique",
+        "year": "2023",
         "introduction": "Site vitrine d'une boutique de sneakers",
         "status": "Terminé",
         "link": "wp-sneakersboutique.mathysdev.fr/",
@@ -70,7 +74,7 @@
         "hero_text": "Site réalisé dans le cadre d'un projet de la licence professionnelle des métiers du numérique.",
 
         "illustration": "wpsnkb_preview",
-        "illustrations_number": "1",
+        "illustrations_number": "9",
         "objectives_text": "L'objectif de ce site était de <b>découvrir et prendre en main un CMS</b> tel que WordPress. D'installer, tester et configurer des thèmes. Installer des plugins tels que Elementor pour la conception et d'autres extensions pour les formulaire, la SEO, ...",
 
         "content": ""
@@ -79,6 +83,7 @@
         "id": "5",
         "slug": "rl-winter-tournament",
         "name": "RL Winter Tournament",
+        "year": "2023",
         "introduction": "Rocket League - Winter Tournament of 2023",
         "status": "Terminé",
         "link": "rl-tournament.mathysdev.fr",
@@ -89,7 +94,7 @@
         "hero_text": "RL WT est le site référant d'un petit tournoi sur le jeu Rocket League (jeu comprétitif) organisé et déroulé pendant les vacances d'hiver.",
 
         "illustration": "rlwt_preview",
-        "illustrations_number": "1",
+        "illustrations_number": "6",
         "objectives_text": "L'objectif du site était de faire la <b>promotion du tournoi</b>, de <b>faciliter l'inscription</b> pour les joueurs en les informant ainsi que répertorier les commandes d'utilisation du bot associé au serveur Discord. Le site permet également via le bot Discord de <b>récupérer et d'automatiser la gestion des matchs</b> entre les différentes équipes.",
 
         "content": ""
@@ -98,6 +103,7 @@
         "id": "6",
         "slug": "e-material-gaming",
         "name": "E-Material Gaming",
+        "year": "2024",
         "introduction": "Achetez le matériel de vos rêves !",
         "status": "Terminé",
         "link": "e-material-gaming.mathysdev.fr",
@@ -108,7 +114,7 @@
         "hero_text": "Site réalisé dans le cadre d'un TP de ma licence pro.",
 
         "illustration": "wpemg_preview",
-        "illustrations_number": "1",
+        "illustrations_number": "8",
         "objectives_text": "Les objectifs de ce TP étaient <b>d'apprendre à créer et gérer un E-commerce</b>.",
 
         "content": ""
@@ -117,6 +123,7 @@
         "id": "7",
         "slug": "lpro",
         "name": "LPro : Métiers du Numérique",
+        "year": "2024",
         "introduction": "Découvrez notre formation !",
         "status": "Terminé",
         "link": "licence-pro.mathysdev.fr",
@@ -136,6 +143,7 @@
         "id": "8",
         "slug": "lumensoft",
         "name": "Lumensoft",
+        "year": "2024",
         "introduction": "Matériel Airsoft et services d'entretien",
         "status": "Terminé",
         "link": "",
@@ -155,6 +163,7 @@
         "id": "9",
         "slug": "pixaevent",
         "name": "DJ Pixa Event",
+        "year": "2024",
         "introduction": "DJ Mariage & Entreprise à Grenoble",
         "status": "Terminé",
         "link": "",
@@ -174,6 +183,7 @@
         "id": "10",
         "slug": "dj-entreprise-grenoble",
         "name": "DJ Entreprise Grenoble",
+        "year": "2024",
         "introduction": "DJ pour les soirées et événements d'entreprises sur Grenoble !",
         "status": "Terminé",
         "link": "",
@@ -193,9 +203,10 @@
         "id": "11",
         "slug": "dj-mariage-grenoble",
         "name": "DJ Mariage Grenoble",
+        "year": "2024",
         "introduction": "DJ pour les soirées et mariages sur Grenoble !",
         "status": "Terminé",
-        "link": "dj-grenoble-mariage.fr",
+        "link": "",
 
         "technical_features": "<li>Thème <b>WP Ohio</b> (acheté)</li> <li>Intégration d'un formulaire de réservation sur-mesure branché sur un <b>Google Sheets</b></li> <li><b>AIOSEO</b> configuré avec optimisation du référencement</li>",
 
@@ -212,6 +223,7 @@
         "id": "12",
         "slug": "adzif-deco",
         "name": "Adzif Déco",
+        "year": "2024",
         "introduction": "Adzif Déco, agence de marquage adhésif pour vos projets de communication !",
         "status": "Terminé",
         "link": "",
@@ -231,6 +243,7 @@
         "id": "",
         "slug": "",
         "name": "",
+        "year": "",
         "introduction": "",
         "status": "",
         "link": "",

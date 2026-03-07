@@ -84,9 +84,10 @@
         </div>
 
         <div class="container-text">
-            <h1 class="project-tite mb-5"><?= $project["name"] ?></h1>
-            <p class="fs-2 mb-3"><?= $project["introduction"] ?></p>
+            <h1 class="project-title mb-4"><?= $project["name"] ?></h1>
+            <p class="introduction mb-3"><?= $project["introduction"] ?></p>
 
+            <span class="mb-3 badge year-badge text-bg-secondary"><?= $project["year"] ?></span>
             <span class="mb-5 badge project-status
                 <?php if ($project["status"] == 'En cours') {
                     echo 'text-bg-warning';
@@ -125,20 +126,7 @@
     </div>  
 </section>
 
-<section class="hero-section <?= $project["parallax_section_class"] ?>" id="hero-section">
-    <div class="p-0 container-fluid hero position-relative">
-        <div class="background-hero-wrapper">
-            <img class="background-hero w-100" src="/public/images/websites/<?= $project["parallax_picture"] ?>">
-        </div>
-
-        <div class="hero-container">
-            <h2 class="hero-text-title pb-5">Description</h2>
-            <div class="hero-text">
-                <?= $project["description_text"] ?>
-            </div>
-        </div>
-    </div>
-</section>
+<?php include 'projects_content/' . $project["content"]; ?>
 
 
 <section class="hero-title black-background m-0">
@@ -148,19 +136,28 @@
             
             <div class="col-lg-6 col-sm-12">
                 <div class="comment-container">
-                    <?php while ($row = $stmt_comments->fetch(PDO::FETCH_ASSOC)){
-                        extract($row); ?>
-                        <div class="comment">
-                            <div class="comment-author d-flex">
-                                <img class="comment-author-img" src="/public/images/profiles/<?= $id_image ?>.png">
-                                <div class="comment-author-name d-flex">
-                                    <h4 class="mb-0 "><?= $username ?></h4>
-                                    <p class="mb-0 mt-0 ps-4 comment-date">Le <?= date('d/m/Y', strtotime($timestamp)) ?> à <?= date('H:i', strtotime($timestamp)) ?></p>
+                    <?php if ($stmt_comments->rowCount() == 0) {
+                        echo '<div class="comment">
+                            <p class="comment-text">Aucun commentaire pour le moment !</p>
+                        </div>';
+                    } else {
+                    
+                        while ($row = $stmt_comments->fetch(PDO::FETCH_ASSOC)){
+                            extract($row);
+                        ?>
+                            <div class="comment">
+                                <div class="comment-author d-flex">
+                                    <img class="comment-author-img" src="/public/images/profiles/<?= $id_image ?>.png">
+                                    <div class="comment-author-name d-flex">
+                                        <h4 class="mb-0 "><?= $username ?></h4>
+                                        <p class="mb-0 mt-0 ps-4 comment-date">Le <?= date('d/m/Y', strtotime($timestamp)) ?> à <?= date('H:i', strtotime($timestamp)) ?></p>
+                                    </div>
                                 </div>
+                                <p class="comment-text"><?= $comment ?></p>
                             </div>
-                            <p class="comment-text"><?= $comment ?></p>
-                        </div>
-                    <?php } ?>
+                        <?php
+                        }
+                    } ?>
                 </div>
             </div>
             
