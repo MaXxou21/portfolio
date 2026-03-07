@@ -1,4 +1,5 @@
 <?php
+
     $title = 'Projet - ' . $project_content->project_name;
     $css_main_var = 'project_view.css';
     $css_includes_var = 'includes.css';

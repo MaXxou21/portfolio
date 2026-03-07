@@ -12,7 +12,8 @@ if (isset($_GET['action'])){
             break;
 
         case 'project':
-            project_view();
+            // project_view();
+            wproject_view();
             break;
 
         case 'contact':

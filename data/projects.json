@@ -1,0 +1,249 @@
+[
+    {
+        "id": 1,
+        "slug": "sneakers-boutique-fr",
+        "name": "Sneakers Boutique FR",
+        "introduction": "Boutique fictive de sneakers en ligne",
+        "status": "Arrêté",
+        "link": "sneakersboutique.mathysdev.fr",
+
+        "technical_features": "Pour information, les sneakers ont été sélectionnés au hasard sur des boutiques de Sneakers en ligne et que certaines ont été sélectionnés pour la particularité de leur aspect visuel et pas forcément pour leur popularité.<br>Certaines sont vendues à des prix déraisonnables, car j'ai sélectionné les prix dans une pointure plus rare. Malgré cela il s'agit de prix réel.",
+
+        "hero_overtitle": "Mon premier projet",
+        "hero_text": "Apprendre, découvrir les sites de ventes en ligne et la gestion de base de données.",
+
+        "illustration": "sneakersboutique_preview",
+        "illustrations_number": "1",
+        "objectives_text": "L'objectif pour moi était d'apprendre la <b>gestion de produits</b> d'un <b>site de vente</b> utilisant une <b>base de données</b> contenant différentes tables et communiquant entre elles, ainsi que les <b>API</b>. Mais également de voir les notions de <b>sessions d'utilisateurs</b> en php et les composants associés tels qu'avoir des produits en favoris par exemple.",
+
+        "content": ""
+    },
+    {
+        "id": "2",
+        "slug": "sumexp",
+        "name": "SUMEXP",
+        "introduction": "Supervision Unité de Mélanges EXpérimentale Pharma",
+        "status": "Terminé",
+        "link": "sumexp.mathysdev.fr",
+
+        "technical_features": "Durant ce projet, nous avons été deux à travailler sur le site Web, je me suis moi-même occupé du front-end, avec une partie du back-end. Mon collègue s'est occupé de la partie back-end, c'est-à-dire une partie de la base de données et des API. <br>J'ai également travaillé et aidé sur la partie Arduino et Python du projet ainsi que l'élaboration des structures des deux bases de données.",
+
+        "hero_overtitle": "Mon projet du BTS",
+        "hero_text": "SUMEXP est un projet d’étude en BTS Informatique. Ce site a pour but d’automatiser une production de mélange chimique au sein d’une usine.",
+
+        "illustration": "sumexp_preview",
+        "illustrations_number": "",
+        "objectives_text": "Notre équipe est composée de <b>4 étudiants</b> en BTS Informatique. Nous avons travaillé sur ce projet dans le cadre d'un <b>projet d'étude</b>, nous avions pour objectif d'<b>instrumenter une unité de mélange expérimentale</b>. <br>Le projet allait du Serveur Web à un Raspberry Pi avec une interface Python, jusqu'à la partie machine avec Arduino en C++.",
+
+        "content": ""
+    },
+    {
+        "id": "3",
+        "slug": "nightfocus",
+        "name": "NightFocus",
+        "introduction": "Le réseau social pour les photographes",
+        "status": "En cours",
+        "link": "nightfocus.mathysdev.fr",
+
+        "technical_features": "<li>La <b>Masonry library</b> d'Isotope a été utilisé pour l'effet Masonry des images, comme sur Pinterest</li> <li>Utilisation de la class PHP <b>SimpleImage</b> par Cory LaViska pour gérer l'importation et la compression des images vers mon serveur</li> <li>Future création de la messagerie en temps réel avec framework</li> <li>Icônes du site intégrées et utilisées comme 'Font' avec la bibliothèque <b>UIcons - Regular Rounded Icons</b></li>",
+
+        "hero_overtitle": "Mon premier réseau social",
+        "hero_text": "un projet qui se rapproche au maximum d'un réseau social",
+
+        "illustration": "nightfocus_preview",
+        "illustrations_number": "7",
+        "objectives_text": "J'ai créé NightFocus pour <b>découvrir le fonctionnement de base d'un réseau social</b> (publications, abonnements, profil, commentaires, messagerie). Ce projet permet de m'entrainer notamment au niveau de la sécurité des utilisateurs et des fonctionnalités.",
+
+        "content": ""
+    },
+    {
+        "id": "4",
+        "slug": "wp-sneakers-boutique",
+        "name": "WP - Sneakers Boutique",
+        "introduction": "Site vitrine d'une boutique de sneakers",
+        "status": "Terminé",
+        "link": "wp-sneakersboutique.mathysdev.fr/",
+
+        "technical_features": "<li>Le page builder est <b>Elementor</b> <li>Un <b>blog</b> mis en place</li> <li>Extensions de <b>SEO</b></li> <li>Extensions de mise en place de <b>formulaires</b></li>",
+
+        "hero_overtitle": "Mon premier WordPress",
+        "hero_text": "Site réalisé dans le cadre d'un projet de la licence professionnelle des métiers du numérique.",
+
+        "illustration": "wpsnkb_preview",
+        "illustrations_number": "1",
+        "objectives_text": "L'objectif de ce site était de <b>découvrir et prendre en main un CMS</b> tel que WordPress. D'installer, tester et configurer des thèmes. Installer des plugins tels que Elementor pour la conception et d'autres extensions pour les formulaire, la SEO, ...",
+
+        "content": ""
+    },
+    {
+        "id": "5",
+        "slug": "rl-winter-tournament",
+        "name": "RL Winter Tournament",
+        "introduction": "Rocket League - Winter Tournament of 2023",
+        "status": "Terminé",
+        "link": "rl-tournament.mathysdev.fr",
+
+        "technical_features": "<li>Création d'un serveur <b>Discord Communautaire</b>.</li> <li><b>Bot Discord</b> codé en Python, utilisant les API de Discord qui tourne sur mon propre serveur.</li> <li>Site réalisé en une semaine seulement en <b>PHP</b> et avec le framework <b>Tailwind</b> pour le CSS.</li> <li>Création d'APIs pour mettre à jour et lire la base de données des équipes de mon serveur grâce au bot Discord</li>",
+
+        "hero_overtitle": "Site référant d'un tournoi",
+        "hero_text": "RL WT est le site référant d'un petit tournoi sur le jeu Rocket League (jeu comprétitif) organisé et déroulé pendant les vacances d'hiver.",
+
+        "illustration": "rlwt_preview",
+        "illustrations_number": "1",
+        "objectives_text": "L'objectif du site était de faire la <b>promotion du tournoi</b>, de <b>faciliter l'inscription</b> pour les joueurs en les informant ainsi que répertorier les commandes d'utilisation du bot associé au serveur Discord. Le site permet également via le bot Discord de <b>récupérer et d'automatiser la gestion des matchs</b> entre les différentes équipes.",
+
+        "content": ""
+    },
+    {
+        "id": "6",
+        "slug": "e-material-gaming",
+        "name": "E-Material Gaming",
+        "introduction": "Achetez le matériel de vos rêves !",
+        "status": "Terminé",
+        "link": "e-material-gaming.mathysdev.fr",
+
+        "technical_features": "<li>Utilisation de l'extension <b>Woocommerce</b> pour la gestion des produits et des paiements</li>",
+
+        "hero_overtitle": "Mon premier E-commerce",
+        "hero_text": "Site réalisé dans le cadre d'un TP de ma licence pro.",
+
+        "illustration": "wpemg_preview",
+        "illustrations_number": "1",
+        "objectives_text": "Les objectifs de ce TP étaient <b>d'apprendre à créer et gérer un E-commerce</b>.",
+
+        "content": ""
+    },
+    {
+        "id": "7",
+        "slug": "lpro",
+        "name": "LPro : Métiers du Numérique",
+        "introduction": "Découvrez notre formation !",
+        "status": "Terminé",
+        "link": "licence-pro.mathysdev.fr",
+
+        "technical_features": "<li>Wireframes et maquettage réalisé sur <b>Figma</b>.</li> <li>CMS <b>WordPress</b> utilisé avec Elementor comme builder de page</li> <li>Quelques extensions installées notamment pour le SEO</li> <li>Basé sur le thème <b>Astra</b>.</li> <li>Menu sur-mesure réalisé en <b>HTML/CSS</b>, <b>JS</b> et <b>PHP</b> intégré dans un <b>thème enfant</b> du thème Astra.</li> <li>Liens du menu sur-mesure modifiables directement dans WordPress.</li>",
+
+        "hero_overtitle": "Le site vitrine de notre licence",
+        "hero_text": "Un projet réalisé dans le cadre de la validation de ma licence professionnelle",
+
+        "illustration": "lpro_preview",
+        "illustrations_number": "10",
+        "objectives_text": "Ce site a pour objectif de <b>présenter et vendre notre formation</b>, par la même occasion personnellement de pouvoir valider celle-ci comme <b>étant un projet de fin d'année</b>.",
+
+        "content": ""
+    },
+    {
+        "id": "8",
+        "slug": "lumensoft",
+        "name": "Lumensoft",
+        "introduction": "Matériel Airsoft et services d'entretien",
+        "status": "Terminé",
+        "link": "",
+
+        "technical_features": "<li><b>Quere Child</b>, Thème payant et images déjà présents sur le WP</li> <li>Installation et mise en place de <b>WooCommerce</b></li> <li>Optimisation du <b>SEO</b></li> <li>Rédaction d'articles</li> <li>Configuration de <b>WP Mail SMTP</b> avec <b>SendGrid</b></li> <li>Arborescence de site <b>travaillée</b></li> <li><b>Social Chat</b> configuré pour le contact what's app</li> <li><b>WBW Product Filter</b> pour configurer et ajouter des filtres sur les produits</li>",
+
+        "hero_overtitle": "E-commerce pour la société Lumensoft",
+        "hero_text": "Un projet réalisé dans le cadre d'un stage au sein de l'agence Web Linaven pendant ma licence professionnelle",
+
+        "illustration": "lumensoft_preview",
+        "illustrations_number": "10",
+        "objectives_text": "L'objectif du client était d'avoir un support numérique pour pouvoir <b>vendre des répliques airsoft, accessoires d'upgrade, répliques customisées</b> et pouvoir proposer ses <b>services de location et d'entretien de répliques</b>.",
+
+        "content": ""
+    },
+    {
+        "id": "9",
+        "slug": "pixaevent",
+        "name": "DJ Pixa Event",
+        "introduction": "DJ Mariage & Entreprise à Grenoble",
+        "status": "Terminé",
+        "link": "",
+
+        "technical_features": "<li>Thème <b>WP Ohio</b> (acheté)</li> <li>Intégration d'un formulaire de réservation sur-mesure branché sur un <b>Google Sheets</b></li> <li><b>AIOSEO</b> configuré avec optimisation du référencement</li>",
+
+        "hero_overtitle": "Site vitrine de DJ Pixa Event",
+        "hero_text": "Un site réalisé dans le cadre de mon stage avec l'agence web Linaven.",
+
+        "illustration": "djpixaevent_preview",
+        "illustrations_number": "4",
+        "objectives_text": "L'objectif était de faire une <b>refonte graphique</b> du site avec un nouveau thème et de nouvelles fonctionnalités pour promouvoir les services de DJ de Pixa Event.",
+
+        "content": ""
+    },
+    {
+        "id": "10",
+        "slug": "dj-entreprise-grenoble",
+        "name": "DJ Entreprise Grenoble",
+        "introduction": "DJ pour les soirées et événements d'entreprises sur Grenoble !",
+        "status": "Terminé",
+        "link": "",
+
+        "technical_features": "<li>Thème <b>WP Ohio</b> (acheté)</li> <li>Intégration d'un formulaire de réservation sur-mesure branché sur un <b>Google Sheets</b></li> <li><b>AIOSEO</b> configuré avec optimisation du référencement</li>",
+
+        "hero_overtitle": "Site vitrine de DJ Entreprise Grenoble",
+        "hero_text": "Un site réalisé dans le cadre de mon stage avec l'agence web Linaven.",
+
+        "illustration": "djentreprisegrenoble_preview",
+        "illustrations_number": "2",
+        "objectives_text": "Objectif : Réalisation d'un site vitrine pour PixaEvent afin de promouvoir les services DJ pour les soirées d'entreprises.",
+
+        "content": ""
+    },
+    {
+        "id": "11",
+        "slug": "dj-mariage-grenoble",
+        "name": "DJ Mariage Grenoble",
+        "introduction": "DJ pour les soirées et mariages sur Grenoble !",
+        "status": "Terminé",
+        "link": "dj-grenoble-mariage.fr",
+
+        "technical_features": "<li>Thème <b>WP Ohio</b> (acheté)</li> <li>Intégration d'un formulaire de réservation sur-mesure branché sur un <b>Google Sheets</b></li> <li><b>AIOSEO</b> configuré avec optimisation du référencement</li>",
+
+        "hero_overtitle": "Site vitrine de DJ Mariage Grenoble",
+        "hero_text": "Un site réalisé dans le cadre de mon stage avec l'agence web Linaven.",
+
+        "illustration": "djmariagegrenoble_preview",
+        "illustrations_number": "2",
+        "objectives_text": "Objectif : Réalisation d'un site vitrine pour PixaEvent afin de promouvoir ses services de DJ pour les soirées et mariages.",
+
+        "content": ""
+    },
+    {
+        "id": "12",
+        "slug": "adzif-deco",
+        "name": "Adzif Déco",
+        "introduction": "Adzif Déco, agence de marquage adhésif pour vos projets de communication !",
+        "status": "Terminé",
+        "link": "",
+
+        "technical_features": "<li>Thème <b>WP Ohio</b> (acheté)</li> <li>Bouton de contact What's App</li> <li>Intégration de Témoignages Google</li> <li><b>AIOSEO</b> configuré avec optimisation du référencement</li>",
+
+        "hero_overtitle": "Refonte graphique d'Adzif Déco",
+        "hero_text": "Un site réalisé dans le cadre de mon stage avec l'agence web Linaven pour l'entreprise ADZIF Déco.",
+
+        "illustration": "adzif-deco_preview",
+        "illustrations_number": "3",
+        "objectives_text": "Objectif : Refonte graphique du site pour ADZIF Déco afin de moderniser leur site. ",
+
+        "content": ""
+    },
+    {
+        "id": "",
+        "slug": "",
+        "name": "",
+        "introduction": "",
+        "status": "",
+        "link": "",
+
+        "technical_features": "",
+
+        "hero_overtitle": "",
+        "hero_text": "",
+
+        "illustration": "",
+        "illustrations_number": "",
+        "objectives_text": "",
+
+        "content": ""
+    }
+]

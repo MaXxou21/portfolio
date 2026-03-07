@@ -49,6 +49,44 @@ function create_project_page(){
     include_once 'view/create_project_view.php';
 }
 
+
+function wproject_view(){
+    include_once 'public/includes/comment_script.php';
+    // include database and object files
+    include_once "classes/comments.php";
+    include_once "config/database.php";
+
+    // instantiate database and objects
+    $database = new Database("portfolio_database");
+    $db = $database->get_connection();
+    $comments = new Comments($db);
+
+    $slug = $_GET['project'];
+    /*
+    $base_url = "/decouvrir/projet/";
+    $current_url = $_SERVER['REQUEST_URI'];
+    $slug = str_replace($base_url, '', $current_url);
+    */
+    
+    $projects = json_decode(file_get_contents('data/projects.json'), true);
+    $project_content = null;
+    foreach ($projects as $project) {
+        if ($project['slug'] === $slug) {
+            $project_content = (object) $project;
+            break;
+        }
+    }
+    if (!$project_content) {
+        header('Location: /decouvrir');
+        exit();
+    }
+
+    $stmt_comments = $comments->select_all_comments($project["id"]);
+    
+    include_once 'view/wproject_view.php';
+}
+
+
 function contact_page(){
     include_once 'public/includes/contact_script.php';
     // view page 
