@@ -1,8 +1,5 @@
 
-/* Scroll bar marche pas peut pas mettre de fade a revoir */
-.auto_d125d2::-webkit-scrollbar-thumb {
-    background-color: linear-gradient(0deg, #232426 0%, #3e3f42 50%, #4d6cad 90%)!important;
-}
+
 
 /* ==================== App Logo ==================== */
 .childWrapper__6e9f8 {
@@ -10,6 +7,9 @@
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
+}
+.wrapper__6e9f8.selected__6e9f8 .childWrapper__6e9f8 {
+    background-color: unset;
 }
 /* don't show the default Discord logo */
 .childWrapper__6e9f8 svg {
@@ -145,18 +145,9 @@
     background: linear-gradient(90deg, #3b3b3b 0%, #3e3f42 50%, #232426 90%);
     border: 1px solid #aaaaaa;
 }
-/* blue checked switch button */
-.container__87bf1.checked__87bf1 {
-    background-color: #2e3f64!important;
-    background: linear-gradient(90deg, #2e3f64 0%, #232426 50%, #232426 60%);
-    border: 1px solid #4d6cad!important;
-}
 /* switch icon of switch button */
 .slider__87bf1 {
     margin: 2px;
-}
-.slider__87bf1 path {
-    fill: #4d6cad!important;
 }
 
 
@@ -177,7 +168,6 @@
 /* ===== Add Friend Button ===== */
 .addFriend__133bf  {
     border-radius: 8px!important;
-    background-color: #4d6cad!important;
 }
 /* ===== update button ===== */
 .updateIconForeground__49676 {
@@ -186,18 +176,11 @@
 
 /* ===== Chat bubble notif in a server ===== */
 .unread__2ea32 {
-    background-color: #4d6cad;
     border-radius: 0px 2px 2px 0px;
-    border: 1px solid #6f9dff;
 }
 /* ===== Chat bubble notif in a server list ===== */
 .item__58105 {
-    background-color: #4d6cad;
     border-radius: 0px 2px 2px 0px;
-    border: 1px solid #6f9dff;
-    width: 7px;
-    top: 50%;
-    transform: translateY(-50%);
 }
 
 /* ===== Screen share icon - switched to blue ===== */
@@ -246,13 +229,7 @@ rect[mask="url(#svg-mask-status-idle)"] {
 
 
 
-/* ===== server new button  - switched to blue ===== */
-.circleIconButton__5bc7e {
-    color: #6f9dff;
-}
-.circleIconButton__5bc7e.selected__5bc7e {
-    background-color: #4d6cad;
-}
+
 
 
 
@@ -292,13 +269,14 @@ rect[mask="url(#svg-mask-status-idle)"] {
     width: 100%;
     /* margin-bottom: 12px; */ /* Enlevé car rajoute margin en bas des serveurs */
 }
+.stack_dbd263 {
+    gap: 12px;
+}
 /* server item icon hover scale */
 .listItem__650eb .blobContainer_e5445c:hover {
     transform: scale(1.1)!important;
     transition: all 0.2s;
 }
-
-
 
 /* Folder of servers items in servers list */
 /* Marche plus casse le folder
@@ -317,9 +295,21 @@ rect[mask="url(#svg-mask-status-idle)"] {
     width: 60px!important;
     height: 60px!important;
 }
+.wrapper_cc5dd2 foreignObject {
+    width: 60px!important;
+    height: 60px!important;
+}
 /* corriger le bug du left négatif par défaut de Discord */
+/*
 .shiftSVG_cc5dd2 {
     left: 0;
+}*/
+.svg_cc5dd2 path {
+    /* size of svg mask */
+    transform: scale(1.25);
+}
+.svg_cc5dd2 {
+    contain: inline-size;
 }
 /* Résolution de bug de taille d'icône qui décalait l'icon vers la droite et sortait de sa boite et du mask en SVG */
 .wrapper__6e9f8 {
@@ -355,6 +345,7 @@ rect[mask="url(#svg-mask-status-idle)"] {
 div[aria-label="Serveurs"] ul {
     overflow: visible!important;
     height: unset!important;
+    gap: 12px!important;
 }
 
         div[style="display: flex; width: 80px;"], div[style="display: flex;width: 80px;"], div[style="width: 80px;display: flex;"], div[style="width: 80px; display: flex;"] {
@@ -749,9 +740,6 @@ div[style="background: var(--green-360);"] .barFill_a562c8 {
     border-radius: 20px;
     background: linear-gradient(90deg, #232426 0%, #161616 50%, #141414 60%);
     border-color: #4b4b4b;
-}
-.markup__75297 a {
-    color: #84abff;
 }
 .listRow__9d78f {
     border-radius: 15px;
