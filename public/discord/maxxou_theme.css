@@ -73,7 +73,7 @@
 
 /* Unset default Discord BG */
 /*
-.privateChannels__35e86, .theme-dark .container__37e49, .chat_f75fb0, .themedBackground__74017, .standardSidebarView__23e6b, .layer__960e4, .sidebarRegionScroller__23e6b, .contentRegion__23e6b, .contentRegionScroller__23e6b {
+.privateChannels_e6b769, .theme-dark .container__37e49, .chat_f75fb0, .themedBackground__74017, .standardSidebarView__23e6b, .layer__960e4, .sidebarRegionScroller__23e6b, .contentRegion__23e6b, .contentRegionScroller__23e6b {
     background: unset;
 }*/
 
@@ -141,12 +141,12 @@
 
 /* ===== Radio button / switch button ===== */
 /* grey radio button */
-.container__87bf1 {
+.container__3f21e {
     background: linear-gradient(90deg, #3b3b3b 0%, #3e3f42 50%, #232426 90%);
     border: 1px solid #aaaaaa;
 }
 /* switch icon of switch button */
-.slider__87bf1 {
+.slider__3f21e {
     margin: 2px;
 }
 
@@ -240,17 +240,17 @@ rect[mask="url(#svg-mask-status-idle)"] {
 
 
 /* ==================== Main App container ==================== */
-.container_c48ade {
+.container__5e434 {
     padding: 12px;
     width: unset;
 }
 /* radius for secondary container (left column of servers and right messages app) */
-.guilds_c48ade, .base_c48ade {
+.guilds__5e434, .base__5e434 {
     border-radius: 20px;
 }
 
 /* space between containers (left and right) */
-.guilds_c48ade {
+.guilds__5e434 {
     margin-right: 12px;
     width: 80px
 }
@@ -365,7 +365,7 @@ div[aria-label="Serveurs"] ul {
 /* ===== Left column in "private messages" section ===== */
 
 /* entire left column */
-.sidebar_c48ade {
+.sidebar__5e434 {
     width: 250px;
     /*background-color: #00000031;*/
 }
@@ -450,7 +450,7 @@ mask[id=":rk:"] rect {
 }
 
 /* === screen share pannel at bottom of app === */
-.panels_c48ade {
+.panels__5e434 {
     border-radius: 20px 20px 0 0;
 }
 .panel__5dec7   {
@@ -470,7 +470,7 @@ button.button__67645, span.button__67645 {
 .container__9293f, .container_e131a9, .panel__5dec7 {
     padding: 12px;
 }
-.searchBar__35e86 {
+.searchBar_e6b769 {
     padding: 0 12px;
     height: 56px;
 }
@@ -552,7 +552,7 @@ button.button__67645, span.button__67645 {
     padding: 15px 15px;
     margin: 30px 0px;
 }
-.searchBar_c7e907, .searchBar__35e86 {
+.searchBar_c7e907, .searchBar_e6b769 {
     border-radius: 12px;
 }
 .button_e131a9 {
@@ -560,13 +560,13 @@ button.button__67645, span.button__67645 {
     height: 36px;
 }
 /* items/fields parameters */
-.side_b3f026 .item_b3f026 {
+.side_aa8da2 .item_aa8da2 {
     border-radius: 20px;
     padding: 12px 18px;
     margin-bottom: 8px;
 }
 /* item/field selected in parameters */
-.side_b3f026 .selected_b3f026, .selected_b3f026  {
+.side_aa8da2 .selected_aa8da2, .selected_aa8da2  {
     background: linear-gradient(to right, #35373c, #1e1f22);
 }
 
@@ -596,11 +596,11 @@ button.button__67645, span.button__67645 {
 
 /* === Voice and Video parameters === */
 /* large radio button item */
-.item__001a7 {
+.item__88a69 {
     border-radius: 20px;
     margin-bottom: 12px;
 }
-.radioBar__001a7 {
+.radioBar__88a69 {
     border-radius: 20px;
 }
 /* voice detection bar */
@@ -613,10 +613,10 @@ div[style="background: var(--green-360);"] .barFill_a562c8 {
 
 /* === Social and content - parameters === */
 /* colored fields */
-.itemFilled__001a7 {
+.itemFilled__88a69 {
     background: linear-gradient(90deg, #303030 0%, #232426 50%, #232426 60%);
 }
-.itemFilled__001a7[aria-checked=true] {
+.itemFilled__88a69[aria-checked=true] {
     background: linear-gradient(90deg, #525252 0%, #232426 50%, #232426 60%);
     /*background: linear-gradient(90deg, #361e1e 0%, #232426 50%, #232426 60%);*/ /*for red color*/
 }
@@ -636,7 +636,7 @@ div[style="background: var(--green-360);"] .barFill_a562c8 {
 
 /* === Plugin Vencord - Parameters === */
 /* input of search plugin and other input */
-.input__0f084 {
+.input__0ed4f {
     border-radius: 12px;
 }
 /* card in parameters - like plugin parameters of vencord */
@@ -779,11 +779,11 @@ div[style="background: var(--green-360);"] .barFill_a562c8 {
 .footer__49fc1 {
     background-color: unset;
 }
-.card__4bb93 {
+.card_b846e5 {
     border-radius: 20px;
     /*background: #00000031;*/
 }
-.lookFilled__3f413.select__3f413 {
+.lookFilled__3f413.select_a16aea {
     border-radius: 12px;
     /*background-color: #00000031;*/
 }
