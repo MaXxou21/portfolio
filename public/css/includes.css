@@ -9,6 +9,11 @@
     background-position: center;
     color: #FFFEFD;
 }
+.pure-black-background{
+    background-color: #000000;
+    background-position: center;
+    color: #FFFEFD;
+}
 .grey-background{
     background-image: url(/public/images/black-bg.png.webp);
     background-color: #1F2122;
@@ -78,6 +83,9 @@ p{
 .lg-text{
     color: #e4e4e4;
 }
+.light-gray-text {
+    color: #d4d4d4;
+}
 b{
     font-weight: 1000;
 }
@@ -141,6 +149,7 @@ nav.scrolled {
     --bs-navbar-nav-link-padding-x: 0.3rem;
     margin-left: 1.6rem;
     margin-right: 1.6rem;
+    padding-bottom: 3px;
 }
 .nav-link:hover{
     color: white;
@@ -313,7 +322,7 @@ nav.scrolled {
     box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
 }
 .on-white-bg:hover{
-    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2)
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
 }
 footer{
     /* background-color: #0a0a0a;

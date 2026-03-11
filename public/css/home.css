@@ -212,8 +212,29 @@ a.parallax-button:hover {
     transform: skewY(-3deg);
 }*/
 
+
+.hover-animated:hover {
+    
+}
+
+
+
+
+.experience-container {
+    border-radius: 20px;
+    transition: all 0.3s ease-in-out;
+}
+.experience-container:hover {
+    transform: translateY(-5px);
+    transition: all 0.3s ease-in-out;
+    background: linear-gradient(to top left, #232227, #000000);
+    padding: 2rem;
+}
 .experience-title {
     font-size: 2rem;
+}
+.experience-texte {
+    color: #d4d4d4;
 }
 .mt--5px {
     margin-top: -5px;
@@ -227,12 +248,16 @@ a.parallax-button:hover {
     padding-bottom: 14rem;
 }
 .crea-num-background {
-    background-image: url(/public/images/crea-num-bg.webp);
+    background-image: url(/public/images/crea-num-bg-16_9.webp);
+    background-attachment: fixed;
     background-color: #FFFEFD;
     background-position: center;
     color: #1F2122;
     background-size: cover;
     background-repeat: no-repeat;
+}
+.crea-num-container {
+    max-width: 1100px;
 }
 /* ===== button with icon animated ===== */
 .btn-icon-text .btn-icon-animation {

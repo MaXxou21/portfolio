@@ -14,6 +14,13 @@ section{
     /*background-color: #0a0a0a;*/
     background-color: #1F2122;
 }
+
+.overtitle {
+    font-size: 1rem;
+    color: #FFFEFD;
+    margin-bottom: 1rem;
+}
+
 .site-section {
     padding-top: 14rem;
     padding-bottom: 14rem;

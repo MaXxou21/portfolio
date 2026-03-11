@@ -71,7 +71,7 @@
     <div class="container">
         <div class="row">
             <div class="m-auto col-lg-6 col-sm-12" data-aos="fade-right">
-                <div class="text-inclinaison">
+                <div class="text-inclinaison hover-animated">
                     <h2 class="about-title mb-5">À propos de moi ?</h2>
                     <p>Depuis mes 12 ans, je m'intéresse à tout ce qui gravite autour du numérique : design graphique, vidéo, 3D... puis le développement web est devenu une passion pour moi. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/></p>
                     <p>Aujourd'hui, j'essaye de combiner mes compétences créatives et techniques en informatique pour créer des interfaces modernes et fonctionnelles. <img src="/public/images/emojis/Technologist Light Skin Tone.png" alt="Technologist Light Skin Tone animated" width="25" height="25"/></p>
@@ -166,9 +166,9 @@
 
 
 <section class="crea-num crea-num-background overflow-hidden" id="crea-num">
-    <div class="container">
+    <div class="container crea-num-container">
         <div class="row text-center">
-            <h2 class="mb-5">Découvrez mon portfolio sur mes <span class="text-accent-white">créations numériques </span></h2>
+            <h2 class="mb-5">Découvrez mon portfolio sur <span class="text-accent-white">Mes créations numériques </span></h2>
             <div class="button-animated-container m-auto position-relative">
                 <a class="btn btn-icon-text btn-faded on-white-bg btn-xl text-uppercase" href="https://crea-num.mathysdev.fr" target="_blank">
                     <span>Visiter le site</span>
@@ -192,7 +192,7 @@
                     <img src="/public/images/emojis/Graduation Cap.png" alt="Camera with Flash animated" width="40" height="40"/>
                     <img src="/public/images/emojis/Technologist Light Skin Tone.png" alt="Glowing Star animated" width="40" height="40"/>
                 </h3>
-                <p class="mt-4">
+                <p class="mt-4 light-gray-text">
                     Le projet de ma licence professionnelle <b>Métiers du Numérique</b> à l'<b>Université Grenoble Alpes</b>.<br>
                 </p>
                 <a class="btn btn-faded btn-xl text-uppercase mt-4" href="https://mathysdev.fr/decouvrir/projet/lpro">Voir le projet</a>
@@ -222,7 +222,7 @@
                     <img src="/public/images/emojis/Water Pistol.png" alt="Camera with Flash animated" width="40" height="40"/>
                     <img src="/public/images/emojis/Battery.png" alt="Glowing Star animated" width="40" height="40"/>
                 </h3>
-                <p class="mt-4">
+                <p class="mt-4 light-gray-text">
                     E-commerce réalisé pour la vente en ligne ainsi que la location d'airsorft et d'accessoires de l'entreprise Lumensoft.
                 </p>
                 <a class="btn btn-faded btn-xl text-uppercase mt-4" href="https://mathysdev.fr/decouvrir/projet/lumensoft">Voir le projet</a>
@@ -241,7 +241,7 @@
                     <img src="/public/images/emojis/DVD.png" alt="DVD animated" width="40" height="40"/>
                     <img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="40" height="40"/>
                 </h3>
-                <p class="mt-4">
+                <p class="mt-4 light-gray-text">
                     DJ Soirée d'entreprise Grenoble est un site vitrine promouvant les services de DJ de Pixa Event sur Grenoble.
                 </p>
                 <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://mathysdev.fr/decouvrir/projet/dj-entreprise-grenoble">Voir le projet</a>
@@ -270,7 +270,7 @@
                     <img src="/public/images/emojis/Camera with Flash.png" alt="Camera with Flash animated" width="40" height="40"/>
                     <img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="40" height="40"/>
                 </h3>
-                <p class="mt-4">Ce projet est un réseau social codé à la main en PHP pur et a pour objectif de renforcer mes compétences et la gestion de base de données.</p>
+                <p class="mt-4 light-gray-text">Ce projet est un réseau social codé à la main en PHP pur et a pour objectif de renforcer mes compétences et la gestion de base de données.</p>
                 <a class="btn btn-faded btn-xl text-uppercase mt-3" href="https://mathysdev.fr/decouvrir/projet/nightfocus">Voir le projet</a>
             </div>
         </div>

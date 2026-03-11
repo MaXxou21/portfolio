@@ -4,7 +4,7 @@
 
             <div class="col-lg-6 col-sm-12 pe-lg-5">
                 <h2 class="footer-title mb-5">Mon portfolio Web</h2>
-                <p class="mb-4">Je suis Mathys juste un jeune développeur qui souhaite réaliser des projets avec passion. J'ai créé ce portfolio pour présenter mes projets et mes compétences.</p>
+                <p class="mb-4 light-gray-text">Je suis Mathys juste un jeune développeur qui souhaite réaliser des projets avec passion. J'ai créé ce portfolio pour présenter mes projets et mes compétences.</p>
                 <a href="https://crea-num.mathysdev.fr" class="footer-link" target="_blank">
                     Mon autre portfolio
                     <svg class="right-arrow" viewBox="0 0 46 16" height="10" width="30" xmlns="http://www.w3.org/2000/svg">

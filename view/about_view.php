@@ -20,24 +20,30 @@
 
 
 
-<section class="about-section grey-background">
+<section class="about-section pure-black-background">
     <div class="container-fluid">
         <div class="row">
 
             <div class="m-auto col-lg-6 col-sm-12" data-aos="fade-right">
                 <h2 class="about-title mb-5">Qui suis-je ?</h2>
 
-                <p>Salut ! Moi, c'est Mathys ! <img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="25" height="25"/> depuis mon plus jeune âge, dès mon premier ordinateur, j’ai commencé à toucher à un maximum de domaines en informatique.</p>
+                <h3 class="mb-0 overtitle"><img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="20" height="20"/> Ma passion pour l'informatique</h3>
+                <p class="lg-text mt-1 mb-5">Salut ! Moi, c'est Mathys ! Depuis mon plus jeune âge, dès mon premier ordinateur, j’ai commencé à toucher à un maximum de domaines en informatique.</p>
 
-                <p>À 12 ans, j'ai commencé à réaliser des bannières et des logos pour YouTube, je me faisais de l’argent de poche, avec du Photoshop et de la modélisation 3D sur Cinéma 4D. Je maîtrisais aussi déjà les logiciels de montage comme Sony Vegas et par la suite Premiere pro pour réaliser des vidéos.</p>
+                <h3 class="mb-1 overtitle"><img src="/public/images/emojis/Hammer and Wrench.png" alt="Hammer and Wrench animated" width="20" height="20"/> Début à mes 12 ans</h3>
+                <p class="lg-text mt-1 mb-5">À 12 ans, j'ai commencé à réaliser des bannières et des logos pour YouTube, je me faisais de l’argent de poche, avec du Photoshop et de la modélisation 3D sur Cinéma 4D. Je maîtrisais aussi déjà les logiciels de montage comme Sony Vegas et par la suite Premiere pro pour réaliser des vidéos.</p>
 
-                <p>Au lycée, j'ai découvert pas mal de nouveau domaine et notamment des langages de programmation grâce à mon bac STI2D, qui était très orienté numérique.</p>
+                <h3 class="mb-1 overtitle"><img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="20" height="20"/> Découverte de la programmation et conception de systèmes</h3>
+                <p class="lg-text mt-1 mb-5">Au lycée, j'ai découvert pas mal de nouveau domaine et notamment des langages de programmation grâce à mon bac STI2D, qui était très orienté numérique.</p>
 
-                <p>Par la suite, j’ai décidé de m’engager sur 2 années de BTS Informatique SN IR, où j’ai vraiment touché à tous les domaines techniques de l’informatique et où je me suis pris de passion pour le développement web. J’ai également appris à administrer un VPS/Serveur Web durant ma formation. <img src="/public/images/emojis/Books.png" alt="Books animated" width="25" height="25"/></p>
+                <h3 class="mb-1 overtitle"><img src="/public/images/emojis/Books.png" alt="Books animated" width="20" height="20"/> Découverte du développement Web</h3>
+                <p class="lg-text mt-1 mb-5">Par la suite, j’ai décidé de m’engager sur 2 années de BTS Informatique SN IR, où j’ai vraiment touché à tous les domaines techniques de l’informatique et où je me suis pris de passion pour le développement web. J’ai également appris à administrer un VPS/Serveur Web durant ma formation. <img src="/public/images/emojis/Books.png" alt="Books animated" width="25" height="25"/></p>
 
-                <p>J’ai fait une 3ᵉ année en Licence Pro des métiers du numérique en conception, rédaction et réalisation Web dans laquelle j’ai découvert l’ensemble des métiers autours des sites web et particulièrement WordPress. <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="25" height="25"/> À la fin de l’année, on a pu réaliser en groupe un projet réel et complet de A à Z. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/> </p>
+                <h3 class="mb-1 overtitle"><img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="20" height="20"/> Perfectionnement dans le domaine du Web</h3>
+                <p class="lg-text mt-1 mb-5">J’ai fait une 3ᵉ année en Licence Pro des métiers du numérique en conception, rédaction et réalisation Web dans laquelle j’ai découvert l’ensemble des métiers autours des sites web et particulièrement WordPress. <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="25" height="25"/> À la fin de l’année, on a pu réaliser en groupe un projet réel et complet de A à Z. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/> </p>
 
-                <p>Suite à ma licence, j’ai réalisé un stage de 3 mois au sein d’une Agence Web, dans laquelle j’ai réalisé 4 sites Wordpress pour des entreprises, où j'ai beaucoup appris et pu mettre en pratique ces compétences. <img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="25" height="25"/><img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
+                <h3 class="mb-1 overtitle"><img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="20" height="20"/> Expérience concrète</h3>
+                <p class="lg-text mt-1 mb-5">Suite à ma licence, j’ai réalisé un stage de 3 mois au sein d’une Agence Web, dans laquelle j’ai réalisé 4 sites Wordpress pour des entreprises, où j'ai beaucoup appris et pu mettre en pratique ces compétences. <img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="25" height="25"/><img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
 
 
                 <!--

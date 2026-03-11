@@ -19,8 +19,13 @@
 <div id="modal" class="modal modal-outside">
     <div class="modal-content">
 
-        <span class="previous-btn cursor on-white-bg" onclick="plusSlides(-1)">&lt;</span>
-        <span class="next-btn cursor on-white-bg" onclick="plusSlides(1)">&gt;</span>
+        <span class="previous-btn btn-faded cursor on-white-bg" onclick="plusSlides(-1)">
+            <svg xmlns="http://www.w3.org/2000/svg" id="Isolation_Mode" data-name="Isolation Mode" viewBox="0 0 24 24" width="512" height="512"><path d="M16.041,24,6.534,14.48a3.507,3.507,0,0,1,0-4.948L16.052,0,18.17,2.121,8.652,11.652a.5.5,0,0,0,0,.707l9.506,9.52Z"/></svg>
+        </span>
+
+        <span class="next-btn btn-faded cursor on-white-bg" onclick="plusSlides(1)">
+            <svg xmlns="http://www.w3.org/2000/svg" id="Isolation_Mode" data-name="Isolation Mode" viewBox="0 0 24 24" width="512" height="512"><path d="M8.127,24l9.507-9.52a3.507,3.507,0,0,0,0-4.948L8.116,0,6,2.121l9.518,9.531a.5.5,0,0,1,0,.707L6.01,21.879Z"/></svg>
+        </span>
 
         <span class="close cursor btn-faded on-white-bg" onclick="closeModal()">&times;</span>
         <img id="modal-img-1" class="modal-img" src="/public/images/projects/<?= $project["illustration"] ?>.webp">

@@ -34,10 +34,12 @@
     height: auto;
     overflow: hidden;
     border-radius: 60px;
+    transition: all 0.3s ease-in-out;
 }
 .container-project-img-secondary {
     border-radius: 20px;
     overflow: hidden;
+    transition: all 0.3s ease-in-out;
 }
 
 .container-second-img{
@@ -56,8 +58,16 @@
     width: 100%;
     height: auto;
 }
-.project-illustration:hover, .project-illustration-secondary:hover{
-    transform: scale(1.1);
+.container-project-img:hover{
+    /*transform: scale(1.1);*/
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+}
+.container-project-img-secondary:hover{
+    /*transform: scale(1.1);*/
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
     transition: all 0.3s ease-in-out;
 }
 .badge {
@@ -113,7 +123,7 @@
 }
 .btn-favorite:hover {
     background-color: #e7e7e7;
-    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
     transform: translateY(-2px);
 }
 .btn-favorite:active {
@@ -281,24 +291,36 @@ h3 {
 .previous-btn,
 .next-btn{
     position: fixed;
+    display: flex;
     top: 50%;
     transform: translateY(-50%);
-    color: #000000;
-    background-color: #ffffff;
-    font-size: 40px;
-    font-weight: bold;
     text-align: center;
     border-radius: 23px;
     width: 67px;
     height: 67px;
     cursor: pointer;
     z-index: 102;
+    transition: all 0.3s ease-in-out;
+}
+.previous-btn:hover {
+    transform: translateY(-50%) translateX(-5px);
+    transition: all 0.3s ease-in-out;
+}
+.next-btn:hover {
+    transform: translateY(-50%) translateX(5px);
+    transition: all 0.3s ease-in-out;
 }
 .previous-btn {
     left: 5%;
 }
 .next-btn {
     right: 5%;
+}
+.previous-btn svg, .next-btn svg {
+    fill: #fff;
+    margin: auto;
+    width: 20px;
+    height: 20px;
 }
 
 
