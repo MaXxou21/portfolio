@@ -312,9 +312,10 @@ rect[mask="url(#svg-mask-status-idle)"] {
     contain: inline-size;
 }
 /* Résolution de bug de taille d'icône qui décalait l'icon vers la droite et sortait de sa boite et du mask en SVG */
+/* corrigé je pense
 .wrapper__6e9f8 {
     justify-content: unset;
-}
+}*/
 
 
 
@@ -565,10 +566,7 @@ button.button__67645, span.button__67645 {
     padding: 12px 18px;
     margin-bottom: 8px;
 }
-/* item/field selected in parameters */
-.side_aa8da2 .selected_aa8da2, .selected_aa8da2  {
-    background: linear-gradient(to right, #35373c, #1e1f22);
-}
+
 
 
 
