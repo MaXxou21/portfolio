@@ -18,52 +18,142 @@
     </div>
 </section>
 
+<script>
+    // Script pour gérer le carousel "A propos"
+    document.addEventListener('DOMContentLoaded', () => {
+        const navItems = Array.from(document.querySelectorAll('.title-nav-item'));
+        const contentItems = Array.from(document.querySelectorAll('.content-item'));
+        const contentPane = document.querySelector('.content-pane');
 
+        if (!navItems.length || !contentItems.length || !contentPane) {
+            return;
+        }
+
+        const lastIndex = Math.min(navItems.length, contentItems.length) - 1;
+        let activeIndex = navItems.findIndex((item) => item.classList.contains('active'));
+
+        if (activeIndex < 0 || activeIndex > lastIndex) {
+            activeIndex = 0;
+        }
+
+        function setActiveIndex(index) {
+            if (index < 0 || index > lastIndex || index === activeIndex) {
+                return;
+            }
+            activeIndex = index;
+            updateUI();
+        }
+
+        function updateUI() {
+            navItems.forEach((el, index) => {
+                el.classList.toggle('active', index === activeIndex);
+            });
+
+            contentItems.forEach((el, index) => {
+                // Ne supprime pas les autres classes utilitaires (ex: mb-5)
+                el.classList.remove('active', 'prev', 'next', 'hidden-top', 'hidden-bottom');
+
+                if (index === activeIndex) {
+                    el.classList.add('active');
+                } else if (index === activeIndex - 1) {
+                    el.classList.add('prev');
+                } else if (index === activeIndex + 1) {
+                    el.classList.add('next');
+                } else if (index < activeIndex - 1) {
+                    el.classList.add('hidden-top');
+                } else {
+                    el.classList.add('hidden-bottom');
+                }
+            });
+        }
+
+        navItems.forEach((item, index) => {
+            item.addEventListener('click', () => setActiveIndex(index));
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+                setActiveIndex(activeIndex - 1);
+            } else if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
+                setActiveIndex(activeIndex + 1);
+            }
+        });
+
+        contentPane.addEventListener('wheel', (e) => {
+            e.preventDefault();
+            if (e.deltaY > 0) {
+                setActiveIndex(activeIndex + 1);
+            } else {
+                setActiveIndex(activeIndex - 1);
+            }
+        }, { passive: false });
+
+        updateUI();
+    });
+
+    
+</script>
 
 <section class="about-section pure-black-background">
     <div class="container-fluid">
         <div class="row">
 
-            <div class="m-auto col-lg-6 col-sm-12" data-aos="fade-right">
+            <div class="col-lg-6 col-sm-12 m-auto nav-title-pane" data-aos="fade-right">
                 <h2 class="about-title mb-5">Qui suis-je ?</h2>
 
-                <h3 class="mb-0 overtitle"><img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="20" height="20"/> Ma passion pour l'informatique</h3>
-                <p class="lg-text mt-1 mb-5">Salut ! Moi, c'est Mathys ! Depuis mon plus jeune âge, dès mon premier ordinateur, j’ai commencé à toucher à un maximum de domaines en informatique.</p>
+                <span class="mb-0 overtitle title-nav-item active" id="title-nav-1"><img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="20" height="20"/> Ma passion pour l'informatique</span>
 
-                <h3 class="mb-1 overtitle"><img src="/public/images/emojis/Hammer and Wrench.png" alt="Hammer and Wrench animated" width="20" height="20"/> Début à mes 12 ans</h3>
-                <p class="lg-text mt-1 mb-5">À 12 ans, j'ai commencé à réaliser des bannières et des logos pour YouTube, je me faisais de l’argent de poche, avec du Photoshop et de la modélisation 3D sur Cinéma 4D. Je maîtrisais aussi déjà les logiciels de montage comme Sony Vegas et par la suite Premiere pro pour réaliser des vidéos.</p>
+                <span class="mb-1 overtitle title-nav-item" id="title-nav-2"><img src="/public/images/emojis/Hammer and Wrench.png" alt="Hammer and Wrench animated" width="20" height="20"/> Début à mes 12 ans</span>
 
-                <h3 class="mb-1 overtitle"><img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="20" height="20"/> Découverte de la programmation et conception de systèmes</h3>
-                <p class="lg-text mt-1 mb-5">Au lycée, j'ai découvert pas mal de nouveau domaine et notamment des langages de programmation grâce à mon bac STI2D, qui était très orienté numérique.</p>
+                <span class="mb-1 overtitle title-nav-item" id="title-nav-3"><img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="20" height="20"/> Découverte de la programmation</span>
 
-                <h3 class="mb-1 overtitle"><img src="/public/images/emojis/Books.png" alt="Books animated" width="20" height="20"/> Découverte du développement Web</h3>
-                <p class="lg-text mt-1 mb-5">Par la suite, j’ai décidé de m’engager sur 2 années de BTS Informatique SN IR, où j’ai vraiment touché à tous les domaines techniques de l’informatique et où je me suis pris de passion pour le développement web. J’ai également appris à administrer un VPS/Serveur Web durant ma formation. <img src="/public/images/emojis/Books.png" alt="Books animated" width="25" height="25"/></p>
+                <span class="mb-1 overtitle title-nav-item" id="title-nav-4"><img src="/public/images/emojis/Books.png" alt="Books animated" width="20" height="20"/> Découverte du développement Web</span>
 
-                <h3 class="mb-1 overtitle"><img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="20" height="20"/> Perfectionnement dans le domaine du Web</h3>
-                <p class="lg-text mt-1 mb-5">J’ai fait une 3ᵉ année en Licence Pro des métiers du numérique en conception, rédaction et réalisation Web dans laquelle j’ai découvert l’ensemble des métiers autours des sites web et particulièrement WordPress. <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="25" height="25"/> À la fin de l’année, on a pu réaliser en groupe un projet réel et complet de A à Z. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/> </p>
+                <span class="mb-1 overtitle title-nav-item" id="title-nav-5"><img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="20" height="20"/> Perfectionnement dans le domaine du Web</span>
 
-                <h3 class="mb-1 overtitle"><img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="20" height="20"/> Expérience concrète</h3>
-                <p class="lg-text mt-1 mb-5">Suite à ma licence, j’ai réalisé un stage de 3 mois au sein d’une Agence Web, dans laquelle j’ai réalisé 4 sites Wordpress pour des entreprises, où j'ai beaucoup appris et pu mettre en pratique ces compétences. <img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="25" height="25"/><img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
+                <span class="mb-1 overtitle title-nav-item" id="title-nav-6"><img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="20" height="20"/> Expérience concrète</span>
 
-
-                <!--
-                <p> Bonjour, moi c'est Mathys ! <img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="25" height="25"/> je suis un jeune étudiant Grenoblois de 20 ans.</p>
-
-                <p>J'ai obtenu un Bac+2 en BTS Informatique et réseaux où j'ai redécouvert le développement Web. J'ai ensuite décidé de poursuivre dans la création de site Web au sein de la licence professionnelle des métiers du numérique, conception, rédaction et réalisation Web. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/></p>
-
-                <p>Cette année m'a appris beaucoup de choses sur la création numérique grâce à de nombreux enseignements sur le déroulement complet d'un projet Web et les techniques utilisées en entreprises. <img src="/public/images/emojis/Books.png" alt="Books animated" width="25" height="25"/></p>
-                    
-                <p>Pour l'instant j'ai créé ces sites Web, pour la plupart en tant que <b>"projets persos"</b> afin de me familiariser avec les langages de programmation, les bases de données, le Webdesign, la conception et l'administration de site WordPress. Je suis passionné par le développement Web et le webdesign, et je souhaite en faire mon métier. <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="25" height="25"/><img src="/public/images/emojis/Artist Palette.png" alt="Artist Palette animated" width="25" height="25"/></p>
-                <p>L'objectif pour moi est de m'améliorer dans la création de site Web en ayant pour objectif de gagner de l'argent et de vivre de ma passion. <img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="25" height="25"/><img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
-                -->
             </div>
 
-            <div class="text-center order-last about-illustration-container col-lg-6 col-sm-12 d-flex">
-                <div class="m-auto">
-                    <img class="logo-website d-flex img-fluid" src="/public/images/portfolio/my_render_logo.webp" alt="Avatar de Mathys">
-                    <h3 class="mt-3">Mathys</h3>
-                    <p>Développeur Web full-stack</p>
+
+            <div class="content-pane col-lg-6 col-sm-12 d-flex">
+
+                <div class="content-item active mb-5" id="content-1">
+                    <div class="content-box p-4">
+                        <p class="lg-text m-0">Salut ! Moi, c'est Mathys ! Depuis mon plus jeune âge, dès mon premier ordinateur, j’ai commencé à toucher à un maximum de domaines en informatique.</p>
+                    </div>
                 </div>
+
+                <div class="content-item next mb-5" id="content-2">
+                    <div class="content-box p-4">
+                        <p class="lg-text m-0">À 12 ans, j'ai commencé à réaliser des bannières et des logos pour YouTube, je me faisais de l’argent de poche, avec du Photoshop et de la modélisation 3D sur Cinéma 4D. Je maîtrisais aussi déjà les logiciels de montage comme Sony Vegas et par la suite Premiere pro pour réaliser des vidéos.</p>
+                    </div>
+                </div>
+
+                <div class="content-item hidden-bottom mb-5" id="content-3">
+                    <div class="content-box p-4">
+                        <p class="lg-text m-0">Au lycée, j'ai découvert pas mal de nouveau domaine et notamment des langages de programmation grâce à mon bac STI2D, qui était très orienté numérique.</p>
+                    </div>
+                </div>
+
+                <div class="content-item hidden-bottom mb-5" id="content-4">
+                    <div class="content-box p-4">
+                        <p class="lg-text m-0">Par la suite, j’ai décidé de m’engager sur 2 années de BTS Informatique SN IR, où j’ai vraiment touché à tous les domaines techniques de l’informatique/réseau et où je me suis pris de passion pour le développement web. J’ai également appris à administrer un VPS/Serveur Web durant ma formation. <img src="/public/images/emojis/Books.png" alt="Books animated" width="25" height="25"/></p>
+                    </div>
+                </div>
+
+                <div class="content-item hidden-bottom mb-5" id="content-5">
+                    <div class="content-box p-4">
+                        <p class="lg-text m-0">J’ai fait une 3ᵉ année en Licence Pro des métiers du numérique en conception, rédaction et réalisation Web dans laquelle j’ai découvert l’ensemble des métiers autours des sites web et particulièrement WordPress. <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="25" height="25"/> À la fin de l’année, on a pu réaliser en groupe un projet réel et complet de A à Z. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/> </p>
+                    </div>
+                </div>
+
+                <div class="content-item hidden-bottom mb-5" id="content-6">
+                    <div class="content-box p-4">
+                        <p class="lg-text m-0">Suite à ma licence, j’ai réalisé un stage de 3 mois au sein d’une Agence Web, dans laquelle j’ai réalisé 4 sites Wordpress pour des entreprises, où j'ai beaucoup appris et pu mettre en pratique ces compétences. <img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="25" height="25"/><img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
+                    </div>
+                </div>
+                
             </div>
 
         </div>
