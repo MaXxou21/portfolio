@@ -1,6 +1,6 @@
 // Sélection pour le curseur
 const customCursor = document.querySelector('.custom-cursor');
-const buttonsAndLinks = document.querySelectorAll('button, a, .logo-website, .logo, .project-illustration, input, .close, #scroll-to-content');
+const buttonsAndLinks = document.querySelectorAll('button, a, .logo-website, .logo, .project-illustration, input, .close, #scroll-to-content, .title-nav-item');
 
 // Fonction pour déplacer le curseur personnalisé
 function moveCursor(e) {

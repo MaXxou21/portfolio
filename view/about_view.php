@@ -24,8 +24,9 @@
         const navItems = Array.from(document.querySelectorAll('.title-nav-item'));
         const contentItems = Array.from(document.querySelectorAll('.content-item'));
         const contentPane = document.querySelector('.content-pane');
+        const aboutSection = document.querySelector('#about-container');
 
-        if (!navItems.length || !contentItems.length || !contentPane) {
+        if (!navItems.length || !contentItems.length || !contentPane || !aboutSection) {
             return;
         }
 
@@ -79,9 +80,35 @@
             }
         });
 
-        contentPane.addEventListener('wheel', (e) => {
+        let wheelLocked = false;
+        aboutSection.addEventListener('wheel', (e) => {
+            if (Math.abs(e.deltaY) < 10) {
+                return;
+            }
+
+            const goingDown = e.deltaY > 0;
+            const canGoDown = activeIndex < lastIndex;
+            const canGoUp = activeIndex > 0;
+            const shouldCaptureScroll = (goingDown && canGoDown) || (!goingDown && canGoUp);
+
+            // Tant que le carousel peut naviguer, il capte la molette et bloque le scroll page.
+            if (!shouldCaptureScroll) {
+                return;
+            }
+
             e.preventDefault();
-            if (e.deltaY > 0) {
+
+            // Meme pendant la temporisation, on continue de bloquer le scroll page.
+            if (wheelLocked) {
+                return;
+            }
+
+            wheelLocked = true;
+            window.setTimeout(() => {
+                wheelLocked = false;
+            }, 120);
+
+            if (goingDown) {
                 setActiveIndex(activeIndex + 1);
             } else {
                 setActiveIndex(activeIndex - 1);
@@ -94,24 +121,43 @@
     
 </script>
 
-<section class="about-section pure-black-background">
-    <div class="container-fluid">
+<section class="about-section white-background" id="about-section">
+    <div class="container-fluid" id="about-container">
         <div class="row">
 
+            <h2 class="about-title mb-4">Qui suis-je ?</h2>
+
             <div class="col-lg-6 col-sm-12 m-auto nav-title-pane" data-aos="fade-right">
-                <h2 class="about-title mb-5">Qui suis-je ?</h2>
 
-                <span class="mb-0 overtitle title-nav-item active" id="title-nav-1"><img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="20" height="20"/> Ma passion pour l'informatique</span>
+                <div class="title-nav-item active mb-1">
+                    <span class="m-0 title-nav" id="title-nav-1">A propos de moi </span>
+                    <img src="/public/images/emojis/Glowing Star.png" alt="Glowing Star animated" width="35" height="35"/>
+                </div>
 
-                <span class="mb-1 overtitle title-nav-item" id="title-nav-2"><img src="/public/images/emojis/Hammer and Wrench.png" alt="Hammer and Wrench animated" width="20" height="20"/> Début à mes 12 ans</span>
+                <div class="title-nav-item mb-1">
+                    <span class="m-0 title-nav" id="title-nav-2">Début à mes 12 ans </span>
+                    <img src="/public/images/emojis/Hammer and Wrench.png" alt="Hammer and Wrench animated" width="35" height="35"/>
+                </div>
 
-                <span class="mb-1 overtitle title-nav-item" id="title-nav-3"><img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="20" height="20"/> Découverte de la programmation</span>
+                <div class="title-nav-item mb-1">
+                    <span class="m-0 title-nav" id="title-nav-3">La programmation </span>
+                    <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="35" height="35"/>
+                </div>
 
-                <span class="mb-1 overtitle title-nav-item" id="title-nav-4"><img src="/public/images/emojis/Books.png" alt="Books animated" width="20" height="20"/> Découverte du développement Web</span>
+                <div class="title-nav-item mb-1">
+                    <span class="m-0 title-nav" id="title-nav-4">Le développement Web </span>
+                    <img src="/public/images/emojis/Fire.png" alt="Fire animated" width="35" height="35"/>
+                </div>
 
-                <span class="mb-1 overtitle title-nav-item" id="title-nav-5"><img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="20" height="20"/> Perfectionnement dans le domaine du Web</span>
+                <div class="title-nav-item mb-1">
+                    <span class="m-0 title-nav" id="title-nav-5">Perfectionnement dans le Web </span>
+                    <img src="/public/images/emojis/High Voltage.png" alt="High Voltage animated" width="35" height="35"/>
+                </div>
 
-                <span class="mb-1 overtitle title-nav-item" id="title-nav-6"><img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="20" height="20"/> Expérience concrète</span>
+                <div class="title-nav-item mb-1">
+                    <span class="m-0 title-nav" id="title-nav-6">Expérience concrète </span>
+                    <img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="35" height="35"/>
+                </div>
 
             </div>
 
@@ -119,38 +165,44 @@
             <div class="content-pane col-lg-6 col-sm-12 d-flex">
 
                 <div class="content-item active mb-5" id="content-1">
-                    <div class="content-box p-4">
-                        <p class="lg-text m-0">Salut ! Moi, c'est Mathys ! Depuis mon plus jeune âge, dès mon premier ordinateur, j’ai commencé à toucher à un maximum de domaines en informatique.</p>
+                    <div class="content-box">
+                        <h3 class="mt-0 mb-3 title-nav-item active" id="title-nav-1">A propos de moi</h3>
+                        <p class="m-0">Salut, moi c'est Mathys ! Depuis mon plus jeune âge je m'intéresse beaucoup à l'informatique ! <img src="/public/images/emojis/Beaming Face with Smiling Eyes.png" alt="Beaming Face with Smiling Eyes" witdth="30" height="30"/></p>
                     </div>
                 </div>
 
                 <div class="content-item next mb-5" id="content-2">
-                    <div class="content-box p-4">
-                        <p class="lg-text m-0">À 12 ans, j'ai commencé à réaliser des bannières et des logos pour YouTube, je me faisais de l’argent de poche, avec du Photoshop et de la modélisation 3D sur Cinéma 4D. Je maîtrisais aussi déjà les logiciels de montage comme Sony Vegas et par la suite Premiere pro pour réaliser des vidéos.</p>
+                    <div class="content-box">
+                        <h3 class="mt-0 mb-3 title-nav-item" id="title-nav-2">Début à mes 12 ans</h3>
+                        <p class="m-0">À 12 ans, j'ai commencé à réaliser des bannières et des logos pour YouTube <img src="/public/images/emojis/Face with Open Mouth.png" alt="Face with Open Mouth" width="30" height="30"/>, je me faisais de l’argent de poche, avec du Photoshop et de la modélisation 3D sur Cinéma 4D. <img src="/public/images/emojis/Paintbrush.png" alt="Paintbrush" width="30" height="30"/> Je maîtrisais aussi déjà les logiciels de montage comme Sony Vegas et par la suite Premiere pro pour réaliser des vidéos. <img src="/public/images/emojis/Clapper Board.png" alt="Clapper Board animated" width="30" height="30"/>
                     </div>
                 </div>
 
                 <div class="content-item hidden-bottom mb-5" id="content-3">
-                    <div class="content-box p-4">
-                        <p class="lg-text m-0">Au lycée, j'ai découvert pas mal de nouveau domaine et notamment des langages de programmation grâce à mon bac STI2D, qui était très orienté numérique.</p>
+                    <div class="content-box">
+                        <h3 class="mt-0 mb-3 title-nav-item" id="title-nav-3">La programmation</h3>
+                        <p class="m-0">Au lycée, j'ai découvert pas mal de nouveau domaine et notamment des langages de programmation <img src="/public/images/emojis/Memo.png" alt="Memo animated" width="30" height="30"/> grâce à mon bac STI2D, qui était très orienté numérique. <img src="/public/images/emojis/Star.png" alt="Star animated" width="30" height="30"/></p>
                     </div>
                 </div>
 
                 <div class="content-item hidden-bottom mb-5" id="content-4">
-                    <div class="content-box p-4">
-                        <p class="lg-text m-0">Par la suite, j’ai décidé de m’engager sur 2 années de BTS Informatique SN IR, où j’ai vraiment touché à tous les domaines techniques de l’informatique/réseau et où je me suis pris de passion pour le développement web. J’ai également appris à administrer un VPS/Serveur Web durant ma formation. <img src="/public/images/emojis/Books.png" alt="Books animated" width="25" height="25"/></p>
+                    <div class="content-box">
+                        <h3 class="mt-0 mb-3 title-nav-item" id="title-nav-4">Le développement Web</h3>
+                        <p class="m-0">Ensuite, je me suis engagé sur 2 années de <b>BTS Système Numérique</b> (option Informatique et Réseaux), où j’ai vraiment touché à tous les domaines techniques notamment là où je me suis pris de passion pour le développement web. <img src="/public/images/emojis/Fire.png" alt="Fire animated" width="30" height="30"/> J’ai également appris à administrer un VPS/Serveur Web Linux <img src="/public/images/emojis/File Cabinet.png" alt="File Cabinet animated" width="30" height="30"/> durant ma formation.</p>
                     </div>
                 </div>
 
                 <div class="content-item hidden-bottom mb-5" id="content-5">
-                    <div class="content-box p-4">
-                        <p class="lg-text m-0">J’ai fait une 3ᵉ année en Licence Pro des métiers du numérique en conception, rédaction et réalisation Web dans laquelle j’ai découvert l’ensemble des métiers autours des sites web et particulièrement WordPress. <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="25" height="25"/> À la fin de l’année, on a pu réaliser en groupe un projet réel et complet de A à Z. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/> </p>
+                    <div class="content-box">
+                        <h3 class="mt-0 mb-3 title-nav-item" id="title-nav-5">Perfectionnement dans le Web</h3>
+                        <p class="m-0">J’ai fait une 3ᵉ année en Licence Pro <img src="/public/images/emojis/Shooting Star.png" alt="Shooting Star animated" width="30" height="30"/> des <b>métiers du numérique en conception, rédaction et réalisation Web</b>, dans laquelle j’ai découvert l’ensemble des métiers autours des sites web et particulièrement WordPress. <img src="/public/images/emojis/Laptop.png" alt="Laptop animated" width="30" height="30"/> À la fin de l’année, on a pu réaliser en groupe un projet réel et complet de A à Z. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="30" height="30"/> </p>
                     </div>
                 </div>
 
                 <div class="content-item hidden-bottom mb-5" id="content-6">
-                    <div class="content-box p-4">
-                        <p class="lg-text m-0">Suite à ma licence, j’ai réalisé un stage de 3 mois au sein d’une Agence Web, dans laquelle j’ai réalisé 4 sites Wordpress pour des entreprises, où j'ai beaucoup appris et pu mettre en pratique ces compétences. <img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="25" height="25"/><img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
+                    <div class="content-box">
+                        <h3 class="mt-0 mb-3 title-nav-item" id="title-nav-6">Expérience concrète</h3>
+                        <p class="m-0">Suite à ma licence, j’ai réalisé un stage de 3 mois au sein d’une Agence Web <img src="/public/images/emojis/Briefcase.png" alt="Briefcase animated" width="30" height="30"/>, dans laquelle j’ai réalisé 4 sites Wordpress pour des entreprises, où j'ai beaucoup appris et pu mettre en pratique ces compétences. <img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="30" height="30"/></p>
                     </div>
                 </div>
                 
