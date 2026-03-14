@@ -240,6 +240,26 @@
         "content": ""
     },
     {
+        "id": "14",
+        "slug": "nzproject",
+        "name": "Nuketown Zombies Minecraft Project",
+        "year": "2025",
+        "introduction": "Site de la reproduction de la mytique carte : Nuketown Zombies de Call of Duty en version Minecraft",
+        "status": "Terminé",
+        "link": "nzproject.mathysdev.fr",
+
+        "technical_features": "<li>Utilisation de Bluemap (Installation et configuration en CLI sur un VPS Debian), permettant de prévisualiser une carte Minecraft en 3D en temps réel intégrée au navigateur. Des textures personnalisés et des marqueurs informatifs ont été rajoutés à la prévisualisation.</li> <li>Mise en place d'un guide d'installation du projet pour l'utilisateur.</li> <li>Référencement très optimisé pour toutes les pages avec de bon scores sur Yoast SEO et Page Speed Insight.</li> <li>Performance optimisée au maximum surtout pour un Wordpress avec Vidéo + GIF sur le Hero.</li>",
+
+        "hero_overtitle": "Un projet de passionné",
+        "hero_text": "Le site vitrine d'un projet Minecraft de grande ampleur.",
+
+        "illustration": "nzproject_preview",
+        "illustrations_number": "7",
+        "objectives_text": "L'objectif de ce site est avant tout d'augmenter la visibilité du projet, de faire la promotion de celui-ci et de rediriger les utilisateurs vers la page Patreon et les différentes plateformes Réseaux Sociaux du projet. Mais aussi clarifier et regrouper toutes les informations et resources concernant ce projet complexe.",
+
+        "content": "nzproject.php"
+    },
+    {
         "id": "",
         "slug": "",
         "name": "",

@@ -21,6 +21,14 @@
 // Tableau des projets existants
 $projects = [
     [
+        "title" => "Nuketown Zombies Minecraft Project",
+        "image" => "logo_nzproject",
+        "description" => "NZProject est le site vitrine d'une re-construction de la célèbre carte Nuketown Zombies, dans Minecraft et fonctionnelle !",
+        "emoji1" => "Video Game",
+        "emoji2" => "Joystick",
+        "link" => "decouvrir/projet/nzproject"
+    ],
+    [
         "title" => "Adzif - Déco",
         "image" => "logo_adzifdeco",
         "description" => "Site vitrine d'une agence de signalétique, enseigne, marquage adhésif.",

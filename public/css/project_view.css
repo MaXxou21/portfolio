@@ -190,6 +190,35 @@ h3 {
 
 
 
+.nzproject {
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+    background: url('/public/images/websites/nzproject-hero.webp') no-repeat center center!important;
+    background-size: cover;
+    position: relative;
+}
+.nzproject img {
+    width: 500px;
+    height: auto;
+    max-width: 100%;
+}
+.nzproject .nzproject-render {
+    position: absolute;
+    bottom: -50px;
+    right: 100px;
+    width: 500px;
+    height: auto;
+    max-width: 100%;
+    /* inverser l'image horizontalement */
+    transform: scaleX(-1);
+}
+
+
+
+
+
+
+
 .hero-section{
     overflow: hidden;
 }
