@@ -24,8 +24,8 @@ $projects = [
         "title" => "Nuketown Zombies Minecraft Project",
         "image" => "logo_nzproject",
         "description" => "NZProject est le site vitrine d'une re-construction de la célèbre carte Nuketown Zombies, dans Minecraft et fonctionnelle !",
-        "emoji1" => "Video Game",
-        "emoji2" => "Joystick",
+        "emoji1" => "Zombie",
+        "emoji2" => "Pick",
         "link" => "decouvrir/projet/nzproject"
     ],
     [
