@@ -352,7 +352,10 @@ h3 {
     height: 20px;
 }
 
-
+.img-border {
+    border: 2px solid #dbdbdb;
+    border-radius: 23px;
+}
 
 
 
