@@ -51,22 +51,22 @@ section{
 
 .title-nav-item {
     font-family: 'Syne', sans-serif;
-    font-feature-settings: 'pnum' on, 'lnum' on;
-    font-size: 1vw;
+    /*font-feature-settings: 'pnum' on, 'lnum' on;*/
+    font-size: 1rem;
     font-weight: 700;
     opacity: 0.5;
-    text-transform: uppercase;
+    /*text-transform: uppercase;*/
     margin: 8px 0;
     transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
     transform-origin: right center;
     display: inline-block;
     padding: 0.5rem 1rem;
+    border-radius: 20px;
 }
 .title-nav-item.active {
     opacity: 1;
     transform: scale(1.1);
     background: linear-gradient(to top left, #232227, #000000);
-    border-radius: 20px;
     color: #fff;
 }
 
@@ -113,12 +113,12 @@ section{
     transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
     background-color: transparent;
     padding: 2rem 2.5rem;
+    border-radius: 50px;
 }
 
 .content-item.active .content-box {
     background: linear-gradient(to top left, #232227, #000000);
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
-    border-radius: 50px;
     color: #fff;
 }
 .title-nav {
@@ -241,5 +241,51 @@ section{
     }
     .logo-website{
         width: 200px;
+    }
+    .nav-title-pane {
+        padding-right: 10px;
+        padding-left: 0;
+        text-align: center; 
+        width: 40%;
+    }
+    .content-pane {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .content-item {
+        width: 100%;
+    }
+    .content-box {
+        padding: 0.8rem 1.1rem;
+        border-radius: 40px;
+    }
+    .content-box img  {
+        width: 20px;
+        height: 20px;
+    }
+    .content-box h3 {
+        padding: 0!important;
+    }
+    .content-box .title-nav-item {
+        font-size: 0.9rem!important;
+    }
+    .content-item.active .content-box {
+        box-shadow: unset;
+    }
+    .content-item.active p {
+        font-size: 0.8rem;
+    }
+    
+    .title-nav-item {
+        font-size: 0.7rem;
+        font-family: 'poppins', sans-serif;
+        padding: 0.6rem 0.6rem;
+    }
+    .title-nav-item.active {
+        transform: scale(1.02);
+    }
+    .title-nav-item img {
+        width: 20px;
+        height: 20px;
     }
 }
