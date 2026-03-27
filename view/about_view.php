@@ -121,7 +121,7 @@
     
 </script>
 
-<section class="about-section white-background" id="about-section">
+<section class="about-section pure-black-background" id="about-section">
     <div class="container-fluid" id="about-container">
         <div class="row">
 
@@ -212,83 +212,7 @@
     </div>
 </section>
 
-<section class="skills-section black-background">
-    <div class="container-fluid text-center">
-        <h2 class="mb-5">Compétences</h2>
-        <div class="row" data-aos="fade-up">
 
-            <div class="col-lg-4 col-sm-12">
-                <h3 class="mb-4">Développement <br>Web <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="40" height="40"/></h3>
-                <ul class="p-0 mb-5 mb-lg-0">
-                    <li class="badge text-bg-light">#HTML</li>
-                    <li class="badge text-bg-light">#CSS</li>
-                    <li class="badge text-bg-light">#JavaScript</li>
-                    <li class="badge text-bg-light">#PHP</li>
-                    <li class="badge text-bg-light">#SQL</li>
-                    <li class="badge text-bg-light">#Python</li>
-                    <li class="badge text-bg-light">#Bootstrap</li>
-                    <li class="badge text-bg-light">#Tailwind</li>
-                    <li class="badge text-bg-light">#Git</li>
-                    <li class="badge text-bg-light">#API REST</li>
-                    <li class="badge text-bg-light">#Document Object Model (DOM)</li>
-                    <li class="badge text-bg-light">#Gestion de VPS</li>
-                </ul>
-            </div>
-
-            <div class="col-lg-4 col-sm-12">
-                <h3 class="mb-4">Conception<br> Web <img src="/public/images/emojis/Hammer and Wrench.png" alt="Hammer and Wrench animated" width="40" height="40"/></h3>
-                <ul class="p-0 mb-5 mb-lg-0">
-                    <li class="badge text-bg-light">#Webmaster</li>
-                    <li class="badge text-bg-light">#WordPress</li>
-                    <li class="badge text-bg-light">#Elementor</li>
-                    <li class="badge text-bg-light">#Référencement SEO</li>
-                    <li class="badge text-bg-light">#Intégration</li>
-                    <li class="badge text-bg-light">#Méthodes agiles</li>
-                    <li class="badge text-bg-light">#Scrum</li>
-                    <li class="badge text-bg-light">#Gestion de projet</li>
-                    <li class="badge text-bg-light">#Product Value Proposition</li>
-                    <li class="badge text-bg-light">#Design thinking</li>
-                    <li class="badge text-bg-light">#Rédaction Web</li>
-                </ul>
-            </div>
-
-            <div class="col-lg-4 col-sm-12">
-                <h3 class="mt-3 mb-lg-5 mb-4">Webdesign <img src="/public/images/emojis/Artist Palette.png" alt="Artist Palette animated" width="40" height="40"/></h3>
-                <ul class="p-0 mb-5 mb-lg-0">
-                    <li class="badge text-bg-light">#UI/UX Design</li>
-                    <li class="badge text-bg-light">#Figma</li>
-                    <li class="badge text-bg-light">#Wireframing</li>
-                    <li class="badge text-bg-light">#Responsive Design</li>
-                    <li class="badge text-bg-light">#Ergonomie</li>
-                    <li class="badge text-bg-light">#Photoshop</li>
-                    <li class="badge text-bg-light">#Lightroom Classic</li>
-                    <li class="badge text-bg-light">#Premiere pro</li>
-                    <li class="badge text-bg-light">#Design sonore</li>
-                    <li class="badge text-bg-light">#Sémiotique</li>
-                </ul>
-            </div>
-        </div>
-        <div class="row mt-5" data-aos="fade-up">
-            <div class="col-lg-8 col-sm-12 m-auto">
-                <h3 class="mb-4">Autres <br>comptétences <img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="40" height="40"/></h3>
-                <ul class="p-0 mb-5 mb-lg-0">
-                    <li class="badge text-bg-light">#Science de l'info-com</li>
-                    <li class="badge text-bg-light">#droits de l'internet</li>
-                    <li class="badge text-bg-light">#stratégie des organisations</li>
-                    <li class="badge text-bg-light">#Communication des entreprises</li>
-                    <li class="badge text-bg-light">#Webmarketing</li>
-                    <li class="badge text-bg-light">#Socio-économie</li>
-                    <li class="badge text-bg-light">#Vidéo</li>
-                    <li class="badge text-bg-light">#Photographie</li>
-                    <li class="badge text-bg-light">#Design Sonore</li>
-                    <li class="badge text-bg-light">#Sémiotique</li>
-                </ul>
-            </div>
-        </div>
-
-
-    </div>
-</section>
 
 <section class="site-section white-background m-0">
     <div class="container-fluid">

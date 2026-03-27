@@ -100,6 +100,11 @@
     font-size: 1.3rem!important;
     line-height: 1.8;
 }
+.span-sub-intro {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    color: #ececec;
+}
 
 
 
@@ -165,8 +170,8 @@ a.parallax-button:hover {
 
 
 .aboutme {
-    padding-top: 10rem;
-    padding-bottom: 10rem; /* -2 pour compenser les 3deg de skew */
+    padding-top: 8rem;
+    padding-bottom: 8rem; /* -2 pour compenser les 3deg de skew */
     background-color: #1F2122;
     position: relative;
     z-index: 5;
@@ -192,53 +197,7 @@ a.parallax-button:hover {
 }
 */
 
-.about {
-    padding-top: 10rem;
-    padding-bottom: 10rem;
-    background-color: #1F2122;
-    position: relative;
-    z-index: 2;
-}
-/*
-.about::after {
-    content: "";
-    width: 100%;
-    height: 100%;
-    position: absolute;
-    background: inherit;
-    z-index: -1;
-    bottom: 0;
-    transform-origin: right bottom;
-    transform: skewY(-3deg);
-}*/
 
-
-.hover-animated:hover {
-    
-}
-
-
-
-
-.experience-container {
-    border-radius: 20px;
-    transition: all 0.3s ease-in-out;
-}
-.experience-container:hover {
-    transform: translateY(-5px);
-    transition: all 0.3s ease-in-out;
-    background: linear-gradient(to top left, #232227, #000000);
-    padding: 2rem;
-}
-.experience-title {
-    font-size: 2rem;
-}
-.experience-texte {
-    color: #d4d4d4;
-}
-.mt--5px {
-    margin-top: -5px;
-}
 
 
 
@@ -259,6 +218,36 @@ a.parallax-button:hover {
 .crea-num-container {
     max-width: 1100px;
 }
+
+@keyframes blinkCursor {
+  50% {
+    border-right-color: transparent;
+  }
+}
+
+@keyframes typeAndDelete {
+  0%,
+  10% {
+    width: 0;
+  }
+  45%,
+  55% {
+    width: 6.8em;
+  } /* adjust width based on content */
+  90%,
+  100% {
+    width: 0;
+  }
+}
+.text-writing {
+    display: inline-flex;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 0.2em solid #658387; /* Cursor */
+    animation:
+        typeAndDelete 4s steps(11) infinite,
+        blinkCursor 0.5s step-end infinite alternate;
+}
 /* ===== button with icon animated ===== */
 .btn-icon-text .btn-icon-animation {
     margin-top: 0px;
@@ -269,7 +258,7 @@ a.parallax-button:hover {
     overflow: hidden;
 	transform: translateY(20px);
 }
-.btn-icon-text:hover .btn-icon-animation {
+.btn-icon-text:hover .btn-icon-animation, .auto-btn-animation .btn-icon-animation {
     margin-top: 8px;
     transition: all 0.3s ease;
     opacity: 1;
@@ -293,6 +282,99 @@ a.parallax-button:hover {
 
 
 
+
+
+.skills-section{
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    padding-left: 20rem;
+    padding-right: 20rem;
+    background-color: #1F2122;
+
+}
+
+.badge {
+    transition: all 0.3s ease-in-out;
+}
+.badge:hover {
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+
+
+
+
+
+
+
+
+.about {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    background-color: #1F2122;
+    position: relative;
+    z-index: 2;
+}
+.about-emoji {
+    margin-top: 1.4rem;
+    width: 47px;
+    height: 47px;
+}
+/*
+.about::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background: inherit;
+    z-index: -1;
+    bottom: 0;
+    transform-origin: right bottom;
+    transform: skewY(-3deg);
+}*/
+/*
+.experience-container {
+    border-radius: 20px;
+    transition: all 0.3s ease-in-out;
+}
+.experience-container:hover {
+    transform: translateY(-5px);
+    transition: all 0.3s ease-in-out;
+    background: linear-gradient(to top left, #232227, #000000);
+    padding: 2rem;
+}*/
+.experience-title {
+    font-size: 2rem;
+}
+.experience-texte {
+    color: #d4d4d4;
+}
+.mt--5px {
+    margin-top: -5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .logo-website {
     margin: auto;
     width: 300px;
@@ -307,12 +389,12 @@ a.parallax-button:hover {
 
 .project-section{
     margin: 0;
-    padding-top: 4rem;
-    padding-bottom: 4rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
 }
 
 .first_project_section{
-    padding-top: 10rem!important; /* +2 pour compenser les 3deg de skew */
+    padding-top: 8rem!important; /* +2 pour compenser les 3deg de skew */
 }
 .left-text-container{
     /* centrer le texte verticalement */
@@ -351,11 +433,23 @@ a.parallax-button:hover {
     /* box-shadow: 0 5px 10px rgba(255, 255, 255, 0.8); */
 }
 .last-project-section{
-    padding-top: 12rem;
+    padding-top: 8rem;
     padding-bottom: 12rem;
 }
 
+@media screen and (max-width: 1800px){
+    .skills-section{
+        padding-left: 15rem;
+        padding-right: 15rem;
+    }
+}
 
+@media screen and (max-width: 1600px){
+    .skills-section{
+        padding-left: 10rem;
+        padding-right: 10rem;
+    }
+}
 
 @media screen and (max-width: 1440px){
     .hero-container {
@@ -403,7 +497,19 @@ a.parallax-button:hover {
         bottom: -15%;
         right: -15%;
     }
+    .skills-section{
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
 }
+
+@media screen and (max-width: 1024px) {
+    .skills-section{
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+}
+
 @media screen and (max-width: 992px){
     /* clouds positionnement */
     .layer1-cloud1-wrapper {
@@ -515,6 +621,10 @@ a.parallax-button:hover {
     .about{
         padding-top: 9rem;
         padding-bottom: 9rem;
+    }
+    .skills-section{
+        padding-left: 1rem;
+        padding-right: 1rem;
     }
     .last-project-section{
         padding-top: 9rem;

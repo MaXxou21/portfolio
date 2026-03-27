@@ -159,14 +159,7 @@ section{
     transform: scale(1.1);
     transition: all 0.3s ease-in-out;
 }
-.skills-section{
-    padding-top: 10rem;
-    padding-bottom: 10rem;
-    padding-left: 20rem;
-    padding-right: 20rem;
-    background-color: #1F2122;
 
-}
 
 .icono-img {
     width: 100%;
@@ -178,19 +171,12 @@ section{
         padding-left: 8rem;
         padding-right: 8rem;
     }
-    .skills-section{
-        padding-left: 15rem;
-        padding-right: 15rem;
-    }
+    
 }
 @media screen and (max-width: 1600px){
     .about-section, .site-section{
         padding-left: 6rem;
         padding-right: 6rem;
-    }
-    .skills-section{
-        padding-left: 10rem;
-        padding-right: 10rem;
     }
 }
 @media screen and (max-width: 1440px) {
@@ -208,17 +194,8 @@ section{
         padding-left: 2.5rem;
         padding-right: 2.5rem;
     }
-    .skills-section{
-        padding-left: 3rem;
-        padding-right: 3rem;
-    }
 }
-@media screen and (max-width: 1024px) {
-    .skills-section{
-        padding-left: 1.5rem;
-        padding-right: 1.5rem;
-    }
-}
+
 @media screen and (max-width: 992px) {
     .about-illustration-container{
         margin-top: 2rem;

@@ -288,9 +288,9 @@ h3 {
 }
 
 .modal-content{
-    margin: 5% auto;
+    margin: 6rem auto;
     /*padding: 20px;*/
-    width: 70%;
+    width: 80%;
     background-color: unset;
     z-index: 101;
 }

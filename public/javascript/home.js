@@ -34,14 +34,14 @@ function moveCursor(e) {
     const deltaY = (e.clientY - centerY) / heroRect.height;
     // Si la largeur de la fenêtre est supérieure à 1200px
     if(window.innerWidth > 1200){
-      layer1_cloud1.style.transform = `translate3d(${deltaX * 80}px, ${deltaY * 80}px, 0)`;
-      layer1_cloud2.style.transform = `translate3d(${deltaX * 100}px, ${deltaY * 100}px, 0)`;
+      layer1_cloud1.style.transform = `translate3d(${deltaX * 150}px, ${deltaY * 150}px, 0)`;
+      layer1_cloud2.style.transform = `translate3d(${deltaX * 200}px, ${deltaY * 200}px, 0)`;
 
-      layer2_cloud1.style.transform = `translate3d(${deltaX * 45}px, ${deltaY * 45}px, 0)`;
+      layer2_cloud1.style.transform = `translate3d(${deltaX * 40}px, ${deltaY * 40}px, 0)`;
       layer2_cloud2.style.transform = `translate3d(${deltaX * 60}px, ${deltaY * 60}px, 0)`;
       layer2_cloud3.style.transform = `translate3d(${deltaX * 30}px, ${deltaY * 30}px, 0)`;
 
-      layer3_cloud1.style.transform = `translate3d(${deltaX * 14}px, ${deltaY * 14}px, 0)`;
+      layer3_cloud1.style.transform = `translate3d(${deltaX * 10}px, ${deltaY * 10}px, 0)`;
       
     // Déplacement de l'élément hero_container en fonction des déplacements de la souris
     hero_container.style.transform = `translate3d(${deltaX * 25}px, ${deltaY * 25}px, 0)`;
@@ -71,9 +71,19 @@ buttonsAndLinks.forEach((element) => {
     changeCursorClass('');
   });
 });
-/*
+
+
+
 // une fois que la page est chargée
-window.addEventListener('load', () => {
-  AOS.init();
-  console.log("AOS initialized");
-});*/
+document.addEventListener("DOMContentLoaded", function () {
+    // Sélection du bouton Portfolio Créa Num
+    const btnCreaNum = document.getElementById("btn-crea-num");
+    // Toute les 5 secondes, activer le hover du bouton Portfolio Créa Num pendant 1 seconde
+    setInterval(() => {
+        btnCreaNum.classList.add("auto-btn-animation");
+        setTimeout(() => {
+            btnCreaNum.classList.remove("auto-btn-animation");
+        }, 2000);
+    }, 5000);
+});
+

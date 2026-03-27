@@ -21,12 +21,12 @@
                     <h1 class="parallaxe-title mb-2">Mathysdev.fr</h1>
                     <span class="mb-4 subtitle">Étudiant Développeur & Concepteur Web</span>
                 </div>
-                <p class="parallax-text mb-5">
-                    Développeur web full-stack junior avec des affinités PHP et<br> concepteur web avec WordPress sur Grenoble, passionné d’UI UX.
+                <p class="parallax-text mb-4">
+                    Développeur web full-stack junior avec des affinités PHP. Concepteur web WordPress sur Grenoble,<br> passionné d’UI UX, de design et de création numérique.
                 </p>
+                <span class="d-block span-sub-intro mb-5"><i>-Multidisciplinaire, Curieux, Passionné-</i></span>
                 <a class="parallax-button btn-faded" href="#about">
                     <span class="icon arrow"></span>
-                    </span>
                 </a>
             </div>
 
@@ -67,29 +67,39 @@
 
 
 
-<section class="aboutme white-background" id="about">
+
+
+
+
+<section class="aboutme black-background" id="about">
     <div class="container">
         <div class="row">
-            <div class="m-auto col-lg-6 col-sm-12" data-aos="fade-right">
+            <div class="m-auto col-lg-8 col-sm-12" data-aos="fade-right">
                 <div class="text-inclinaison hover-animated">
-                    <h2 class="about-title mb-5">À propos de moi ?</h2>
-                    <p>Depuis mes 12 ans, je m'intéresse à tout ce qui gravite autour du numérique : design graphique, vidéo, 3D... puis le développement web est devenu une passion pour moi. <img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/></p>
-                    <p>Aujourd'hui, j'essaye de combiner mes compétences créatives et techniques en informatique pour créer des interfaces modernes et fonctionnelles. <img src="/public/images/emojis/Technologist Light Skin Tone.png" alt="Technologist Light Skin Tone animated" width="25" height="25"/></p>
-                    <!--
-                    <ul class="mb-4">
-                        <li>Je suis un jeune développeur Web, <b>en formation</b> qui adore apprendre.<img src="/public/images/emojis/Graduation Cap.png" alt="Graduation Cap animated" width="25" height="25"/></li>
-                        <li><b>Ma passion ?</b> Le développement, la conception Web, et le Web design.<img src="/public/images/emojis/Rocket.png" alt="Rocket animated" width="25" height="25"/></li>
-                        <li>Je suis actuellement en formation au sein de la licence professionnelle <b>métiers du numérique</b> à <b>l'Université Grenoble Alpes</b>.<img src="/public/images/emojis/School.png" alt="School animated" width="25" height="25"/></li>
-                    </ul>
-                    -->
-                    <a class="btn btn-faded on-white-bg btn-xl text-uppercase mt-3" href="/a-propos">Mes compétences</a>
+                    <h2 class="about-title mb-5">A propos de moi ? <img src="/public/images/emojis/Star.png" alt="Star animated" width="70" height="70"/></h2>
+                    <div class="d-flex mb-4 scale-01">
+                        <img class="about-emoji me-3" src="/public/images/emojis/Rocket.png" alt="Rocket animated"/>
+                        <div>
+                            <p class="fs-4 fw-semibold">Depuis mes 12 ans, je m'intéresse à tout ce qui gravite autour du numérique :</p>
+                            <p>Le Design Graphique, 3D, Vidéo, Photographie... puis le <span class="text-accent-black">Développement Web</span> est devenu une vraie passion pour moi.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex scale-01">
+                        <img class="about-emoji me-3" src="/public/images/emojis/Technologist Light Skin Tone.png" alt="Technologist Light Skin Tone animated"/>
+                        <div>
+                            <p class="fs-4 fw-semibold">Aujourd'hui, j'essaye de combiner mes <span class="text-accent-black">compétences créatives</span> et <span class="text-accent-black">techniques en informatique</span> pour créer des interfaces modernes et fonctionnelles.</p>
+                            <a class="btn btn-faded btn-xl text-uppercase mt-2" href="/a-propos">Mon parcours</a>
+                        </div>
+                    </div>
+                    
                 </div>
             </div>
 
-            <div class="text-center order-last about-illustration-container col-lg-6 col-sm-12">
+            <div class="text-center order-last m-auto about-illustration-container col-lg-4 col-sm-12">
                 <img class="logo-website d-flex img-fluid" src="/public/images/portfolio/my_render_logo.webp" alt="Avatar de Mathys">
                 <h3 class="mt-3">Mathys</h3>
-                <p>Étudiant de 22 ans <img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
+                <p class="mb-0">Étudiant de 22 ans <img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="25" height="25"/></p>
             </div>
 
         </div>
@@ -97,7 +107,116 @@
 </section>
 
 
-<section class="about black-background m-0 overflow-hidden" id="exp-pro">
+
+
+
+
+<section class="crea-num crea-num-background overflow-hidden" id="crea-num">
+    <div class="container crea-num-container">
+        <div class="row text-center">
+            <h2 class="mb-5">Découvrez mon portfolio sur<br> <span class="text-accent-white">Mes créations <div class="text-writing">numériques</div> </span></h2>
+            <div class="button-animated-container m-auto position-relative">
+                <a class="btn btn-icon-text btn-faded on-white-bg btn-xl text-uppercase" href="https://crea-num.mathysdev.fr" target="_blank" id="btn-crea-num">
+                    <span>Visiter le site</span>
+                    <img class="btn-icon btn-icon-animation" src="/public/images/icons/arrow-up-right-from-square.webp" alt="icon de flèche droite">
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<section class="skills-section black-background">
+    <div class="container-fluid text-center">
+        <h2 class="mb-5">Mes compétences #</h2>
+        <div class="row" data-aos="fade-up">
+
+            <div class="col-lg-4 col-sm-12">
+                <h3 class="mb-4">Développement <br>Web <img src="/public/images/emojis/Globe with Meridians.png" alt="Globe with Meridians animated" width="40" height="40"/></h3>
+                <ul class="p-0 mb-5 mb-lg-0">
+                    <li class="badge text-bg-light">#HTML</li>
+                    <li class="badge text-bg-light">#CSS</li>
+                    <li class="badge text-bg-light">#JavaScript</li>
+                    <li class="badge text-bg-light">#PHP</li>
+                    <li class="badge text-bg-light">#SQL</li>
+                    <li class="badge text-bg-light">#Python</li>
+                    <li class="badge text-bg-light">#Bootstrap</li>
+                    <li class="badge text-bg-light">#Tailwind</li>
+                    <li class="badge text-bg-light">#Git</li>
+                    <li class="badge text-bg-light">#API REST</li>
+                    <li class="badge text-bg-light">#Document Object Model (DOM)</li>
+                    <li class="badge text-bg-light">#Gestion de VPS</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4 col-sm-12">
+                <h3 class="mb-4">Conception<br> Web <img src="/public/images/emojis/Hammer and Wrench.png" alt="Hammer and Wrench animated" width="40" height="40"/></h3>
+                <ul class="p-0 mb-5 mb-lg-0">
+                    <li class="badge text-bg-light">#Webmaster</li>
+                    <li class="badge text-bg-light">#WordPress</li>
+                    <li class="badge text-bg-light">#Elementor</li>
+                    <li class="badge text-bg-light">#Référencement SEO</li>
+                    <li class="badge text-bg-light">#Intégration</li>
+                    <li class="badge text-bg-light">#Méthodes agiles</li>
+                    <li class="badge text-bg-light">#Scrum</li>
+                    <li class="badge text-bg-light">#Gestion de projet</li>
+                    <li class="badge text-bg-light">#Product Value Proposition</li>
+                    <li class="badge text-bg-light">#Design thinking</li>
+                    <li class="badge text-bg-light">#Rédaction Web</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4 col-sm-12">
+                <h3 class="mt-3 mb-lg-5 mb-4">Webdesign <img src="/public/images/emojis/Artist Palette.png" alt="Artist Palette animated" width="40" height="40"/></h3>
+                <ul class="p-0 mb-5 mb-lg-0">
+                    <li class="badge text-bg-light">#UI/UX Design</li>
+                    <li class="badge text-bg-light">#Figma</li>
+                    <li class="badge text-bg-light">#Wireframing</li>
+                    <li class="badge text-bg-light">#Responsive Design</li>
+                    <li class="badge text-bg-light">#Ergonomie</li>
+                    <li class="badge text-bg-light">#Photoshop</li>
+                    <li class="badge text-bg-light">#Lightroom Classic</li>
+                    <li class="badge text-bg-light">#Premiere pro</li>
+                    <li class="badge text-bg-light">#Design sonore</li>
+                    <li class="badge text-bg-light">#Sémiotique</li>
+                </ul>
+            </div>
+        </div>
+        <div class="row mt-5" data-aos="fade-up">
+            <div class="col-lg-8 col-sm-12 m-auto">
+                <h3 class="mb-4">Autres <br>comptétences <img src="/public/images/emojis/Sparkles.png" alt="Sparkles animated" width="40" height="40"/></h3>
+                <ul class="p-0 mb-5 mb-lg-0">
+                    <li class="badge text-bg-light">#Science de l'info-com</li>
+                    <li class="badge text-bg-light">#droits de l'internet</li>
+                    <li class="badge text-bg-light">#stratégie des organisations</li>
+                    <li class="badge text-bg-light">#Communication des entreprises</li>
+                    <li class="badge text-bg-light">#Webmarketing</li>
+                    <li class="badge text-bg-light">#Socio-économie</li>
+                    <li class="badge text-bg-light">#Vidéo</li>
+                    <li class="badge text-bg-light">#Photographie</li>
+                    <li class="badge text-bg-light">#Design Sonore</li>
+                    <li class="badge text-bg-light">#Sémiotique</li>
+                </ul>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+<section class="about grey-background m-0 overflow-hidden" id="exp-pro">
     <div class="container">
         <h2 class="mb-5">Mon expérience <span class="text-accent-black">professionnelle</span></h2>
 
@@ -111,7 +230,7 @@
                         <span class="experience-date ms-2">2024</span>
                     </div>
                     <h3 class="experience-title">Linaven - <span class="text-accent-black">Concepteur Web</span></h3>
-                    <p class="experience-texte"><i>Stage de 3 mois au sein d'une agence Web.</i></p>
+                    <p class="experience-texte"><i>Stage au sein d'une agence Web.</i></p>
                 </div>
 
                 <div class="experience-container mb-5">
@@ -165,20 +284,11 @@
 
 
 
-<section class="crea-num crea-num-background overflow-hidden" id="crea-num">
-    <div class="container crea-num-container">
-        <div class="row text-center">
-            <h2 class="mb-5">Découvrez mon portfolio sur <span class="text-accent-white">Mes créations numériques </span></h2>
-            <div class="button-animated-container m-auto position-relative">
-                <a class="btn btn-icon-text btn-faded on-white-bg btn-xl text-uppercase" href="https://crea-num.mathysdev.fr" target="_blank">
-                    <span>Visiter le site</span>
-                    <img class="btn-icon btn-icon-animation" src="/public/images/icons/arrow-up-right-from-square.webp" alt="icon de flèche droite">
-                </a>
-            </div>
 
-        </div>
-    </div>
-</section>
+
+
+
+
 
 
 
@@ -205,7 +315,6 @@
         </div>
     </div>
 </section>
-
 
 
 <section class="project-section black-background overflow-hidden">
