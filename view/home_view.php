@@ -71,7 +71,7 @@
 
 
 
-<section class="aboutme black-background" id="about">
+<section class="aboutme  white-background" id="about">
     <div class="container">
         <div class="row">
             <div class="m-auto col-lg-8 col-sm-12" data-aos="fade-right">
@@ -81,14 +81,14 @@
                         <img class="about-emoji me-3" src="/public/images/emojis/Rocket.png" alt="Rocket animated"/>
                         <div>
                             <p class="fs-4 fw-semibold">Depuis mes 12 ans, je m'intéresse à tout ce qui gravite autour du numérique :</p>
-                            <p>Le Design Graphique, 3D, Vidéo, Photographie... puis le <span class="text-accent-black">Développement Web</span> est devenu une vraie passion pour moi.</p>
+                            <p>Le Design Graphique, 3D, Vidéo, Photographie... puis le <span class="text-accent-white">Développement Web</span> est devenu une vraie passion pour moi.</p>
                         </div>
                     </div>
                     
                     <div class="d-flex scale-01">
                         <img class="about-emoji me-3" src="/public/images/emojis/Technologist Light Skin Tone.png" alt="Technologist Light Skin Tone animated"/>
                         <div>
-                            <p class="fs-4 fw-semibold">Aujourd'hui, j'essaye de combiner mes <span class="text-accent-black">compétences créatives</span> et <span class="text-accent-black">techniques en informatique</span> pour créer des interfaces modernes et fonctionnelles.</p>
+                            <p class="fs-4 fw-semibold">Aujourd'hui, j'essaye de combiner mes <span class="text-accent-white">compétences créatives</span> et <span class="text-accent-white">techniques en informatique</span> pour créer des interfaces modernes et fonctionnelles.</p>
                             <a class="btn btn-faded btn-xl text-uppercase mt-2" href="/a-propos">Mon parcours</a>
                         </div>
                     </div>
@@ -111,28 +111,9 @@
 
 
 
-<section class="crea-num crea-num-background overflow-hidden" id="crea-num">
-    <div class="container crea-num-container">
-        <div class="row text-center">
-            <h2 class="mb-5">Découvrez mon portfolio sur<br> <span class="text-accent-white">Mes créations <div class="text-writing">numériques</div> </span></h2>
-            <div class="button-animated-container m-auto position-relative">
-                <a class="btn btn-icon-text btn-faded on-white-bg btn-xl text-uppercase" href="https://crea-num.mathysdev.fr" target="_blank" id="btn-crea-num">
-                    <span>Visiter le site</span>
-                    <img class="btn-icon btn-icon-animation" src="/public/images/icons/arrow-up-right-from-square.webp" alt="icon de flèche droite">
-                </a>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-
-
-
-
 <section class="skills-section black-background">
     <div class="container-fluid text-center">
-        <h2 class="mb-5">Mes compétences #</h2>
+        <h2 class="mb-5"># Mes compétences</h2>
         <div class="row" data-aos="fade-up">
 
             <div class="col-lg-4 col-sm-12">
@@ -213,10 +194,30 @@
 
 
 
+<section class="crea-num crea-num-background overflow-hidden" id="crea-num">
+    <div class="container crea-num-container">
+        <div class="row text-center">
+            <h2 class="mb-5">Découvrez mon portfolio sur<br> <span class="text-accent-white">Mes créations <div class="text-writing">numériques</div> </span></h2>
+            <div class="button-animated-container m-auto position-relative">
+                <a class="btn btn-icon-text btn-faded on-white-bg btn-xl text-uppercase" href="https://crea-num.mathysdev.fr" target="_blank" id="btn-crea-num">
+                    <span>Visiter le site</span>
+                    <img class="btn-icon btn-icon-animation" src="/public/images/icons/arrow-up-right-from-square.webp" alt="icon de flèche droite">
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
 
 
 
-<section class="about grey-background m-0 overflow-hidden" id="exp-pro">
+
+
+
+
+
+
+<section class="about pure-black-background m-0 overflow-hidden" id="exp-pro">
     <div class="container">
         <h2 class="mb-5">Mon expérience <span class="text-accent-black">professionnelle</span></h2>
 
