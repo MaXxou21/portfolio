@@ -618,9 +618,19 @@ a.parallax-button:hover {
         padding-top: 9rem;
         padding-bottom: 9rem;
     }
+    .aboutme .row {
+        gap: 2rem;
+    }
+    .aboutme h2 {
+        text-align: center;
+    }
     .about{
         padding-top: 9rem;
         padding-bottom: 9rem;
+    }
+    .crea-num-background {
+        background-position: right;
+        background-size: auto;
     }
     .skills-section{
         padding-left: 1rem;
@@ -643,9 +653,9 @@ a.parallax-button:hover {
         width: 300px;
         height: auto;
     }
-    h2.mb-5{
+    /*h2.mb-5{
         margin-bottom: 1.5rem!important;
-    }
+    }*/
     a.mt-5{
         margin-top: 1rem!important;
     }
