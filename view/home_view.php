@@ -113,7 +113,7 @@
 
 <section class="skills-section black-background">
     <div class="container-fluid text-center">
-        <h2 class="mb-5"># Mes compétences</h2>
+        <h2 class="mb-5">#Mes compétences</h2>
         <div class="row" data-aos="fade-up">
 
             <div class="col-lg-4 col-sm-12">
