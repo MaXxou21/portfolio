@@ -1,5 +1,6 @@
-
-
+/* ============================================================
+3. GÉNÉRAL
+============================================================ */
 
 /* ==================== App Logo ==================== */
 .childWrapper__6e9f8 {
@@ -15,773 +16,974 @@
 .childWrapper__6e9f8 svg {
     display: none;
 }
-
-/* ==================== Close, reduce App Buttons ==================== */
-/* Close button */
-.winButtonClose__421ed:after {
-    content: "";
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background-color: #ff5f56;
-    position: absolute;
-}
-.winButtonClose__421ed svg {
-    display: none;
-}
-.winButtonClose__421ed:hover {
-    color: unset;
-    background-color: unset;
-}
-/* Min Max button */
-.winButtonMinMax__421ed[aria-label="Maximiser"]:after {
-    content: "";
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background-color: #4cd964;
-    position: absolute;
-}
-.winButtonMinMax__421ed[aria-label="Maximiser"] svg {
-    display: none;
-}
-
-/* Minimize button */
-.winButtonMinMax__421ed[aria-label="Minimiser"]:after {
-    content: "";
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background-color: #ffbd2e;
-    position: absolute;
-}
-.winButtonMinMax__421ed[aria-label="Minimiser"] svg {
-    display: none;
-}
-
-
-/* ==================== Texts ==================== */
-.markup__75297 {
-    font-size: 1.1rem;
-}
-.username_c19a55 {
-    font-size: 1.2rem;
-}
-.cozy_c19a55 .header_c19a55{
-    line-height: 2rem;
-}
-
-/* Unset default Discord BG */
-/*
-.privateChannels_e6b769, .theme-dark .container__37e49, .chat_f75fb0, .themedBackground__74017, .standardSidebarView__23e6b, .layer__960e4, .sidebarRegionScroller__23e6b, .contentRegion__23e6b, .contentRegionScroller__23e6b {
-    background: unset;
-}*/
-
-/* IMG BG of App */
-/*
-.bg__960e4 {
-    color: white;
-    background: url('https://nightfocus.mathysdev.fr/public/images/betterdiscord/bg-asuna.png');
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-}*/
-
-
-
-
-
-
-/* ==================== Discord Buttons ==================== */
-
-/* ========== Discord left Call buttons ========== */
-/* buttons - Call, screen share, "+" to create a channel in category, etc. */
-.button__201d5 {
-    border-radius: 20px;
-    /* padding: 20 18px; Casse les boutons d'appel */
-}
-/* 4 small buttons - camera, screen share, activity and soundboard */
-.sizeSmall__201d5 {
-    min-height: 40px;
-}
-.lookFilled__201d5.colorPrimary__201d5 {
-    background: linear-gradient(90deg, #525252 0%, #232426 50%, #232426 60%);
-    border: 1px solid #c5c5c5;
-}
-.lookFilled__201d5.colorPrimary__201d5:hover {
-    background: linear-gradient(90deg, #808080 0%, #3a3b3d 50%, #313235 60%);
-}
-
-/* little icon - leave call, etc. */
-.lookFilled__201d5.colorBrand__201d5 {
-    background: linear-gradient(90deg, #30415a 0%, #232426 50%, #232426 60%);
-    border: 1px solid #8dbcff;
-}
-.lookFilled__201d5.colorBrand__201d5:hover {
-    background: linear-gradient(90deg, #355a92 0%, #2c323d 50%, #252c3b 60%);
-}
-
-
-/* ========== Discord Generic buttons of App ========== */
-/* Red buttons */
-.lookOutlined__201d5.colorRed__201d5 {
-    background: linear-gradient(90deg, #361e1e 0%, #232426 50%, #232426 60%);
-}
-.lookOutlined__201d5.colorRed__201d5:hover {
-    background: linear-gradient(90deg, #6e2525 0%, #332020 50%, #301a1a 60%);
-}
-/* Red Danger button */
-.lookFilled__201d5.colorRed__201d5 {
-    background: linear-gradient(90deg, #830000 0%, #4b0a0a 50%, #3f0a0a 60%);
-    border: 1px solid #ff0000;
-}
-.lookFilled__201d5.colorRed__201d5:hover {
-    background: linear-gradient(90deg, #a00000 0%, #5c0a0a 50%, #4c0a0a 60%);
-}
-
-/* ===== Radio button / switch button ===== */
-/* grey radio button */
-.container__3f21e {
-    background: linear-gradient(90deg, #3b3b3b 0%, #3e3f42 50%, #232426 90%);
-    border: 1px solid #aaaaaa;
-}
-/* switch icon of switch button */
-.slider__3f21e {
-    margin: 2px;
-}
-
-
-.theme-dark .checkbox_f525d3 {
-    background-color: #2e3f64!important;
-    border-color: #4d6cad!important;
-}
-
-
-
-/* ===== Selected style Nitro Button ===== */
-.selectedBackground_e681d1 {
-    background: linear-gradient(90deg, #3b3b3b 0%, #3e3f42 50%, #232426 90%);
-    border: 1px solid #aaaaaa;
-    border-radius: 20px;
-}
-
-/* ===== Add Friend Button ===== */
-.addFriend__133bf  {
-    border-radius: 8px!important;
-}
-/* ===== update button ===== */
-.updateIconForeground__49676 {
-    fill: #6f9dff;
-}
-
-/* ===== Chat bubble notif in a server ===== */
-.unread__2ea32 {
-    border-radius: 0px 2px 2px 0px;
-}
-/* ===== Chat bubble notif in a server list ===== */
-.item__58105 {
-    border-radius: 0px 2px 2px 0px;
-}
-
-/* ===== Screen share icon - switched to blue ===== */
-.icon_a629d4 {
-    border-radius: 12px;
-    background-color: #4d6cad!important;
-}
-.sourceThumbnail_a2de16 {
-    border-radius: 20px;
-}
-
-
-/* ===== Ping buttons and status icon on user ===== */
-
-/* online status icon */
-rect[mask="url(#svg-mask-status-online)"], rect[mask="url(#svg-mask-status-online-mobile)"] {
-    fill: #6bff8b;
-}
-/* Online status group icon */
-/*
-.status_a423bd {
-    background-color: #6bff8b!important;
-}*/
-
-/* do not disturb (dnd) status icon */
-rect[mask="url(#svg-mask-status-dnd)"] {
-    fill: #d60000;
-}
-
-/* idle status icon */
-rect[mask="url(#svg-mask-status-idle)"] {
-    fill: #ffbf00;
-}
-
-
-
-/* ===== Connection status in call (ping + connected voice) ===== */
-.ping__06d62 path {
-    fill: #6bff8b;
-}
-.rtcConnectionStatusConnected__06d62 {
-    color: #6bff8b;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* ==================== Main App container ==================== */
-.container__5e434 {
-    padding: 12px;
-    width: unset;
-}
-/* radius for secondary container (left column of servers and right messages app) */
-.guilds__5e434, .base__5e434 {
-    border-radius: 20px;
-}
-
-/* space between containers (left and right) */
-.guilds__5e434 {
-    margin-right: 12px;
-    width: 80px
-}
-
-
-/* ========== Left container - Servers list ========== */
-
-/* left column of servers */
-.platform-win .scroller_ef3116, .platform-osx .scroller_ef3116 {
-    padding-top: 12px;
-    padding-bottom: 6px;
-    border-radius: 20px;
-}
-/* List and items of server list + folders */
-.listItem__650eb, .folderGroup__48112 {
-    width: 100%;
-    /* margin-bottom: 12px; */ /* Enlevé car rajoute margin en bas des serveurs */
-}
-.stack_dbd263 {
-    gap: 12px;
-}
-/* server item icon hover scale */
-.listItem__650eb .blobContainer_e5445c:hover {
-    transform: scale(1.1)!important;
-    transition: all 0.2s;
-}
-
-/* Folder of servers items in servers list */
-/* Marche plus casse le folder
-.folderPreview__48112 {
-    padding: 6px;
-}*/
-/* Dossier intérieur de serveurs */
-.folderHeader__48112 {
-    /*margin-left: 8px;*/
-    width: 60px;
-    height: 60px;
-}
-
-/* Server item icon size et svg mask size */
-.wrapper_cc5dd2, .svg_cc5dd2, .folderButton__48112 {
-    width: 60px!important;
-    height: 60px!important;
-}
-.wrapper_cc5dd2 foreignObject {
-    width: 60px!important;
-    height: 60px!important;
-}
-/* corriger le bug du left négatif par défaut de Discord */
-/*
-.shiftSVG_cc5dd2 {
-    left: 0;
-}*/
-.svg_cc5dd2 path {
-    /* size of svg mask */
-    transform: scale(1.25);
-}
-.svg_cc5dd2 {
-    contain: inline-size;
-}
-/* Résolution de bug de taille d'icône qui décalait l'icon vers la droite et sortait de sa boite et du mask en SVG */
-/* corrigé je pense
-.wrapper__6e9f8 {
-    justify-content: unset;
-}*/
-
-
-
-
-
-
-
-
-
-
-
-
-/* expanded folder */
-.folderGroupBackground__48112 {
-    display: none; /* bug with BetterFolder */
-}
-
-/* Last icon in server list */
-.footer__214dc {
-    background: unset;
-    margin-top: 12px;
-    padding-top: 0;
-}
-
-
-
-/* Icons list but for betterFolder extensions */
-div[aria-label="Serveurs"] ul {
-    overflow: visible!important;
-    height: unset!important;
-    gap: 12px!important;
-}
-
-        div[style="display: flex; width: 80px;"], div[style="display: flex;width: 80px;"], div[style="width: 80px;display: flex;"], div[style="width: 80px; display: flex;"] {
-            width: fit-content!important;
-        }
-
-.scroller_ef3116  {
-    background-color: #18191b;
-}
-
-
-
-
-
-/* ========== Right container App - [Private Messages] ========== */
-
-/* ===== Left column in "private messages" section ===== */
-
-/* entire left column */
-.sidebar__5e434 {
-    width: 250px;
-    /*background-color: #00000031;*/
-}
-
-/* friend profile picture */
-
-.avatar__20a53, .avatar__91a9d, .mask__44b0c[width="32"], .mask__44b0c foreignObject[width="32"] {
-    width: 40px!important;
-    height: 40px!important;
-}
-.wrapper__44b0c[style="width: 32px; height: 32px;"], .wrapper__44b0c[style="height: 32px;width: 32px;"] {
-    width: 40px!important;
-    height: 40px!important;
-    vertical-align: middle;
-}
-.wrapper__44b0c[style="width: 32px;height: 32px;"] foreignObject {
-    width: 40px!important;
-    height: 40px!important;
-}
-.wrapper__44b0c foreignObject[mask="url(#svg-mask-avatar-status-round-32)"], .wrapper__44b0c foreignObject[mask="url(#svg-mask-diagonal-facepile-32)"], .wrapper__44b0c foreignObject[mask="url(#:rl:)"], .wrapper__44b0c foreignObject[mask="url(#:rn:)"] {
-    width: 40px!important;
-    height: 40px!important;
-}
-/* Rect rond de status de déconnecté, absent + connecté sous avatar */
-/* Rond de status ne pas déranger = rect black */
-.mask__44b0c[width="40"] .pointerEvents__44b0c, .mask__44b0c rect[color="black"] {
-    /*
-    x: 27!important;
-    y: 27!important;
-    height: 13px;
-    width: 13px;
-    */
-    transform: scale(1.25);
-}
-
-/* MESSAGE TEMPORAIRE : Casse le rect pour les gens en ne pas dérangger (le fait disparaitre) */
-.mask__44b0c circle[r="16"] {
-    cx: 20;
-    cy: 20;
-    r: 20;
-}
-.mask__44b0c g[transform="scale(1) translate(14.5, 17)"] {
-    transform: translate(18px, 21px);
-}
-mask[id=":rk:"] rect {
-    transform: scale(1.25);
-}
-/* OLD
-.status__44b0c, .svg__44b0c {
-    top: 50%;
-    transform: translateY(-50%);
-}*/
-
-/* === Private messages item === */
-/* item */
-.link__972a0 {
+/* PM items */
+[class*="link_"] {
     padding-top: 6px;
     padding-bottom: 6px;
 }
-/* Animation */
-.channel__972a0:hover {
-    margin-left: 6px;
-}
 /* item container */
-.channel__972a0 {
+[class*="channel_"] {
     border-radius: 20px;
     margin-bottom: 8px;
     margin-left: 12px;
     transition: all 0.2s;
 }
-
-/* === Friends list in friend section === */
-.peopleListItem_cc6179 {
-    border-radius: 20px;
-    padding: 16px 10px;
-    transition: all 0.2s;
-}
-.peopleListItem_cc6179:hover {
-    background: linear-gradient(to right, #35373c, #1e1f22);
-    border-radius: 20px;
-    transition: all 0.2s;
+/* Animation */
+[class*="channel_"]:hover {
+    margin-left: 6px;
 }
 
-/* === screen share pannel at bottom of app === */
-.panels__5e434 {
-    border-radius: 20px 20px 0 0;
-}
-.panel__5dec7   {
-    border-radius: 20px;
-}
 
-/* screen share button */
-button.button__67645, span.button__67645 {
-    border-radius: 12px;
+/* ==================== Texts ==================== */
+[class*="markup_"] {
+    font-size: 1.1rem;
+}
+[class*="username_"] {
+    font-size: 1.2rem;
+}
+[class*="cozy_"], [class*="header_"] {
+    line-height: 2rem;
 }
 
 
 
 
-
-/* ===== Messages Title bar ===== */
-.container__9293f, .container_e131a9, .panel__5dec7 {
-    padding: 12px;
-}
-.searchBar_e6b769 {
-    padding: 0 12px;
-    height: 56px;
+body {
+  font-family: "gg sans", ui-sans-serif, system-ui, sans-serif;
+  background: var(--nf-950);
+  color: var(--nf-200);
 }
 
-/* ===== Messages ===== */
-.cozy_c19a55.wrapper_c19a55, .cozy_c19a55.wrapper_c19a55, .message__5126c {
-    padding-top: 0.3rem;
-    padding-bottom: 0.3rem;
-}
-/* A vérifier si vraiment nécessaire suite à la maj de Discord /!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\ */
-.form_f75fb0:before {
-    display: none;
-}
-/* images dans le chat */
-.oneByOneGridSingle_f4758a, .imageWrapper_af017a {
-    border-radius: 20px;
-}
-/* Zone d'envoi de message */
-.channelTextArea_f75fb0 {
-    border-radius: 20px;
-    overflow: hidden;
+::selection {
+  background: rgb(150 136 255 / .35);
+  color: var(--nf-50);
 }
 
-/* special Messages with left border */
-.mentioned__5126c {
-    border-radius: 0 20px 20px 0;
-    transition: all 0.2s;
-    margin-right: 20px;
-    margin-left: 20px;
-}
-.message__5126c.mentioned__5126c:hover {
-    transition: all 0.2s;
-}
-/* barre jaune des messages spéciaux */
-.mentioned__5126c:before, .mentioned__5126c:before {
-    border-radius: 2.5px;
-    width: 5px;
+a { color: var(--nf-accent); }
+
+/* Lignes de séparation plus discrètes */
+[class*="seperator_"],
+[class*="separator_"],
+[class*="divider_"] {
+  background: rgb(255 255 255 / .05) !important;
+  height: 1px !important;
 }
 
-/* container des messages (padding) */
-.grid__623de, .grid__623de {
-    padding: 1rem 1.5rem 1.5rem 1.5rem
+/* Curseurs & focus : anneau violet cohérent */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: none;
+  box-shadow: var(--nf-ring);
+  border-radius: var(--nf-radius-sm);
 }
 
-
-
-
-
-
-/* ========== Right container App - [In Servers] ========== */
-/* Servers Channel List */
-.link__2ea32, .link__2ea32 {
-    border-radius: 20px;
-    padding: 12px 6px;
-}
-/* User List (right list) */
-.layout__91a9d, .layout__91a9d {
-    border-radius: 20px;
-    padding-top: 6px;
-    padding-bottom: 6px;
+/* Barre de chargement (téléchargement des messages) */
+[class*="progress_"] {
+  background: var(--nf-gradient) !important;
 }
 
+/* ============================================================
+4. BOUTONS DE FENÊTRE (style « feux » macOS)
+============================================================ */
+[class*="winButtonClose_"],
+[class*="winButtonMinMax_"] { position: relative; }
 
+[class*="winButtonClose_"] svg,
+[class*="winButtonMinMax_"] svg { display: none; }
 
+[class*="winButtonClose_"]:hover,
+[class*="winButtonMinMax_"]:hover { background: none; color: inherit; }
 
-
-
-
-
-
-/* ========== Parameters - [Parameters Interface] ========== */
-
-/* ===== Left pannel ===== */
-
-/* Sidebar = Entire left column */
-.sidebar__23e6b {
-    background: #121314;
-    border-radius: 20px;
-    padding: 15px 15px;
-    margin: 30px 0px;
+[class*="winButtonClose_"]::after,
+[class*="winButtonMinMax_"]::after {
+  content: "";
+  position: absolute; inset: 0; margin: auto;
+  width: 12px; height: 12px; border-radius: 50%;
+  transition: transform var(--nf-ease), filter var(--nf-ease);
 }
-.searchBar_c7e907, .searchBar_e6b769 {
-    border-radius: 12px;
-}
-.button_e131a9 {
-    border-radius: 20px;
-    height: 36px;
-}
-/* items/fields parameters */
-.side_aa8da2 .item_aa8da2 {
-    border-radius: 20px;
-    padding: 12px 18px;
-    margin-bottom: 8px;
-}
+[class*="winButtonClose_"]::after { background: #ff5f56; }
+/* FR : Maximiser -> vert / EN : Maximize -> vert ; Minimiser / Minimize -> jaune */
+[class*="winButtonMinMax_"][aria-label*="aximi"]::after { background: #4cd964; }
+[class*="winButtonMinMax_"][aria-label*="inimi"]::after { background: #ffbd2e; }
+[class*="winButton"]:hover::after { transform: scale(1.15); filter: brightness(1.15); }
 
 
-
-
-
-/* ===== Right Pannel ===== */
-
-
-/* === My Account parameters === */
-/* card profile container */
-.accountProfileCard__1fed1 {
-    border-radius: 20px;
-}
-/* card padding */
-.background__1fed1 {
-    margin-top: 40px;
-    margin-bottom: 40px;
-    background-color: unset;
-    padding: 0;
-}
-.fieldList__1fed1 {
-    border-radius: 20px;
-    padding: 30px;
-    /*background: #00000031;*/
+/* ============================================================
+5. BARRE DE SERVEURS (tout à gauche)
+============================================================ */
+/* Conteneur */
+[class*="guildList_"],
+[class*="side_"][class*="nav_"] {
+  background: var(--nf-950);
+  border-right: var(--nf-border);
 }
 
-/* === Voice and Video parameters === */
-/* large radio button item */
-.item__88a69 {
-    border-radius: 20px;
-    margin-bottom: 12px;
-}
-.radioBar__88a69 {
-    border-radius: 20px;
-}
-/* voice detection bar */
-div[aria-labelledby="uid_29"] div[style="background: var(--green-360);"] {
-    background: linear-gradient(90deg, #404d3d 0%, #465e43 50%, #6d9c6a 90%)!important;
-}
-div[style="background: var(--green-360);"] .barFill_a562c8 {
-    background: linear-gradient(90deg, #201b10 0%, #5f5538 50%, #ad9e4d 90%)!important;
+/* Ico de serveur */
+[class*="guilds_"] > [class*="wrapper_"],
+[class*="sc-"] [class*="guild_"][class*="wrapper_"] {
+  border-radius: var(--nf-radius-lg);
+  transition: border-radius var(--nf-ease), background var(--nf-ease), transform var(--nf-ease);
 }
 
-/* === Social and content - parameters === */
-/* colored fields */
-.itemFilled__88a69 {
-    background: linear-gradient(90deg, #303030 0%, #232426 50%, #232426 60%);
-}
-.itemFilled__88a69[aria-checked=true] {
-    background: linear-gradient(90deg, #525252 0%, #232426 50%, #232426 60%);
-    /*background: linear-gradient(90deg, #361e1e 0%, #232426 50%, #232426 60%);*/ /*for red color*/
+[class*="guild_"] img[class*="icon_"] {
+  border-radius: var(--nf-radius-lg);
+  transition: border-radius var(--nf-ease);
 }
 
-/* === Familial center - parameters === */
-.container__5dbf8, .container__8cc9a, .container__5b321, .card_ac86f6 {
-    border-radius: 20px;
+/* Survvol : l'ico arrondit comme sur macOS/moderne */
+[class*="guild_"]:hover img[class*="icon_"] {
+  border-radius: var(--nf-radius-sm);
 }
 
-/* === Connection - parameters === */
-.connectionHeader_c7f964{
-    border-radius: 20px 20px 0 0;
-}
-.connectContainer_c7f964, .connection_c7f964{
-    border-radius: 20px;
+/* Badge de mention : violet */
+[class*="mention_"] {
+  background: var(--nf-accent) !important;
 }
 
-/* === Plugin Vencord - Parameters === */
-/* input of search plugin and other input */
-.input__0ed4f {
-    border-radius: 12px;
+/* Boutons + et découverte */
+[class*="guild_"][class*="addServer_"],
+[class*="guild_"][class*="discoverServer_"] {
+  color: var(--nf-accent);
 }
-/* card in parameters - like plugin parameters of vencord */
-.vc-settings-theme-grid {
-    grid-gap: 25px;
+
+[class*="guild_"][class*="addServer_"]:hover,
+[class*="guild_"][class*="discoverServer_"]:hover {
+  background: rgb(150 136 255 / .12);
 }
-.vc-addon-card{
-    border-radius: 20px;
-    padding: 20px;
+
+/* Point de sélection à gauche du serveur actif */
+[class*="guild_"][class*="active_"]::before {
+  background: var(--nf-accent);
 }
 
 
+/* ============================================================
+6. EN-TÊTE DE SERVEUR / CHAT
+============================================================ */
+[class*="header_"][class*="base_"],
+[class*="header_"][class*="default_"],
+[class*="header_"][class*="resizable_"] {
+  background: rgb(21 21 28 / .92);
+  backdrop-filter: blur(12px);
+  border-bottom: var(--nf-border);
+}
 
+/* Icône du nom de canal */
+[class*="header_"] [class*="link_"] {
+  color: var(--nf-50);
+  font-weight: 600;
+}
 
+[class*="header_"] [class*="link_"]:hover {
+  color: var(--nf-accent);
+}
 
+/* Barre de recherche */
+[class*="search_"],
+[class*="textInput_"],
+[class*="input_"] {
+  background: var(--nf-900) !important;
+  border-radius: var(--nf-radius-sm);
+  color: var(--nf-200);
+}
 
-
-
-
-
-
-
-
-
-
-/* ===== [Other Parameters Interface] in other menu Servers parameters, etc. ===== */
-
-/* bug correction of height in channel permission -> little item parameters roles selected */
-.role_f07e3e {
-    height: unset;
+[class*="search_"]:focus-within,
+[class*="input_"]:focus-within {
+  box-shadow: var(--nf-ring);
 }
 
 
-
-
-
-
-
-
-
-/* ==================== User Profile ==================== */
-/* container of user profile */
-.root__49fc1 {
-    background-color: unset;
-    border-radius: 30px;
+/* ============================================================
+7. LISTE DES SALONS / DM / MEMBRES
+============================================================ */
+/* Fond de la colonne des canaux */
+[class*="container_"][class*="sidebar_"],
+[class*="chat_"] ~ [class*="sidebar_"] {
+  background: var(--nf-900);
+  border-right: var(--nf-border);
 }
-.fullSizeOuter_c69a7b{
-    background-color: unset;
+[class*="sidebar_"]{
+  width: 250px;
 }
-/* background behind user profile */
-.backdrop__78332 {
-    backdrop-filter: blur(20px)!important;
-    transition: backdrop-filter .2s;
-}
-
-/* User profile container */
-.root__24502 {
-    border-radius: 40px;
+/* Têtes de catégorie : plus discrètes */
+[class*="header_"][class*="group_"],
+[class*="container_"][class*="category_"] {
+  color: var(--nf-400) !important;
+  font-size: 11px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
 }
 
-/* n'existe plus depuis la maj Discord je crois */
-.fullSizeInnerThemed_c69a7b {
-    background: linear-gradient(to right, #55555531, #00000031);
-    /* blur effect */
-    backdrop-filter: blur(10px);
+/* Salons */
+[class*="channel_"][class*="container_"],
+[class*="channel_"] > [class*="link_"],
+[class*="peopleListItem_"] {
+  border-radius: var(--nf-radius-md);
+  transition: background var(--nf-ease), transform var(--nf-ease);
 }
-.inner_c0bea0 {
-    border-radius: 30px;
-} 
-/* banner */
-.banner__68edb {
-    background-image: url('https://mathysdev.fr/public/images/discord_theme/banner.png');
+
+[class*="channel_"]:hover { background: var(--nf-gradient-soft); }
+
+/* Élément sélectionné : barre dégradée à gauche */
+[class*="channel_"][class*="selected_"] {
+  background: var(--nf-gradient-soft);
+  box-shadow: inset 3px 0 0 var(--nf-accent);
+  color: var(--nf-50);
 }
-/* description profile text */
-:where(.overlay_c0bea0) {
-    border-radius: 20px;
-    padding: 30px;
+
+/* Icônes de canal (hashtag, méga) */
+[class*="channel_"] [class*="icon_"] {
+  color: var(--nf-400);
 }
-:where(.outer_c0bea0).user-profile-popout {
-    border-radius: 32px;
+[class*="channel_"][class*="selected_"] [class*="icon_"] {
+  color: var(--nf-accent);
 }
-/* title */
-.tabBar_d1d9f3 {
-    margin: 25px 25px 0;
+[class*="channel_"]:hover [class*="icon_"] {
+  color: var(--nf-200);
 }
-/* paragraph */
-.scroller_fcb628 {
-    padding: 25px;
+
+/* Non lu : texte plus lumineux */
+[class*="channel_"][class*="unread_"] > [class*="link_"],
+[class*="channel_"][class*="unread_"] {
+  color: var(--nf-50);
+  font-weight: 600;
 }
-/* connnected account */
-.connectedAccountContainer_e6abe8 {
-    border-radius: 12px;
+
+/* Badge de non-lus : violet */
+[class*="mention_"],
+[class*="unseenDividerCount_"] [class*="badge_"] {
+  background: var(--nf-accent) !important;
+  color: var(--nf-950) !important;
+  font-weight: 700;
+}
+
+/* Liste d'amis */
+[class*="peopleListItem_"] { padding: 10px; }
+[class*="peopleListItem_"]:hover { background: var(--nf-gradient-soft); }
+
+/* Liste des membres (à droite) */
+[class*="member_"] [class*="layout_"],
+[class*="memberRow_"] {
+  border-radius: var(--nf-radius-md);
+  transition: background var(--nf-ease);
+}
+[class*="member_"]:hover [class*="layout_"],
+[class*="memberRow_"]:hover {
+  background: var(--nf-gradient-soft);
+}
+[class*="member_"][class*="selected_"] [class*="layout_"],
+[class*="memberRow_"][class*="selected_"] {
+  background: var(--nf-gradient-soft);
+  box-shadow: inset 3px 0 0 var(--nf-accent);
+}
+
+/* Nom de membre : en ligne = clair, hors ligne = atténué */
+[class*="member_"] [class*="username_"],
+[class*="member_"] [class*="username_"] span {
+  color: var(--nf-200);
+}
+[class*="member_"][class*="offline_"] [class*="username_"] {
+  color: var(--nf-400);
+  opacity: .7;
+}
+
+/* Roles : bordure subtile */
+[class*="role_"] {
+  border: 1px solid rgb(255 255 255 / .15);
 }
 
 
-.overlayBackground_c69a7b  {
-    border-radius: 20px;
-    /*background-color: #00000031;*/
-}
-.connectedAccountContainer_e6abe8{
-    border-radius: 20px;
-    background: linear-gradient(90deg, #232426 0%, #161616 50%, #141414 60%);
-    border-color: #4b4b4b;
-}
-.listRow__9d78f {
-    border-radius: 15px;
-    margin-bottom: 8px;
-    padding: 12px;
+/* ============================================================
+8. FOND DU CHAT + MESSAGE DE BIENVENUE
+============================================================ */
+[class*="chat_"],
+[class*="sc-"] [class*="base_"][class*="thin_"] {
+  background: var(--nf-850);
 }
 
-/* ===== In User Profile - Menu -> (...) ===== */
-.menu_c1e9c4 {
-    border-radius: 20px;
+/* Message "Bienvenue sur #canal" */
+[class*="newMessages_"],
+[class*="welcome_"] [class*="title_"] {
+  color: var(--nf-accent);
 }
-.scroller_c1e9c4 {
-    padding: 8px 12px;
-}
-.item_c1e9c4 {
-    border-radius: 12px;
-    padding: 12px;
-    margin: 8px 0;
+
+[class*="welcome_"] [class*="emoji_"] {
+  filter: drop-shadow(0 0 12px rgb(150 136 255 / .5));
 }
 
 
-
-
-
-
-
-/* ==================== Screen Sharing Interface ==================== */
-.images-dark .art_e1cc86 {
-    background-image: url('https://nightfocus.mathysdev.fr/public/images/logo-black-navbar.png');
-    background-position: center;
-}
-.focusLock__49fc1 .root__49fc1 {
-    /* blur effect */
-    backdrop-filter: blur(10px);
+/* ============================================================
+9. MESSAGES
+============================================================ */
+/* Ligne de survol sur les messages */
+[class*="message_"]:hover {
+  background: rgb(255 255 255 / .03);
 }
 
-.footer__49fc1 {
-    background-color: unset;
+/* Message en cours d'édition par soi */
+[class*="message_"][class*="beingEdited_"] {
+  background: rgb(150 136 255 / .06);
 }
-.card_b846e5 {
-    border-radius: 20px;
-    /*background: #00000031;*/
+
+/* Avatar */
+[class*="avatar_"],
+[class*="wrapper_"] img[class*="status_"] {
+  border-radius: 50%;
 }
-.lookFilled__3f413.select_a16aea {
-    border-radius: 12px;
-    /*background-color: #00000031;*/
+
+/* Nom de l'auteur + badge de boost */
+[class*="username_"] {
+  color: var(--nf-200) !important;
+  font-weight: 600;
+}
+
+[class*="mention_"][class*="username_"] {
+  color: var(--nf-accent) !important;
+}
+
+/* Horodatage */
+[class*="timestamp_"] {
+  color: var(--nf-400) !important;
+  opacity: .8;
+  font-size: 11px;
+}
+
+/* Blocage d'un message (barre violette à gauche) */
+[class*="message_"]:is([class*="mentioned_"], [class*="unread_"]) {
+  background-image: linear-gradient(90deg, rgb(150 136 255 / .10), transparent 30%) !important;
+}
+
+/* Bloc de texte */
+[class*="text_"] [class*="messageContent_"] {
+  word-break: break-word;
+}
+
+/* Liens dans le chat */
+[class*="messageContent_"] a {
+  color: var(--nf-accent);
+  text-decoration: none;
+  transition: text-decoration var(--nf-ease);
+}
+[class*="messageContent_"] a:hover {
+  text-decoration: underline;
+}
+
+/* Mentions dans le texte */
+[class*="mention_"][class*="pulsing_"],
+[class*="highlighted_"] {
+  background: rgb(150 136 255 / .22) !important;
+  color: var(--nf-accent-3) !important;
+  border-radius: 4px;
+}
+
+/* Blocs de code */
+[class*="codeBlock_"],
+[class*="code_"],
+[class*="codeBlock_"] [class*="code_"] {
+  background: var(--nf-950) !important;
+  border: 1px solid rgb(255 255 255 / .08);
+  border-radius: var(--nf-radius-sm);
+}
+
+/* En-tête de code avec le language */
+[class*="codeBlock_"] [class*="header_"],
+[class*="codeBlock_"] [class*="copyButton_"] {
+  background: var(--nf-800) !important;
+  border-bottom: 1px solid rgb(255 255 255 / .08);
+  border-radius: var(--nf-radius-sm) var(--nf-radius-sm) 0 0;
+}
+
+/* Texte inline code */
+[class*="codeBlock_"] pre,
+[class*="inline_"] {
+  font-family: ui-monospace, "JetBrains Mono", "Fira Code", Consolas, monospace;
+  font-size: 13px;
+}
+[class*="inline_"] {
+  background: var(--nf-950);
+  border: 1px solid rgb(255 255 255 / .08);
+  border-radius: 4px;
+  padding: 1px 5px;
+}
+
+/* Réactions */
+[class*="reaction_"] {
+  background: var(--nf-800);
+  border: 1px solid rgb(255 255 255 / .08);
+  border-radius: 8px;
+  transition: background var(--nf-ease), border-color var(--nf-ease), transform var(--nf-ease);
+}
+[class*="reaction_"]:hover {
+  background: var(--nf-700);
+  transform: translateY(-1px);
+}
+/* Réaction à laquelle j'ai participé */
+[class*="reaction_"][class*="popout_"][class*="me_"],
+[class*="reaction_"]:is([class*="reacted_"], [class*="me_"]) {
+  background: rgb(150 136 255 / .15);
+  border-color: rgb(150 136 255 / .5);
+}
+[class*="reaction_"] [class*="reactionCount_"],
+[class*="reaction_"] [class*="count_"] {
+  color: var(--nf-accent) !important;
+}
+
+/* Boutons d'action au survol (répondre, réagir, plus) */
+[class*="actions_"] [class*="button_"] {
+  background: var(--nf-800);
+  border: var(--nf-border);
+  border-radius: var(--nf-radius-sm);
+  color: var(--nf-200);
+  transition: background var(--nf-ease), color var(--nf-ease);
+}
+[class*="actions_"] [class*="button_"]:hover {
+  background: var(--nf-700);
+  color: var(--nf-50);
+}
+
+/* Réponses filées : trait violet */
+[class*="reply_"] [class*="wrapper_"]::before {
+  background: rgb(255 255 255 / .1);
+}
+[class*="reply_"][class*="mentioned_"] [class*="wrapper_"]::before,
+[class*="reply_"][class*="hover_"] [class*="wrapper_"]::before {
+  background: var(--nf-accent);
+}
+
+/* Séparateur de date */
+[class*="dateSpans_"],
+[class*="divider_"] [class*="label_"] {
+  color: var(--nf-400);
+  font-weight: 600;
+  letter-spacing: .03em;
+}
+
+/* Embeds */
+[class*="wrapper_"] [class*="embed_"] {
+  background: var(--nf-900);
+  border: var(--nf-border);
+  border-radius: var(--nf-radius-md);
+}
+[class*="embed_"] [class*="avatar_"] {
+  border-radius: var(--nf-radius-sm);
+}
+
+/* Images */
+[class*="attachment_"] img,
+[class*="message_"] [class*="image_"] {
+  border-radius: var(--nf-radius-md);
+}
+
+/* Typing (3 points animés) */
+[class*="typing_"] [class*="typingUsers_"] {
+  color: var(--nf-400);
+  font-size: 12px;
+}
+
+
+/* ============================================================
+10. SAISIE DE MESSAGE
+============================================================ */
+[class*="chat_"] [class*="wrapper_"][class*="thin_"] [class*="inner_"],
+[class*="cozy_"] [class*="chat_"] [class*="sc-"] {
+  background: var(--nf-900);
+}
+
+/* Boîte de saisie */
+[class*="container_"][class*="input_"],
+[class*="inner_"][class*="chat_"] {
+  background: var(--nf-800) !important;
+  border: 1px solid rgb(255 255 255 / .08);
+  border-radius: var(--nf-radius-lg);
+  transition: border-color var(--nf-ease), box-shadow var(--nf-ease);
+}
+[class*="container_"][class*="input_"]:focus-within,
+[class*="inner_"][class*="chat_"]:focus-within {
+  border-color: rgb(150 136 255 / .6);
+  box-shadow: 0 0 0 3px rgb(150 136 255 / .15);
+}
+
+/* Placeholder */
+[class*="container_"][class*="input_"] [placeholder]:empty::before,
+[class*="input_"] [placeholder] {
+  color: var(--nf-400);
+}
+
+/* Boutons à l'intérieur de la saisie (plus, emoji, gif, sticker) */
+[class*="container_"][class*="input_"] [class*="button_"],
+[class*="input_"] [class*="attachButton_"] {
+  color: var(--nf-400);
+  transition: color var(--nf-ease), background var(--nf-ease), transform var(--nf-ease);
+  border-radius: var(--nf-radius-sm);
+}
+[class*="input_"] [class*="button_"]:hover,
+[class*="attachButton_"]:hover {
+  color: var(--nf-accent);
+  background: rgb(255 255 255 / .05);
+  transform: scale(1.1);
+}
+
+/* Zone d'upload de fichier */
+[class*="file_"][class*="dropArea_"],
+[class*="dragging_"] {
+  background: rgb(150 136 255 / .08) !important;
+  border-color: var(--nf-accent) !important;
+}
+
+/* Preview de pièce jointe */
+[class*="fileUpload_"],
+[class*="attachment_"] [class*="body_"],
+[class*="wrapper_"] [class*="file_"] {
+  background: var(--nf-900);
+  border: var(--nf-border);
+  border-radius: var(--nf-radius-md);
+}
+
+/* Bouton Envoyer (déjà peint via --control-primary-background-*, on renforce) */
+[class*="button_"][class*="primary_"],
+[class*="primary_"][class*="button_"] {
+  background: var(--nf-accent-2) !important;
+  color: #fff !important;
+  border: none;
+  border-radius: var(--nf-radius-sm);
+  transition: background var(--nf-ease), transform var(--nf-ease), box-shadow var(--nf-ease);
+}
+[class*="button_"][class*="primary_"]:hover,
+[class*="primary_"][class*="button_"]:hover {
+  background: var(--nf-accent) !important;
+  box-shadow: 0 4px 16px -4px rgb(150 136 255 / .6);
+  transform: translateY(-1px);
+}
+[class*="button_"][class*="primary_"]:active {
+  transform: translateY(0);
+}
+
+
+/* ============================================================
+11. POPOUTS / MENUS / MODALES
+============================================================ */
+/* Tous les menus flottants */
+[class*="layer_"],
+[class*="popout_"],
+[class*="menu_"],
+[class*="bottomSection_"],
+[class*="modal_"],
+[class*="toast_"] {
+  background: var(--nf-800) !important;
+  border: var(--nf-border) !important;
+  border-radius: var(--nf-radius-lg) !important;
+  box-shadow: var(--nf-shadow) !important;
+}
+
+/* arrière plan lors d'une fenêtre popout */
+.layer_bc663c {
+  background: rgb(11 11 16 / .2) !important;
+  backdrop-filter: blur(10px);
+}
+[class*="lightbox_"],
+[class*="scrim_"] {
+  background: none !important;
+}
+
+/* Fond flouté des popouts */
+[class*="layer_"]::before,
+[class*="popout_"]::before {
+  content: none;
+}
+
+/* Items de menu */
+[class*="menu_"] [class*="item_"],
+[class*="menu_"] [class*="itemGroup_"] > [class*="item_"] {
+  border-radius: var(--nf-radius-sm);
+  color: var(--nf-200);
+  transition: background var(--nf-ease), color var(--nf-ease);
+}
+[class*="menu_"] [class*="item_"]:hover,
+[class*="menu_"] [class*="item_"]:focus {
+  background: rgb(150 136 255 / .14) !important;
+  color: var(--nf-50);
+}
+/* Item actif / sélectionné */
+[class*="menu_"] [class*="item_"][aria-selected="true"],
+[class*="menu_"] [class*="selected_"][class*="item_"] {
+  background: rgb(150 136 255 / .18) !important;
+}
+/* Item dangereux (Supprimer / Kicker) */
+[class*="menu_"] [class*="danger_"],
+[class*="menu_"] [class*="red_"],
+[class*="menu_"] [class*="item_"][class*="danger_"]:hover {
+  color: var(--nf-dnd) !important;
+  background: rgb(248 113 113 / .12) !important;
+}
+
+/* Sous-menu de rôle dans les popouts */
+[class*="menu_"] [class*="role_"],
+[class*="menu_"] [class*="roles_"] {
+  color: var(--nf-400);
+}
+
+/* Popout d'emoji */
+[class*="emojiPicker_"],
+[class*="picker_"] {
+  background: var(--nf-800) !important;
+  border-radius: var(--nf-radius-lg) !important;
+  border: var(--nf-border);
+  box-shadow: var(--nf-shadow);
+}
+
+/* Onglets du sélecteur d'emoji */
+[class*="emojiPicker_"] [class*="item_"]:hover {
+  background: rgb(150 136 255 / .12);
+  border-radius: var(--nf-radius-sm);
+}
+[class*="emojiPicker_"] [class*="item_"]:is([class*="selected_"], [aria-selected="true"]) {
+  background: rgb(150 136 255 / .2);
+}
+
+/* Boutons des menus (Désactiver, etc.) */
+[class*="menu_"] button[class*="button_"],
+[class*="menu_"] [class*="button_"] {
+  background: var(--nf-700);
+  border-radius: var(--nf-radius-sm);
+  color: var(--nf-200);
+  transition: background var(--nf-ease);
+}
+[class*="menu_"] [class*="button_"]:hover {
+  background: var(--nf-600);
+  color: var(--nf-50);
+}
+
+/* Tooltips */
+[class*="tooltips_"],
+[class*="tooltip_"] {
+  background: var(--nf-950) !important;
+  border: var(--nf-border) !important;
+  border-radius: var(--nf-radius-sm) !important;
+  color: var(--nf-200);
+  font-weight: 500;
+}
+[class*="tooltip_"] span {
+  background: transparent !important;
+  color: inherit;
+}
+
+/* Toaster (notifications en haut à droite) */
+[class*="toast_"] {
+  background: var(--nf-800) !important;
+  border: var(--nf-border);
+  border-left: 3px solid var(--nf-accent);
+  border-radius: var(--nf-radius-md) !important;
+  box-shadow: var(--nf-shadow);
+}
+
+/* Modales (réglages, profil, invite…) */
+[class*="modal_"],
+[class*="wrapper_"][class*="modal_"],
+[class*="footer_"][class*="modal_"] {
+  background: var(--nf-850) !important;
+  border: var(--nf-border);
+  border-radius: var(--nf-radius-xl) !important;
+  box-shadow: var(--nf-shadow);
+}
+[class*="modal_"] [class*="header_"] {
+  border-bottom: var(--nf-border);
+}
+[class*="modal_"] [class*="footer_"] {
+  border-top: var(--nf-border);
+}
+
+/* Overlay derrière les modales */
+[class*="backdrop_"],
+[class*="layer_"][class*="backdrop_"] {
+  background: rgb(11 11 16 / .7) !important;
+  backdrop-filter: blur(4px);
+}
+
+
+/* ============================================================
+12. CONTRÔLES (switches, sliders, checkboxes)
+============================================================ */
+/* Toggle / switch ON : violet */
+[class*="toggle_"]:is([class*="on_"], [aria-checked="true"]) [class*="switch_"],
+[class*="on_"] [class*="switch_"] {
+  background: var(--nf-accent) !important;
+}
+
+/* Track du switch */
+[class*="switch_"] {
+  transition: background var(--nf-ease);
+}
+[class*="knob_"] {
+  transition: transform var(--nf-ease);
+}
+
+/* Slider */
+[class*="range_"] [class*="grabber_"],
+[class*="range_"] [class*="slider_"] [class*="thumb_"] {
+  background: var(--nf-accent) !important;
+  box-shadow: 0 0 8px rgb(150 136 255 / .5);
+  border: none !important;
+}
+[class*="range_"] [class*="track_"] {
+  background: var(--nf-700) !important;
+}
+[class*="range_"] [class*="progress_"],
+[class*="range_"] [class*="filled_"] {
+  background: var(--nf-gradient) !important;
+}
+
+/* Radio */
+[class*="radio_"][class*="selected_"] [class*="dot_"],
+[class*="radio_"][class*="selected_"]::after {
+  background: var(--nf-accent) !important;
+}
+
+/* Checkbox */
+[class*="checkbox_"][class*="checked_"] {
+  background: var(--nf-accent) !important;
+  border-color: var(--nf-accent) !important;
+}
+
+/* Select (dropdowns) */
+[class*="select_"] {
+  background: var(--nf-800);
+  border: var(--nf-border);
+  border-radius: var(--nf-radius-sm);
+  transition: border-color var(--nf-ease), box-shadow var(--nf-ease);
+}
+[class*="select_"]:focus,
+[class*="select_"]:focus-within {
+  border-color: rgb(150 136 255 / .6);
+  box-shadow: var(--nf-ring);
+}
+[class*="select_"] [class*="option_"]:hover,
+[class*="option_"]:hover {
+  background: rgb(150 136 255 / .14);
+  border-radius: var(--nf-radius-sm);
+}
+[class*="option_"]:is([class*="selected_"], [aria-selected="true"]) {
+  background: rgb(150 136 255 / .2);
+  color: var(--nf-accent);
+}
+
+/* Boutons secondaires / ghost */
+[class*="button_"]:not([class*="primary_"]):not([class*="danger_"]) {
+  border-radius: var(--nf-radius-sm);
+  transition: background var(--nf-ease), color var(--nf-ease), border-color var(--nf-ease);
+}
+[class*="button_"][class*="ghost_"],
+[class*="button_"]:not([class*="primary_"]):not([class*="danger_"]):hover {
+  background: rgb(150 136 255 / .12);
+  border-color: rgb(150 136 255 / .3);
+  color: var(--nf-200);
+}
+
+/* Boutons danger */
+[class*="button_"][class*="danger_"],
+[class*="button_"][class*="red_"],
+[class*="danger_"] {
+  color: var(--nf-dnd) !important;
+}
+[class*="button_"][class*="danger_"]:hover,
+[class*="button_"][class*="red_"]:hover {
+  background: rgb(248 113 113 / .15) !important;
+  border-color: rgb(248 113 113 / .4);
+}
+
+
+/* ============================================================
+13. PANEL UTILISATEUR (en bas à gauche)
+============================================================ */
+[class*="userPlus_"],
+[class*="userPanel_"],
+[class*="container_"][class*="user_"][class*="bottom_"] {
+  background: var(--nf-900);
+  border-top: var(--nf-border);
+}
+
+[class*="userPlus_"] [class*="button_"],
+[class*="userPlus_"] [class*="btn_"] {
+  color: var(--nf-400);
+  transition: color var(--nf-ease), background var(--nf-ease);
+  border-radius: var(--nf-radius-sm);
+}
+[class*="userPlus_"] [class*="button_"]:hover,
+[class*="userPlus_"] [class*="btn_"]:hover {
+  color: var(--nf-50);
+  background: rgb(255 255 255 / .06);
+}
+
+/* Nom + tag */
+[class*="userPanel_"] [class*="name_"],
+[class*="userPanel_"] [class*="username_"] {
+  color: var(--nf-50);
+  font-weight: 600;
+}
+[class*="userPanel_"] [class*="discriminator_"],
+[class*="userPanel_"] [class*="status_"] {
+  color: var(--nf-400);
+}
+
+/* Boutons "me" au survol du user panel */
+[class*="userPanel_"]:hover [class*="status_"],
+[class*="userPanel_"] [class*="status_"] {
+  transition: filter var(--nf-ease);
+}
+
+
+/* ============================================================
+14. STATUTS (pastilles)
+============================================================ */
+[class*="status_"] svg,
+[class*="status_"] span[class*="status_"] {
+  filter: none !important;
+}
+
+/* Couleurs des statuts via des pastilles custom */
+[class*="status_"]:is([class*="online_"], [aria-label*="En ligne"]) {
+  color: var(--nf-online) !important;
+}
+[class*="status_"]:is([class*="idle_"], [aria-label*="Inactif"]) {
+  color: var(--nf-idle) !important;
+}
+[class*="status_"]:is([class*="dnd_"], [aria-label*="Occupé"], [aria-label*="Ne pas"]) {
+  color: var(--nf-dnd) !important;
+}
+[class*="status_"]:is([class*="offline_"], [class*="invisible_"], [aria-label*="Hors ligne"]) {
+  color: #5c5c6e !important;
+}
+
+/* Pastille autour de l'avatar dans les listes (amis/membres) */
+[class*="peopleListItem_"] [class*="status_"],
+[class*="member_"] [class*="status_"] {
+  border-color: var(--nf-900) !important;
+}
+
+
+/* ============================================================
+15. SCROLLBARS
+============================================================ */
+/* Style WebKit (Discord = Chromium) */
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-track,
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  /*background: var(--nf-700);*/
+  background: linear-gradient(180deg, rgba(150,136,255,.95), rgba(50,89,225,.78));
+  border-radius: 6px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+  transition: background var(--nf-ease);
+}
+*::-webkit-scrollbar-thumb:hover {
+  /*background: rgb(150 136 255 / .6);*/
+  background: linear-gradient(180deg, rgb(156, 143, 255), rgb(73, 113, 255));
+  border: 2px solid transparent;
+  background-clip: content-box;
+  width: 10px;
+}
+*::-webkit-scrollbar-thumb:active {
+  background: var(--nf-accent);
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+/* Scrollbar fine dans les popouts */
+[class*="menu_"] ::-webkit-scrollbar,
+[class*="emojiPicker_"] ::-webkit-scrollbar {
+  width: 8px;
+}
+
+
+/* ============================================================
+16. BADGES, TAGS & PETITS DÉTAILS
+============================================================ */
+/* Badge Boost / Nitro */
+[class*="badge_"] svg[class*="icon_"] {
+  color: var(--nf-accent);
+}
+
+/* Icônes génériques */
+[class*="icon_"] svg {
+  color: var(--nf-400);
+}
+
+/* "Épinglé" / spoilers / liens ouverts */
+[class*="spoiler_"] {
+  background: var(--nf-600);
+  color: transparent;
+  border-radius: 4px;
+}
+[class*="spoiler_"]:hover {
+  background: rgb(150 136 255 / .25);
+}
+
+/* Indicateur de "voir plus de messages" */
+[class*="newMessages_"] [class*="jump_"],
+[class*="jumpLink_"] {
+  background: var(--nf-accent-2);
+  color: #fff;
+  border-radius: var(--nf-radius-xl);
+  font-weight: 600;
+  transition: background var(--nf-ease), box-shadow var(--nf-ease);
+}
+[class*="jumpLink_"]:hover,
+[class*="jump_"]:hover {
+  background: var(--nf-accent);
+  box-shadow: 0 4px 14px -4px rgb(150 136 255 / .7);
+}
+
+/* Curseur de redimensionnement du panneau membres */
+[class*="resizer_"],
+[class*="sizer_"] {
+  background: transparent;
+}
+[class*="resizer_"]:hover {
+  background: rgb(150 136 255 / .2);
+}
+
+/* ============================================================
+17. ANIMATIONS & MICRO-INTERACTIONS
+============================================================ */
+@keyframes nf-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .5; }
+}
+
+/* Point "en ligne" qui respire doucement */
+[class*="status_"][class*="online_"] {
+  animation: nf-pulse 3s ease-in-out infinite;
+}
+
+/* Bouton de connexion / actions flottantes */
+[class*="button_"][class*="action_"]:hover {
+  transform: translateY(-1px);
+  transition: transform var(--nf-ease);
+}
+
+/* Avatars dans les listes : léger zoom au survol */
+[class*="peopleListItem_"] [class*="avatar_"],
+[class*="member_"] [class*="avatar_"] {
+  transition: transform var(--nf-ease);
+}
+[class*="peopleListItem_"]:hover [class*="avatar_"],
+[class*="member_"]:hover [class*="avatar_"] {
+  transform: scale(1.08);
+}
+
+/* ============================================================
+18. ACCESSIBILITÉ : MODE RÉDUIT DES ANIMATIONS
+============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
 }

@@ -765,3 +765,896 @@ div[style="background: var(--green-360);"] .barFill_a562c8 {
     border-radius: 12px;
     /*background-color: #00000031;*/
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==================== App Logo ==================== */
+.childWrapper__6e9f8 {
+    background-image: url('https://mathysdev.fr/public/images/discord_theme/logo-black.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.wrapper__6e9f8.selected__6e9f8 .childWrapper__6e9f8 {
+    background-color: unset;
+}
+/* don't show the default Discord logo */
+.childWrapper__6e9f8 svg {
+    display: none;
+}
+
+/* ==================== Close, reduce App Buttons ==================== */
+/* Close button */
+.winButtonClose__421ed:after {
+    content: "";
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ff5f56;
+    position: absolute;
+}
+.winButtonClose__421ed svg {
+    display: none;
+}
+.winButtonClose__421ed:hover {
+    color: unset;
+    background-color: unset;
+}
+/* Min Max button */
+.winButtonMinMax__421ed[aria-label="Maximiser"]:after {
+    content: "";
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #4cd964;
+    position: absolute;
+}
+.winButtonMinMax__421ed[aria-label="Maximiser"] svg {
+    display: none;
+}
+
+/* Minimize button */
+.winButtonMinMax__421ed[aria-label="Minimiser"]:after {
+    content: "";
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ffbd2e;
+    position: absolute;
+}
+.winButtonMinMax__421ed[aria-label="Minimiser"] svg {
+    display: none;
+}
+
+
+/* ==================== Texts ==================== */
+.markup__75297 {
+    font-size: 1.1rem;
+}
+.username_c19a55 {
+    font-size: 1.2rem;
+}
+.cozy_c19a55 .header_c19a55{
+    line-height: 2rem;
+}
+
+/* Unset default Discord BG */
+/*
+.privateChannels_e6b769, .theme-dark .container__37e49, .chat_f75fb0, .themedBackground__74017, .standardSidebarView__23e6b, .layer__960e4, .sidebarRegionScroller__23e6b, .contentRegion__23e6b, .contentRegionScroller__23e6b {
+    background: unset;
+}*/
+
+/* IMG BG of App */
+/*
+.bg__960e4 {
+    color: white;
+    background: url('https://nightfocus.mathysdev.fr/public/images/betterdiscord/bg-asuna.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}*/
+
+
+
+
+
+
+/* ==================== Discord Buttons ==================== */
+
+/* ========== Discord left Call buttons ========== */
+/* buttons - Call, screen share, "+" to create a channel in category, etc. */
+.button__201d5 {
+    border-radius: 20px;
+    /* padding: 20 18px; Casse les boutons d'appel */
+}
+/* 4 small buttons - camera, screen share, activity and soundboard */
+.sizeSmall__201d5 {
+    min-height: 40px;
+}
+.lookFilled__201d5.colorPrimary__201d5 {
+    background: linear-gradient(90deg, #525252 0%, #232426 50%, #232426 60%);
+    border: 1px solid #c5c5c5;
+}
+.lookFilled__201d5.colorPrimary__201d5:hover {
+    background: linear-gradient(90deg, #808080 0%, #3a3b3d 50%, #313235 60%);
+}
+
+/* little icon - leave call, etc. */
+.lookFilled__201d5.colorBrand__201d5 {
+    background: linear-gradient(90deg, #30415a 0%, #232426 50%, #232426 60%);
+    border: 1px solid #8dbcff;
+}
+.lookFilled__201d5.colorBrand__201d5:hover {
+    background: linear-gradient(90deg, #355a92 0%, #2c323d 50%, #252c3b 60%);
+}
+
+
+/* ========== Discord Generic buttons of App ========== */
+/* Red buttons */
+.lookOutlined__201d5.colorRed__201d5 {
+    background: linear-gradient(90deg, #361e1e 0%, #232426 50%, #232426 60%);
+}
+.lookOutlined__201d5.colorRed__201d5:hover {
+    background: linear-gradient(90deg, #6e2525 0%, #332020 50%, #301a1a 60%);
+}
+/* Red Danger button */
+.lookFilled__201d5.colorRed__201d5 {
+    background: linear-gradient(90deg, #830000 0%, #4b0a0a 50%, #3f0a0a 60%);
+    border: 1px solid #ff0000;
+}
+.lookFilled__201d5.colorRed__201d5:hover {
+    background: linear-gradient(90deg, #a00000 0%, #5c0a0a 50%, #4c0a0a 60%);
+}
+
+/* ===== Radio button / switch button ===== */
+/* grey radio button */
+.container__3f21e {
+    background: linear-gradient(90deg, #3b3b3b 0%, #3e3f42 50%, #232426 90%);
+    border: 1px solid #aaaaaa;
+}
+/* switch icon of switch button */
+.slider__3f21e {
+    margin: 2px;
+}
+
+
+.theme-dark .checkbox_f525d3 {
+    background-color: #2e3f64!important;
+    border-color: #4d6cad!important;
+}
+
+
+
+/* ===== Selected style Nitro Button ===== */
+.selectedBackground_e681d1 {
+    background: linear-gradient(90deg, #3b3b3b 0%, #3e3f42 50%, #232426 90%);
+    border: 1px solid #aaaaaa;
+    border-radius: 20px;
+}
+
+/* ===== Add Friend Button ===== */
+.addFriend__133bf  {
+    border-radius: 8px!important;
+}
+/* ===== update button ===== */
+.updateIconForeground__49676 {
+    fill: #6f9dff;
+}
+
+/* ===== Chat bubble notif in a server ===== */
+.unread__2ea32 {
+    border-radius: 0px 2px 2px 0px;
+}
+/* ===== Chat bubble notif in a server list ===== */
+.item__58105 {
+    border-radius: 0px 2px 2px 0px;
+}
+
+/* ===== Screen share icon - switched to blue ===== */
+.icon_a629d4 {
+    border-radius: 12px;
+    background-color: #4d6cad!important;
+}
+.sourceThumbnail_a2de16 {
+    border-radius: 20px;
+}
+
+
+/* ===== Ping buttons and status icon on user ===== */
+
+/* online status icon */
+rect[mask="url(#svg-mask-status-online)"], rect[mask="url(#svg-mask-status-online-mobile)"] {
+    fill: #6bff8b;
+}
+/* Online status group icon */
+/*
+.status_a423bd {
+    background-color: #6bff8b!important;
+}*/
+
+/* do not disturb (dnd) status icon */
+rect[mask="url(#svg-mask-status-dnd)"] {
+    fill: #d60000;
+}
+
+/* idle status icon */
+rect[mask="url(#svg-mask-status-idle)"] {
+    fill: #ffbf00;
+}
+
+
+
+/* ===== Connection status in call (ping + connected voice) ===== */
+.ping__06d62 path {
+    fill: #6bff8b;
+}
+.rtcConnectionStatusConnected__06d62 {
+    color: #6bff8b;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==================== Main App container ==================== */
+.container__5e434 {
+    padding: 12px;
+    width: unset;
+}
+/* radius for secondary container (left column of servers and right messages app) */
+.guilds__5e434, .base__5e434 {
+    border-radius: 20px;
+}
+
+/* space between containers (left and right) */
+.guilds__5e434 {
+    margin-right: 12px;
+    width: 80px
+}
+
+
+/* ========== Left container - Servers list ========== */
+
+/* left column of servers */
+.platform-win .scroller_ef3116, .platform-osx .scroller_ef3116 {
+    padding-top: 12px;
+    padding-bottom: 6px;
+    border-radius: 20px;
+}
+/* List and items of server list + folders */
+.listItem__650eb, .folderGroup__48112 {
+    width: 100%;
+    /* margin-bottom: 12px; */ /* Enlevé car rajoute margin en bas des serveurs */
+}
+.stack_dbd263 {
+    gap: 12px;
+}
+/* server item icon hover scale */
+.listItem__650eb .blobContainer_e5445c:hover {
+    transform: scale(1.1)!important;
+    transition: all 0.2s;
+}
+
+/* Folder of servers items in servers list */
+/* Marche plus casse le folder
+.folderPreview__48112 {
+    padding: 6px;
+}*/
+/* Dossier intérieur de serveurs */
+.folderHeader__48112 {
+    /*margin-left: 8px;*/
+    width: 60px;
+    height: 60px;
+}
+
+/* Server item icon size et svg mask size */
+.wrapper_cc5dd2, .svg_cc5dd2, .folderButton__48112 {
+    width: 60px!important;
+    height: 60px!important;
+}
+.wrapper_cc5dd2 foreignObject {
+    width: 60px!important;
+    height: 60px!important;
+}
+/* corriger le bug du left négatif par défaut de Discord */
+/*
+.shiftSVG_cc5dd2 {
+    left: 0;
+}*/
+.svg_cc5dd2 path {
+    /* size of svg mask */
+    transform: scale(1.25);
+}
+.svg_cc5dd2 {
+    contain: inline-size;
+}
+/* Résolution de bug de taille d'icône qui décalait l'icon vers la droite et sortait de sa boite et du mask en SVG */
+/* corrigé je pense
+.wrapper__6e9f8 {
+    justify-content: unset;
+}*/
+
+
+
+
+
+
+
+
+
+
+
+
+/* expanded folder */
+.folderGroupBackground__48112 {
+    display: none; /* bug with BetterFolder */
+}
+
+/* Last icon in server list */
+.footer__214dc {
+    background: unset;
+    margin-top: 12px;
+    padding-top: 0;
+}
+
+
+
+/* Icons list but for betterFolder extensions */
+div[aria-label="Serveurs"] ul {
+    overflow: visible!important;
+    height: unset!important;
+    gap: 12px!important;
+}
+
+        div[style="display: flex; width: 80px;"], div[style="display: flex;width: 80px;"], div[style="width: 80px;display: flex;"], div[style="width: 80px; display: flex;"] {
+            width: fit-content!important;
+        }
+
+.scroller_ef3116  {
+    background-color: #18191b;
+}
+
+
+
+
+
+/* ========== Right container App - [Private Messages] ========== */
+
+/* ===== Left column in "private messages" section ===== */
+
+/* entire left column */
+.sidebar__5e434 {
+    width: 250px;
+    /*background-color: #00000031;*/
+}
+
+/* friend profile picture */
+
+.avatar__20a53, .avatar__91a9d, .mask__44b0c[width="32"], .mask__44b0c foreignObject[width="32"] {
+    width: 40px!important;
+    height: 40px!important;
+}
+.wrapper__44b0c[style="width: 32px; height: 32px;"], .wrapper__44b0c[style="height: 32px;width: 32px;"] {
+    width: 40px!important;
+    height: 40px!important;
+    vertical-align: middle;
+}
+.wrapper__44b0c[style="width: 32px;height: 32px;"] foreignObject {
+    width: 40px!important;
+    height: 40px!important;
+}
+.wrapper__44b0c foreignObject[mask="url(#svg-mask-avatar-status-round-32)"], .wrapper__44b0c foreignObject[mask="url(#svg-mask-diagonal-facepile-32)"], .wrapper__44b0c foreignObject[mask="url(#:rl:)"], .wrapper__44b0c foreignObject[mask="url(#:rn:)"] {
+    width: 40px!important;
+    height: 40px!important;
+}
+/* Rect rond de status de déconnecté, absent + connecté sous avatar */
+/* Rond de status ne pas déranger = rect black */
+.mask__44b0c[width="40"] .pointerEvents__44b0c, .mask__44b0c rect[color="black"] {
+    /*
+    x: 27!important;
+    y: 27!important;
+    height: 13px;
+    width: 13px;
+    */
+    transform: scale(1.25);
+}
+
+/* MESSAGE TEMPORAIRE : Casse le rect pour les gens en ne pas dérangger (le fait disparaitre) */
+.mask__44b0c circle[r="16"] {
+    cx: 20;
+    cy: 20;
+    r: 20;
+}
+.mask__44b0c g[transform="scale(1) translate(14.5, 17)"] {
+    transform: translate(18px, 21px);
+}
+mask[id=":rk:"] rect {
+    transform: scale(1.25);
+}
+/* OLD
+.status__44b0c, .svg__44b0c {
+    top: 50%;
+    transform: translateY(-50%);
+}*/
+
+/* === Private messages item === */
+/* item */
+.link__972a0 {
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+/* Animation */
+.channel__972a0:hover {
+    margin-left: 6px;
+}
+/* item container */
+.channel__972a0 {
+    border-radius: 20px;
+    margin-bottom: 8px;
+    margin-left: 12px;
+    transition: all 0.2s;
+}
+
+/* === Friends list in friend section === */
+.peopleListItem_cc6179 {
+    border-radius: 20px;
+    padding: 16px 10px;
+    transition: all 0.2s;
+}
+.peopleListItem_cc6179:hover {
+    background: linear-gradient(to right, #35373c, #1e1f22);
+    border-radius: 20px;
+    transition: all 0.2s;
+}
+
+/* === screen share pannel at bottom of app === */
+.panels__5e434 {
+    border-radius: 20px 20px 0 0;
+}
+.panel__5dec7   {
+    border-radius: 20px;
+}
+
+/* screen share button */
+button.button__67645, span.button__67645 {
+    border-radius: 12px;
+}
+
+
+
+
+
+/* ===== Messages Title bar ===== */
+.container__9293f, .container_e131a9, .panel__5dec7 {
+    padding: 12px;
+}
+.searchBar_e6b769 {
+    padding: 0 12px;
+    height: 56px;
+}
+
+/* ===== Messages ===== */
+.cozy_c19a55.wrapper_c19a55, .cozy_c19a55.wrapper_c19a55, .message__5126c {
+    padding-top: 0.3rem;
+    padding-bottom: 0.3rem;
+}
+/* A vérifier si vraiment nécessaire suite à la maj de Discord /!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\ */
+.form_f75fb0:before {
+    display: none;
+}
+/* images dans le chat */
+.oneByOneGridSingle_f4758a, .imageWrapper_af017a {
+    border-radius: 20px;
+}
+/* Zone d'envoi de message */
+.channelTextArea_f75fb0 {
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* special Messages with left border */
+.mentioned__5126c {
+    border-radius: 0 20px 20px 0;
+    transition: all 0.2s;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+.message__5126c.mentioned__5126c:hover {
+    transition: all 0.2s;
+}
+/* barre jaune des messages spéciaux */
+.mentioned__5126c:before, .mentioned__5126c:before {
+    border-radius: 2.5px;
+    width: 5px;
+}
+
+/* container des messages (padding) */
+.grid__623de, .grid__623de {
+    padding: 1rem 1.5rem 1.5rem 1.5rem
+}
+
+
+
+
+
+
+/* ========== Right container App - [In Servers] ========== */
+/* Servers Channel List */
+.link__2ea32, .link__2ea32 {
+    border-radius: 20px;
+    padding: 12px 6px;
+}
+/* User List (right list) */
+.layout__91a9d, .layout__91a9d {
+    border-radius: 20px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+
+
+
+
+
+
+
+
+/* ========== Parameters - [Parameters Interface] ========== */
+
+/* ===== Left pannel ===== */
+
+/* Sidebar = Entire left column */
+.sidebar__23e6b {
+    background: #121314;
+    border-radius: 20px;
+    padding: 15px 15px;
+    margin: 30px 0px;
+}
+.searchBar_c7e907, .searchBar_e6b769 {
+    border-radius: 12px;
+}
+.button_e131a9 {
+    border-radius: 20px;
+    height: 36px;
+}
+/* items/fields parameters */
+.side_aa8da2 .item_aa8da2 {
+    border-radius: 20px;
+    padding: 12px 18px;
+    margin-bottom: 8px;
+}
+
+
+
+
+
+/* ===== Right Pannel ===== */
+
+
+/* === My Account parameters === */
+/* card profile container */
+.accountProfileCard__1fed1 {
+    border-radius: 20px;
+}
+/* card padding */
+.background__1fed1 {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    background-color: unset;
+    padding: 0;
+}
+.fieldList__1fed1 {
+    border-radius: 20px;
+    padding: 30px;
+    /*background: #00000031;*/
+}
+
+/* === Voice and Video parameters === */
+/* large radio button item */
+.item__88a69 {
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+.radioBar__88a69 {
+    border-radius: 20px;
+}
+/* voice detection bar */
+div[aria-labelledby="uid_29"] div[style="background: var(--green-360);"] {
+    background: linear-gradient(90deg, #404d3d 0%, #465e43 50%, #6d9c6a 90%)!important;
+}
+div[style="background: var(--green-360);"] .barFill_a562c8 {
+    background: linear-gradient(90deg, #201b10 0%, #5f5538 50%, #ad9e4d 90%)!important;
+}
+
+/* === Social and content - parameters === */
+/* colored fields */
+.itemFilled__88a69 {
+    background: linear-gradient(90deg, #303030 0%, #232426 50%, #232426 60%);
+}
+.itemFilled__88a69[aria-checked=true] {
+    background: linear-gradient(90deg, #525252 0%, #232426 50%, #232426 60%);
+    /*background: linear-gradient(90deg, #361e1e 0%, #232426 50%, #232426 60%);*/ /*for red color*/
+}
+
+/* === Familial center - parameters === */
+.container__5dbf8, .container__8cc9a, .container__5b321, .card_ac86f6 {
+    border-radius: 20px;
+}
+
+/* === Connection - parameters === */
+.connectionHeader_c7f964{
+    border-radius: 20px 20px 0 0;
+}
+.connectContainer_c7f964, .connection_c7f964{
+    border-radius: 20px;
+}
+
+/* === Plugin Vencord - Parameters === */
+/* input of search plugin and other input */
+.input__0ed4f {
+    border-radius: 12px;
+}
+/* card in parameters - like plugin parameters of vencord */
+.vc-settings-theme-grid {
+    grid-gap: 25px;
+}
+.vc-addon-card{
+    border-radius: 20px;
+    padding: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== [Other Parameters Interface] in other menu Servers parameters, etc. ===== */
+
+/* bug correction of height in channel permission -> little item parameters roles selected */
+.role_f07e3e {
+    height: unset;
+}
+
+
+
+
+
+
+
+
+
+/* ==================== User Profile ==================== */
+/* container of user profile */
+.root__49fc1 {
+    background-color: unset;
+    border-radius: 30px;
+}
+.fullSizeOuter_c69a7b{
+    background-color: unset;
+}
+/* background behind user profile */
+.backdrop__78332 {
+    backdrop-filter: blur(20px)!important;
+    transition: backdrop-filter .2s;
+}
+
+/* User profile container */
+.root__24502 {
+    border-radius: 40px;
+}
+
+/* n'existe plus depuis la maj Discord je crois */
+.fullSizeInnerThemed_c69a7b {
+    background: linear-gradient(to right, #55555531, #00000031);
+    /* blur effect */
+    backdrop-filter: blur(10px);
+}
+.inner_c0bea0 {
+    border-radius: 30px;
+} 
+/* banner */
+.banner__68edb {
+    background-image: url('https://mathysdev.fr/public/images/discord_theme/banner.png');
+}
+/* description profile text */
+:where(.overlay_c0bea0) {
+    border-radius: 20px;
+    padding: 30px;
+}
+:where(.outer_c0bea0).user-profile-popout {
+    border-radius: 32px;
+}
+/* title */
+.tabBar_d1d9f3 {
+    margin: 25px 25px 0;
+}
+/* paragraph */
+.scroller_fcb628 {
+    padding: 25px;
+}
+/* connnected account */
+.connectedAccountContainer_e6abe8 {
+    border-radius: 12px;
+}
+
+
+.overlayBackground_c69a7b  {
+    border-radius: 20px;
+    /*background-color: #00000031;*/
+}
+.connectedAccountContainer_e6abe8{
+    border-radius: 20px;
+    background: linear-gradient(90deg, #232426 0%, #161616 50%, #141414 60%);
+    border-color: #4b4b4b;
+}
+.listRow__9d78f {
+    border-radius: 15px;
+    margin-bottom: 8px;
+    padding: 12px;
+}
+
+/* ===== In User Profile - Menu -> (...) ===== */
+.menu_c1e9c4 {
+    border-radius: 20px;
+}
+.scroller_c1e9c4 {
+    padding: 8px 12px;
+}
+.item_c1e9c4 {
+    border-radius: 12px;
+    padding: 12px;
+    margin: 8px 0;
+}
+
+
+
+
+
+
+
+/* ==================== Screen Sharing Interface ==================== */
+.images-dark .art_e1cc86 {
+    background-image: url('https://nightfocus.mathysdev.fr/public/images/logo-black-navbar.png');
+    background-position: center;
+}
+.focusLock__49fc1 .root__49fc1 {
+    /* blur effect */
+    backdrop-filter: blur(10px);
+}
+
+.footer__49fc1 {
+    background-color: unset;
+}
+.card_b846e5 {
+    border-radius: 20px;
+    /*background: #00000031;*/
+}
+.lookFilled__3f413.select_a16aea {
+    border-radius: 12px;
+    /*background-color: #00000031;*/
+}
