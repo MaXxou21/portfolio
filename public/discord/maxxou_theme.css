@@ -3,6 +3,9 @@
 ============================================================ */
 
 /* ==================== App Logo ==================== */
+[class*="tutorialContainer_"] {
+  margin-top: 10px;
+}
 .childWrapper__6e9f8 {
     background-image: url('https://mathysdev.fr/public/images/discord_theme/logo-black.png');
     background-size: contain;
@@ -114,6 +117,9 @@ textarea:focus-visible {
 5. BARRE DE SERVEURS (tout à gauche)
 ============================================================ */
 /* Conteneur */
+[class*="wrapper_"][class*="guilds_"] {
+  border-radius: var(--nf-radius-md) var(--nf-radius-md) 0 0;
+}
 [class*="guildList_"],
 [class*="side_"][class*="nav_"] {
   background: var(--nf-950);
@@ -124,7 +130,7 @@ textarea:focus-visible {
 [class*="guilds_"] > [class*="wrapper_"],
 [class*="sc-"] [class*="guild_"][class*="wrapper_"] {
   border-radius: var(--nf-radius-lg);
-  transition: border-radius var(--nf-ease), background var(--nf-ease), transform var(--nf-ease);
+  transition: all var(--nf-ease);
 }
 
 [class*="guild_"] img[class*="icon_"] {
@@ -198,6 +204,10 @@ textarea:focus-visible {
 /* ============================================================
 7. LISTE DES SALONS / DM / MEMBRES
 ============================================================ */
+/* conteneur */
+[class*="sidebarList_"][class*="sidebarListRounded_"] {
+  border-radius: var(--nf-radius-md) 0 0 0;
+}
 /* Fond de la colonne des canaux */
 [class*="container_"][class*="sidebar_"],
 [class*="chat_"] ~ [class*="sidebar_"] {
@@ -221,7 +231,7 @@ textarea:focus-visible {
 [class*="channel_"] > [class*="link_"],
 [class*="peopleListItem_"] {
   border-radius: var(--nf-radius-md);
-  transition: background var(--nf-ease), transform var(--nf-ease);
+  transition: all var(--nf-ease);
 }
 
 [class*="channel_"]:hover { background: var(--nf-gradient-soft); }
@@ -266,17 +276,32 @@ textarea:focus-visible {
 /* Liste des membres (à droite) */
 [class*="member_"] [class*="layout_"],
 [class*="memberRow_"] {
-  border-radius: var(--nf-radius-md);
+  border-radius: var(--nf-radius-sm);
   transition: background var(--nf-ease);
+  padding-top: 6px;
+  padding-bottom: 6px; 
+  
 }
 [class*="member_"]:hover [class*="layout_"],
 [class*="memberRow_"]:hover {
-  background: var(--nf-gradient-soft);
+  /* pas bon */
+  /*background: var(--nf-gradient-soft);*/
 }
-[class*="member_"][class*="selected_"] [class*="layout_"],
+/* correction du précédent */
+[class*="clickable_"][class*="container_"]:hover {
+  background: var(--nf-gradient-soft);
+  border-radius: var(--nf-radius-sm);
+}
+
+[class*="member_"][class*="selected_"],
 [class*="memberRow_"][class*="selected_"] {
   background: var(--nf-gradient-soft);
   box-shadow: inset 3px 0 0 var(--nf-accent);
+  border-radius: var(--nf-radius-sm);
+}
+/* Liste des membres groupe : item */
+div[class*="member_"][class*="container_"][class*="clickable_"] {
+  border-radius: var(--nf-radius-sm);
 }
 
 /* Nom de membre : en ligne = clair, hors ligne = atténué */
@@ -317,6 +342,10 @@ textarea:focus-visible {
 /* ============================================================
 9. MESSAGES
 ============================================================ */
+/* conteneur */
+[class*="chat_"] {
+  border-radius: 0 var(--nf-radius-md)  0 0;
+}
 /* Ligne de survol sur les messages */
 [class*="message_"]:hover {
   background: rgb(255 255 255 / .03);
@@ -373,9 +402,12 @@ textarea:focus-visible {
 /* Mentions dans le texte */
 [class*="mention_"][class*="pulsing_"],
 [class*="highlighted_"] {
-  background: rgb(150 136 255 / .22) !important;
+  /*background: rgb(150 136 255 / .22) !important;*/
+  background: rgb(150 136 255 / .10) !important;
   color: var(--nf-accent-3) !important;
-  border-radius: 4px;
+  border-radius: var(--nf-radius-sm);
+  padding-left: 8px;
+  padding-right: 8px;
 }
 
 /* Blocs de code */
@@ -483,6 +515,22 @@ textarea:focus-visible {
 }
 
 
+/* formulaire de saisie */
+[class*="channelTextArea_"] {
+  border-radius: var(--nf-radius-lg);
+}
+[class*="channelTextArea_"]:hover {
+  transform: translateY(-1px);
+}
+[class*="channelTextArea_"]:focus-within {
+  border-color: rgb(150 136 255 / .6);
+}
+
+[class*="channelTextArea_"] [class*="scrollableContainer"][class*="themedBackground_"] {
+  background: none !important;
+}
+
+
 /* ============================================================
 10. SAISIE DE MESSAGE
 ============================================================ */
@@ -575,6 +623,7 @@ textarea:focus-visible {
   border: var(--nf-border) !important;
   border-radius: var(--nf-radius-lg) !important;
   box-shadow: var(--nf-shadow) !important;
+  overflow: hidden;
 }
 
 /* arrière plan lors d'une fenêtre popout */
@@ -796,6 +845,11 @@ textarea:focus-visible {
 /* ============================================================
 13. PANEL UTILISATEUR (en bas à gauche)
 ============================================================ */
+section[class*="panels_"] {
+  border-radius: var(--nf-radius-md);
+  overflow: hidden;
+}
+
 [class*="userPlus_"],
 [class*="userPanel_"],
 [class*="container_"][class*="user_"][class*="bottom_"] {
