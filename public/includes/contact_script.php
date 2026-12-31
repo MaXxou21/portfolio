@@ -6,6 +6,7 @@ use PHPMailer\PHPMailer\SMTP;
 use PHPMailer\PHPMailer\Exception;
 //Load Composer's autoloader
 require '../vendor/autoload.php';
+$secrets = require __DIR__ . '/../../config/secrets.php';
 
 
 /* mieux normalement : */
@@ -25,7 +26,7 @@ if (isset($_POST['submit'])) {
 
     if (isset($_POST['recaptcha_token'])) {
         $recaptchaToken = $_POST['recaptcha_token'];
-        $recaptchaSecret = '***SUPPRIME***';
+        $recaptchaSecret = $secrets['recaptcha_secret'];
         $recaptchaURL = 'https://www.google.com/recaptcha/api/siteverify';
     
         // Envoie la requête à l'API reCAPTCHA
@@ -71,7 +72,7 @@ if (isset($_POST['submit'])) {
                                 $mail->Host       = 'ssl0.ovh.net';                         //Set the SMTP server to send through
                                 $mail->SMTPAuth   = true;                                   //Enable SMTP authentication
                                 $mail->Username   = '*****';              //SMTP username
-                                $mail->Password   = '***SUPPRIME***';                 //SMTP password
+                                $mail->Password   = $secrets['smtp_password'];                 //SMTP password
                                 $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;            //Enable implicit TLS encryption
                                 $mail->Port       = 465;                                    //TCP port to connect to; use 587 if you have set `SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS`
 
