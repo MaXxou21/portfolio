@@ -71,13 +71,13 @@ if (isset($_POST['submit'])) {
                                 $mail->isSMTP();                                            //Send using SMTP
                                 $mail->Host       = 'ssl0.ovh.net';                         //Set the SMTP server to send through
                                 $mail->SMTPAuth   = true;                                   //Enable SMTP authentication
-                                $mail->Username   = '*****';              //SMTP username
+                                $mail->Username   = $secrets['smtp_user'];              //SMTP username
                                 $mail->Password   = $secrets['smtp_password'];                 //SMTP password
                                 $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;            //Enable implicit TLS encryption
                                 $mail->Port       = 465;                                    //TCP port to connect to; use 587 if you have set `SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS`
 
                                 // Header
-                                $mail->setFrom('*****', 'Mathys');
+                                $mail->setFrom($secrets['smtp_user'], 'Mathys');
                                 $mail->addAddress('mathys.gadaud@mathysdev.fr', 'Mathys');
                                 // $mail->addAddress('ellen@example.com');               //Name is optional
                                 $mail->addReplyTo(trim($email), $username);
